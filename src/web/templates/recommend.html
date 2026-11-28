@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% block title %}智能推荐 · Steam 游戏市场分析系统{% endblock %}
+{% block content %}
+<section class="page-head">
+    <div class="container">
+        <span class="eyebrow light">RECOMMENDATION ENGINE</span>
+        <h1>智能推荐</h1>
+        <p>基于品类、标签、预算、榜单排名与折扣力度的多条件规则推荐；当期只使用中国区 CNY 价格，避免跨币种预算失真。</p>
+        <div class="head-meta">
+            <span class="head-chip">规则 <strong>排名 + 折扣 + 免费加分</strong></span>
+            <span class="head-chip">预算 <strong>≤ ¥{{ max_price|int }}</strong></span>
+            <span class="head-chip">命中 <strong>{{ rows|length }}</strong> 款</span>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <form class="filter-bar recommend-form reveal" method="get" action="{{ url_for('recommend') }}">
+        <div class="field">
+            <label for="genre">想要玩的品类</label>
+            <select id="genre" name="genre">
+                <option value="">不限品类</option>
+                {% for item in genre_options %}
+                <option value="{{ item.genre_name }}" {% if item.genre_name == selected_genre %}selected{% endif %}>
+                    {{ item.genre_name }}（{{ item.game_count }}）
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="field">
+            <label for="tag">偏好标签</label>
+            <select id="tag" name="tag">
+                <option value="">不限标签</option>
+                {% for item in tag_options %}
+                <option value="{{ item.tag_name }}" {% if item.tag_name == selected_tag %}selected{% endif %}>
+                    {{ item.tag_name }}（{{ item.game_count }}）
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="field grow">
+            <label for="max_price">预算上限（人民币）</label>
+            <div class="range-wrap">
+                <input id="max_price" name="max_price" type="range" min="0" max="500" step="10"
+                       value="{{ max_price|int }}" data-range="#priceOutput">
+                <output class="range-value" id="priceOutput">¥{{ max_price|int }}</output>
+            </div>
+        </div>
+        <button class="btn primary" type="submit">生成推荐</button>
+        <a class="btn light" href="{{ url_for('recommend') }}">重置</a>
+    </form>
+
+    <div class="result-line">
+        <span>当前条件：{{ selected_genre or '不限品类' }} · {{ selected_tag or '不限标签' }} · 预算 ≤ ¥{{ max_price|int }}</span>
+        <span>命中 <strong>{{ rows|length }}</strong> 款</span>
+    </div>
+
+    {% if rows %}
+    <div class="recommend-grid">
+        {% for game in rows %}
+        <a class="recommend-card reveal delay-{{ loop.index0 % 3 }}" href="{{ url_for('game_detail', game_id=game.game_id) }}">
+            <div class="recommend-head">
+                <span class="score-ring" style="--score: {{ game.recommend_score }};"><span>{{ game.recommend_score }}</span></span>
+                <div class="head-copy">
+                    <small>RECOMMEND SCORE</small>
+                    <strong style="font-size: 11px; color: var(--muted);">{{ game.reason }}</strong>
+                </div>
+            </div>
+            <h3>{{ game.title }}</h3>
+            <p class="game-genres">{{ game.genres or '未分类' }}</p>
+            <div class="score-track"><div class="score-fill" style="width: {{ game.recommend_score }}%"></div></div>
+            <div class="recommend-meta">
+                <span>榜单 #{{ game.best_rank or '—' }}</span>
+                <span>{% if game.discount %}-{{ game.discount }}%{% else %}无折扣{% endif %}</span>
+                <strong>{{ game.price|money(game.currency) }}</strong>
+            </div>
+            <p class="reason-line">{{ game.reason }}</p>
+            <p class="tag-line">{{ game.tags or '暂无标签' }}</p>
+        </a>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">
+        <h3>没有符合条件的游戏</h3>
+        <p>可以放宽预算、换一个品类或清除标签后再试。</p>
+        <a class="btn primary" href="{{ url_for('recommend') }}">恢复默认条件</a>
+    </div>
+    {% endif %}
+
+    <div class="panel explain-panel reveal">
+        <div class="section-head compact"><h2>推荐规则说明</h2><span class="muted">可解释规则，不是黑箱模型</span></div>
+        <p>推荐分由榜单排名、折扣力度和免费状态共同决定；品类与标签通过桥接表做过滤，预算通过 CNY 价格字段过滤。</p>
+        <div class="formula">
+            <span>推荐分 = 92</span>
+            <span>− 排名 × 1.2</span>
+            <span>+ 折扣 × 0.15</span>
+            <span>+ 免费游戏 4</span>
+            <span>截断 0–100</span>
+        </div>
+        <p class="muted">说明：当前评论样本只覆盖 2 款游戏，推荐分未直接使用评论情感，避免样本偏差。</p>
+    </div>
+</section>
+{% endblock %}

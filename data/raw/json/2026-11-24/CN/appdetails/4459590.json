@@ -1,0 +1,320 @@
+{
+  "type": "game",
+  "name": "转运军团 - Slotbound",
+  "steam_appid": 4459590,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    4906570
+  ],
+  "detailed_description": "<p class=\"bb_paragraph\" >掌控运气，否则被运气吞噬！</p><p class=\"bb_paragraph\" >Slotbound 是一款由一名独立开发者制作的 Roguelite 防守游戏，将爆发性的 3×3老虎机大奖与深度自动战斗策略融合在一起。拉下拉杆，召唤单位，触发强力协同，击退一波又一波来袭的敌人。现在，是时候考验你的运气与判断力了！</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/25d3872b00e34ad729e39869ddf757e9.avif?t=1795095339\" width=1170 height=200 /></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>拉下拉杆！告别普通防守游戏！</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >厌倦了一成不变的塔防了吗？Slotbound 将紧张刺激的爽感注入到战斗准备的核心之中。转动 3×3老虎机，连成中奖线，召唤你的单位。运气不好？别急着放弃。一次孤注一掷的旋转，可能瞬间触发巨额大奖，让单位铺满战场，甚至召唤出传说中的棱彩单位，帮你逆转绝境。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/f7121f04141c5059f7d85e8d6821a46b.poster.avif?t=1795095339\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/f7121f04141c5059f7d85e8d6821a46b.webm?t=1795095339\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/f7121f04141c5059f7d85e8d6821a46b.mp4?t=1795095339\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>吸收、进化，然后统治战场</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在这片战场上，没有无用的单位。弱小的单位会成为强大单位的血肉，转化为更加强大的力量。见证一名普通的1星战士不断成长并完成觉醒。或者，体验一名基础法师进化为操纵黑暗魔法的单位的瞬间。你所选择的分支职业，将彻底改变战斗的走向。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/254f41d3ac531777354dab4891f40b7e.poster.avif?t=1795095339\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/254f41d3ac531777354dab4891f40b7e.webm?t=1795095339\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/254f41d3ac531777354dab4891f40b7e.mp4?t=1795095339\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>超越纯粹运气的无限协同</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Slotbound 并不是一款把一切都交给运气的普通老虎机游戏。每当单位被召唤时，都会获得各种随机属性。再加上独特的单位「印记」、强力道具，以及能够改变游戏规则的核心，每一局都能形成不同的构筑路线。</p><p class=\"bb_paragraph\" >通过精密规划，触发爆发性的核心协同。摸清系统规则，利用机制组合，让随机结果为你服务，成为亲手设计胜利的构筑大师。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/7908ae17cd1433dac504ad0ee49f5dfb.poster.avif?t=1795095339\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/7908ae17cd1433dac504ad0ee49f5dfb.webm?t=1795095339\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/7908ae17cd1433dac504ad0ee49f5dfb.mp4?t=1795095339\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>锻造属于你的命运</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Slotbound 由一名独立开发者制作，核心目标就是让玩家体验到将运气转化为策略的快感。你会选择稳扎稳打，还是冒着全盘崩盘的风险追求最大收益？准备已经完成，金币已经备好。现在，拉下拉杆吧！</p><p class=\"bb_paragraph\" ></p>",
+  "about_the_game": "<p class=\"bb_paragraph\" >掌控运气，否则被运气吞噬！</p><p class=\"bb_paragraph\" >Slotbound 是一款由一名独立开发者制作的 Roguelite 防守游戏，将爆发性的 3×3老虎机大奖与深度自动战斗策略融合在一起。拉下拉杆，召唤单位，触发强力协同，击退一波又一波来袭的敌人。现在，是时候考验你的运气与判断力了！</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/25d3872b00e34ad729e39869ddf757e9.avif?t=1795095339\" width=1170 height=200 /></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>拉下拉杆！告别普通防守游戏！</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >厌倦了一成不变的塔防了吗？Slotbound 将紧张刺激的爽感注入到战斗准备的核心之中。转动 3×3老虎机，连成中奖线，召唤你的单位。运气不好？别急着放弃。一次孤注一掷的旋转，可能瞬间触发巨额大奖，让单位铺满战场，甚至召唤出传说中的棱彩单位，帮你逆转绝境。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/f7121f04141c5059f7d85e8d6821a46b.poster.avif?t=1795095339\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/f7121f04141c5059f7d85e8d6821a46b.webm?t=1795095339\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/f7121f04141c5059f7d85e8d6821a46b.mp4?t=1795095339\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>吸收、进化，然后统治战场</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在这片战场上，没有无用的单位。弱小的单位会成为强大单位的血肉，转化为更加强大的力量。见证一名普通的1星战士不断成长并完成觉醒。或者，体验一名基础法师进化为操纵黑暗魔法的单位的瞬间。你所选择的分支职业，将彻底改变战斗的走向。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/254f41d3ac531777354dab4891f40b7e.poster.avif?t=1795095339\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/254f41d3ac531777354dab4891f40b7e.webm?t=1795095339\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/254f41d3ac531777354dab4891f40b7e.mp4?t=1795095339\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>超越纯粹运气的无限协同</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Slotbound 并不是一款把一切都交给运气的普通老虎机游戏。每当单位被召唤时，都会获得各种随机属性。再加上独特的单位「印记」、强力道具，以及能够改变游戏规则的核心，每一局都能形成不同的构筑路线。</p><p class=\"bb_paragraph\" >通过精密规划，触发爆发性的核心协同。摸清系统规则，利用机制组合，让随机结果为你服务，成为亲手设计胜利的构筑大师。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/7908ae17cd1433dac504ad0ee49f5dfb.poster.avif?t=1795095339\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/7908ae17cd1433dac504ad0ee49f5dfb.webm?t=1795095339\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/extras/7908ae17cd1433dac504ad0ee49f5dfb.mp4?t=1795095339\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>锻造属于你的命运</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Slotbound 由一名独立开发者制作，核心目标就是让玩家体验到将运气转化为策略的快感。你会选择稳扎稳打，还是冒着全盘崩盘的风险追求最大收益？准备已经完成，金币已经备好。现在，拉下拉杆吧！</p><p class=\"bb_paragraph\" ></p>",
+  "short_description": "这是一款让运气与策略交织的 Roguelike 自动战斗防守游戏。转动 3x3老虎机来召唤单位，通过吸收其他单位来壮大你的军队。利用道具与核心改变概率、扭转局势，并在危险的审判波次与 Boss 战中生存下来。每一次转动，每一个选择，都至关重要。",
+  "supported_languages": "英语, 韩语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 日语, 俄语, 简体中文, 波兰语, 葡萄牙语 - 巴西, 繁体中文, 土耳其语",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/560f439f789caa08634fbf9ff462c73bf06fbf41/header.jpg?t=1795095339",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/d64e41eb0453bee4446e8b7613054f88fe7afa77/capsule_231x87.jpg?t=1795095339",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/d64e41eb0453bee4446e8b7613054f88fe7afa77/capsule_184x69.jpg?t=1795095339",
+  "website": "https://drive.google.com/drive/folders/1uGAy0KIUrUB0ndOyXkL0y-CEogN-F49I?usp=sharing",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> Windows 10 (64-bit)<br></li><li><strong>处理器:</strong> Intel Core i3-6100 / AMD Ryzen 3 1200<br></li><li><strong>内存:</strong> 4 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GTX 750 Ti / AMD Radeon HD 7850<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 2 GB 可用空间<br></li><li><strong>声卡:</strong> DirectX compatible<br></li><li><strong>支持 VR:</strong> Not supported<br></li><li><strong>附注事项:</strong> Internet connection required for online leaderboards.</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> Windows 10/11 (64-bit)<br></li><li><strong>处理器:</strong> Intel Core i5-8400 / AMD Ryzen 5 2600<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GTX 1060 / AMD RX 580<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 2 GB 可用空间<br></li><li><strong>声卡:</strong> DirectX compatible<br></li><li><strong>支持 VR:</strong> Not supported<br></li><li><strong>附注事项:</strong> Internet connection required for online leaderboards.</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> macOS 12 Monterey or later<br></li><li><strong>处理器:</strong> Apple M1<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> Apple M1 integrated graphics<br></li><li><strong>存储空间:</strong> 需要 1 GB 可用空间<br></li><li><strong>附注事项:</strong> Internet connection required for online leaderboards.</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> macOS 13 Ventura or later<br></li><li><strong>处理器:</strong> Apple M2 or better<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> Apple M2 integrated graphics or better<br></li><li><strong>存储空间:</strong> 需要 1 GB 可用空间<br></li><li><strong>附注事项:</strong> Internet connection required for online leaderboards.</li></ul>"
+  },
+  "linux_requirements": [],
+  "developers": [
+    "Optima Arch"
+  ],
+  "publishers": [
+    "Optima Arch"
+  ],
+  "demos": [
+    {
+      "appid": 4906570,
+      "description": ""
+    }
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 4200,
+    "final": 3780,
+    "discount_percent": 10,
+    "initial_formatted": "¥ 42.00",
+    "final_formatted": "¥ 37.80"
+  },
+  "packages": [
+    1556720
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 转运军团 - Slotbound",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 1556720,
+          "percent_savings_text": "-10% ",
+          "percent_savings": 0,
+          "option_text": "Slotbound - <span class=\"discount_original_price\">¥ 42.00</span> ¥ 37.80",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 3780
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 68,
+      "description": "自定义音量控制"
+    },
+    {
+      "id": 78,
+      "description": "可调整难度"
+    },
+    {
+      "id": 80,
+      "description": "#category_playable_at_your_own_pace"
+    },
+    {
+      "id": 74,
+      "description": "无需应对快速反应事件"
+    },
+    {
+      "id": 55,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 56,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 58,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 79,
+      "description": "随时保存"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "23",
+      "description": "独立"
+    },
+    {
+      "id": "2",
+      "description": "策略"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/d7629bcdacfb3262f5c6042b6c96d909ec4ce1d0/ss_d7629bcdacfb3262f5c6042b6c96d909ec4ce1d0.600x338.jpg?t=1795095339",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/d7629bcdacfb3262f5c6042b6c96d909ec4ce1d0/ss_d7629bcdacfb3262f5c6042b6c96d909ec4ce1d0.1920x1080.jpg?t=1795095339"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/149d4f929d7109c6049de0063ce79b0fd45de434/ss_149d4f929d7109c6049de0063ce79b0fd45de434.600x338.jpg?t=1795095339",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/149d4f929d7109c6049de0063ce79b0fd45de434/ss_149d4f929d7109c6049de0063ce79b0fd45de434.1920x1080.jpg?t=1795095339"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/b89dd40cd5cc62f8a650e40e9cc03a6c9b7edc4e/ss_b89dd40cd5cc62f8a650e40e9cc03a6c9b7edc4e.600x338.jpg?t=1795095339",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/b89dd40cd5cc62f8a650e40e9cc03a6c9b7edc4e/ss_b89dd40cd5cc62f8a650e40e9cc03a6c9b7edc4e.1920x1080.jpg?t=1795095339"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/06d1a855c6afde87f077dbc45929b36455daa98e/ss_06d1a855c6afde87f077dbc45929b36455daa98e.600x338.jpg?t=1795095339",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/06d1a855c6afde87f077dbc45929b36455daa98e/ss_06d1a855c6afde87f077dbc45929b36455daa98e.1920x1080.jpg?t=1795095339"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/231325f01371d17e8f51c475e94c0139dd086594/ss_231325f01371d17e8f51c475e94c0139dd086594.600x338.jpg?t=1795095339",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/231325f01371d17e8f51c475e94c0139dd086594/ss_231325f01371d17e8f51c475e94c0139dd086594.1920x1080.jpg?t=1795095339"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/f768dc4d52b5c45576196212a9a89c7b502b8b96/ss_f768dc4d52b5c45576196212a9a89c7b502b8b96.600x338.jpg?t=1795095339",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/f768dc4d52b5c45576196212a9a89c7b502b8b96/ss_f768dc4d52b5c45576196212a9a89c7b502b8b96.1920x1080.jpg?t=1795095339"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/4781516fa14e1d30d4b0f041e2f8825ecdcd86a0/ss_4781516fa14e1d30d4b0f041e2f8825ecdcd86a0.600x338.jpg?t=1795095339",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/4781516fa14e1d30d4b0f041e2f8825ecdcd86a0/ss_4781516fa14e1d30d4b0f041e2f8825ecdcd86a0.1920x1080.jpg?t=1795095339"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/518d7d2cc5c87f5e7d4fe5c3fa9228acf1736cfe/ss_518d7d2cc5c87f5e7d4fe5c3fa9228acf1736cfe.600x338.jpg?t=1795095339",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/518d7d2cc5c87f5e7d4fe5c3fa9228acf1736cfe/ss_518d7d2cc5c87f5e7d4fe5c3fa9228acf1736cfe.1920x1080.jpg?t=1795095339"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257480887,
+      "name": "Slotbound - Official Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257480887/4ab785cc721c60f9c7263deda2acb668241312d1/movie_600x337.jpg?t=1793117760",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/4459590/61881972/3d4feef8b4ba165d676f76197190b1cd3af96120/1793117327/dash_av1.mpd?t=1793117760",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4459590/61881972/3d4feef8b4ba165d676f76197190b1cd3af96120/1793117327/dash_h264.mpd?t=1793117760",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4459590/61881972/3d4feef8b4ba165d676f76197190b1cd3af96120/1793117327/hls_264_master.m3u8?t=1793117760",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 1985
+  },
+  "achievements": {
+    "total": 64,
+    "highlighted": [
+      {
+        "icon": "3a3b3f47d11fc286a556cc323bca645ee35982a9.jpg",
+        "localized_name": "首胜",
+        "archived": 0,
+        "hidden": 0,
+        "name": "首胜",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/3a3b3f47d11fc286a556cc323bca645ee35982a9.jpg"
+      },
+      {
+        "icon": "0824e974bab8a77eac6b12b95bf58e4ea14e2bfc.jpg",
+        "localized_name": "首次通关",
+        "archived": 0,
+        "hidden": 0,
+        "name": "首次通关",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/0824e974bab8a77eac6b12b95bf58e4ea14e2bfc.jpg"
+      },
+      {
+        "icon": "1cd43220a7379fe0b62950218a4d6dfbe2098559.jpg",
+        "localized_name": "开阔森林之主",
+        "archived": 0,
+        "hidden": 0,
+        "name": "开阔森林之主",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/1cd43220a7379fe0b62950218a4d6dfbe2098559.jpg"
+      },
+      {
+        "icon": "2f83becbdc31401113be42f916027e8d070f2a87.jpg",
+        "localized_name": "深邃洞窟之主",
+        "archived": 0,
+        "hidden": 0,
+        "name": "深邃洞窟之主",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/2f83becbdc31401113be42f916027e8d070f2a87.jpg"
+      },
+      {
+        "icon": "9f2d4d49a46f294d2b6ca848fd36ee22d5a7cb5a.jpg",
+        "localized_name": "荒原之主",
+        "archived": 0,
+        "hidden": 0,
+        "name": "荒原之主",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/9f2d4d49a46f294d2b6ca848fd36ee22d5a7cb5a.jpg"
+      },
+      {
+        "icon": "011e7aba6d1c5343738fe24151f717a6dd167b19.jpg",
+        "localized_name": "失落遗迹之主",
+        "archived": 0,
+        "hidden": 0,
+        "name": "失落遗迹之主",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/011e7aba6d1c5343738fe24151f717a6dd167b19.jpg"
+      },
+      {
+        "icon": "931524179e287f341a7e8ceccb9f9f0a8468cbd9.jpg",
+        "localized_name": "猩红地狱之主",
+        "archived": 0,
+        "hidden": 0,
+        "name": "猩红地狱之主",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/931524179e287f341a7e8ceccb9f9f0a8468cbd9.jpg"
+      },
+      {
+        "icon": "ab143b8205cd774ed7cece7cd983a1cb6d95f130.jpg",
+        "localized_name": "冰冷宇宙之主",
+        "archived": 0,
+        "hidden": 0,
+        "name": "冰冷宇宙之主",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/ab143b8205cd774ed7cece7cd983a1cb6d95f130.jpg"
+      },
+      {
+        "icon": "1574630d182d2a84f848144b2fa82c153c7db589.jpg",
+        "localized_name": "完全征服",
+        "archived": 0,
+        "hidden": 0,
+        "name": "完全征服",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/1574630d182d2a84f848144b2fa82c153c7db589.jpg"
+      },
+      {
+        "icon": "86759e5f6be0b693327010aec938cd8fcd110ea7.jpg",
+        "localized_name": "踏入深渊",
+        "archived": 0,
+        "hidden": 0,
+        "name": "踏入深渊",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4459590/86759e5f6be0b693327010aec938cd8fcd110ea7.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2026 年 11 月 12 日"
+  },
+  "support_info": {
+    "url": "",
+    "email": "optimaarchgames@gmail.com"
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4459590?t=1795095339",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/616207a48db386584162f64044508aeda0bedeb4/page_bg_raw.jpg?t=1795095339",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "dejus": {
+      "rating_generated": "1",
+      "rating": "10",
+      "required_age": "10",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Violência"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "12",
+      "required_age": "12",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Gewalt"
+    },
+    "igrs": {
+      "rating_generated": "1",
+      "rating": "18",
+      "required_age": "18",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Simulasi dan/atau kegiatan judi\nKekerasan"
+    }
+  }
+}

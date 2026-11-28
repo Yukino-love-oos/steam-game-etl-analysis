@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}页面不存在 · Steam 游戏市场分析系统{% endblock %}
+{% block content %}
+<section class="container section">
+    <div class="empty-state large">
+        <span class="eyebrow">404</span>
+        <h1>页面不存在</h1>
+        <p>这个游戏或页面可能已经被移除，返回首页继续浏览。</p>
+        <a class="btn primary" href="{{ url_for('index') }}">返回首页</a>
+    </div>
+</section>
+{% endblock %}

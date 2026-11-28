@@ -1,0 +1,367 @@
+{
+  "type": "game",
+  "name": "战地风云 5",
+  "steam_appid": 1238810,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    1264170,
+    1264171
+  ],
+  "detailed_description": "<span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/extras/d2a2abb1c1139fcf79799f409a0cf505.avif?t=1772707365\" width=610 height=536 /></span><br>这就是终极《战地风云 5》体验。用已解锁的全部游戏内容从海陆空体验人类历史上规模最大的冲突。从完整的武器、载具和配备武器库中做出选择，沉浸于激烈的第二次世界大战。用完整的精英阵容以及第 1 年和第 2 年最棒的自定义内容在战场上脱颖而出。<br><br>《战地风云 5》决定版包含《战地风云 5》主游戏和最齐全的内容收录：<br><ul class=\"bb_ul\"><li>自发行以来、第 1 年和第 2 年的所有游戏内容（武器、载具和配备）<br></li><li>所有精英<br></li><li>84 款极具带入感的英军和德军服装，提升二战沙盒游戏体验<br></li><li>8 款第 2 年中的士兵服装<br></li><li>2 款第 2 年中的武器皮肤，分别适用于 10 款 和 4 款武器<br></li><li>3 款载具装饰<br></li><li>33 件第 1 年中的章节奖励物品。</li></ul>",
+  "about_the_game": "<span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/extras/d2a2abb1c1139fcf79799f409a0cf505.avif?t=1772707365\" width=610 height=536 /></span><br>这就是终极《战地风云 5》体验。用已解锁的全部游戏内容从海陆空体验人类历史上规模最大的冲突。从完整的武器、载具和配备武器库中做出选择，沉浸于激烈的第二次世界大战。用完整的精英阵容以及第 1 年和第 2 年最棒的自定义内容在战场上脱颖而出。<br><br>《战地风云 5》决定版包含《战地风云 5》主游戏和最齐全的内容收录：<br><ul class=\"bb_ul\"><li>自发行以来、第 1 年和第 2 年的所有游戏内容（武器、载具和配备）<br></li><li>所有精英<br></li><li>84 款极具带入感的英军和德军服装，提升二战沙盒游戏体验<br></li><li>8 款第 2 年中的士兵服装<br></li><li>2 款第 2 年中的武器皮肤，分别适用于 10 款 和 4 款武器<br></li><li>3 款载具装饰<br></li><li>33 件第 1 年中的章节奖励物品。</li></ul>",
+  "short_description": "这就是终极《战地风云 5》体验。用完整的武器、载具和配备武器库以及第 1 年和第 2 年最棒的自定义内容体验人类历史上规模最大的冲突。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语<strong>*</strong>, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 阿拉伯语<strong>*</strong>, 日语<strong>*</strong>, 韩语, 波兰语, 葡萄牙语 - 巴西<strong>*</strong>, 俄语, 简体中文, 西班牙语 - 拉丁美洲<strong>*</strong>, 繁体中文<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/header.jpg?t=1772707365",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/capsule_231x87.jpg?t=1772707365",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/capsule_184x69.jpg?t=1772707365",
+  "website": "https://www.ea.com/games/battlefield/battlefield-5",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> 64-bit Windows 10<br></li><li><strong>处理器:</strong> AMD FX-8350/ Core i5 6600K<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GeForce® GTX 1050 / NVIDIA GeForce® GTX 660 2GB or AMD Radeon™ RX 560 / HD 7850 2GB<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 50 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> 64-bit Windows 10 or later<br></li><li><strong>处理器:</strong> AMD Ryzen 3 1300X/Intel Core i7 4790<br></li><li><strong>内存:</strong> 12 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GeForce® GTX 1060 6GB/AMD Radeon™ RX 580 8GB<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 50 GB 可用空间</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "仅限于德国、奥地利和瑞士： 适用EA保密和COOKIE协议(privacy.ea.com/de)。<br />\r\n仅限于其他欧盟成员国、英国、挪威、冰岛、安道尔、波斯尼亚和黑塞哥维那、格鲁吉亚、科索沃、马其顿(FYROM)、摩尔多瓦、摩纳哥、黑山共和国、圣马力诺、塞尔维亚、土耳其、梵蒂冈（圣座）、列支敦士登： 需确认EA保密和COOKIE协议(privacy.ea.com/sc)方可开始游戏。<br />\r\n所有其他居民： 需接受EA保密和COOKIE协议(privacy.ea.com/sc)方可开始游戏。<br />\r\n<br />\r\n网络连接；EA账户；STEAM账户；接受EA用户协议(terms.ea.com/sc)和ORIGIN最终用户许可协议(ea.com/zh-cn/legal)；同时需下载并安装ORIGIN客户端软件(origin.com/download)方可开始游戏。连接EA账户和STEAM账户后，方可开始游戏；EA将与STEAM共享您的账户ID、个人游戏和比赛记录，便于验证您的购买和/或退款申请。仅限使用一个EA账户和一个STEAM账户访问软件内容，购买后不可转让。您可能需年满至少13或16周岁，方可注册EA账户（年龄限制可能会有所不同，详情请参见https://o.ea.com/ea/child-access）。有些内容可能需要通过进行游戏来解锁。系统可能会自动下载更新内容，可能需要额外存储空间，还可能会产生宽带使用费用。EA可能会适时免费提供特定增量内容和/或更新。EA 可能会在 www.ea.com/service-updates 上发布公告 30 天后撤除相关的在线游戏内容和服务。<br />\r\n<br />\r\nEA用户协议： 德国居民请访问 terms.ea.com/de；所有其他地区居民请访问 terms.ea.com/sc。<br />\r\nEA保密和COOKIE协议： 德国居民请访问 privacy.ea.com/de；所有其他地区居民请访问 privacy.ea.com/sc。<br />\r\nOrigin最终用户许可协议： 德国居民请访问 ea.com/de-de/legal；所有其他地区居民请访问 ea.com/zh-cn/legal。",
+  "drm_notice": "EA online activation and EA app software installation and background use required.",
+  "ext_user_account_notice": "EA Account （支持与 Steam 帐户关联）",
+  "developers": [
+    "DICE"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 22800,
+    "final": 1140,
+    "discount_percent": 95,
+    "initial_formatted": "¥ 228.00",
+    "final_formatted": "¥ 11.40"
+  },
+  "packages": [
+    514626,
+    732535,
+    505826
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 战地风云 5",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 732535,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "Battlefield ™ V Year 2 Edition - 免费",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": true,
+          "price_in_cents_with_discount": 0
+        },
+        {
+          "packageid": 505826,
+          "percent_savings_text": "-95% ",
+          "percent_savings": 0,
+          "option_text": "Battlefield™ V Definitive Edition - <span class=\"discount_original_price\">¥ 228.00</span> ¥ 11.40",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 1140
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 29,
+      "description": "Steam 集换式卡牌"
+    },
+    {
+      "id": 61,
+      "description": "可用 HDR"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_73a21e43ec44cac9aab41d122a284582d194d352.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_73a21e43ec44cac9aab41d122a284582d194d352.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_0c20c45d2e00feae5b9edfb6526662cc3c669164.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_0c20c45d2e00feae5b9edfb6526662cc3c669164.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_d1952d018415b94bed85a503713a05ab12a407d6.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_d1952d018415b94bed85a503713a05ab12a407d6.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_0569f81cafd8b18870d6d5bc296ad557f5576067.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_0569f81cafd8b18870d6d5bc296ad557f5576067.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_818562302f3d6fdcab1689e5618a52e4b53a71f6.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_818562302f3d6fdcab1689e5618a52e4b53a71f6.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_1d38895ccc9beb342a0759fdaa7bd98a0c57d024.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_1d38895ccc9beb342a0759fdaa7bd98a0c57d024.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_a933e1c44fa328825219907f1dd84718da671f28.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_a933e1c44fa328825219907f1dd84718da671f28.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_409e2c952aedae360bb2f64736cad845c3cae510.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_409e2c952aedae360bb2f64736cad845c3cae510.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_431ae8bbb5ff7e7cc6740e49c584e1015c6ea8e1.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_431ae8bbb5ff7e7cc6740e49c584e1015c6ea8e1.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_79d886247bd93e4762f3ece00acc4f75e21cc126.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_79d886247bd93e4762f3ece00acc4f75e21cc126.1920x1080.jpg?t=1772707365"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_f963216de2e48c38b6b955484913fb342b1bd551.600x338.jpg?t=1772707365",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/ss_f963216de2e48c38b6b955484913fb342b1bd551.1920x1080.jpg?t=1772707365"
+    }
+  ],
+  "movies": [
+    {
+      "id": 256806061,
+      "name": "Battlefield V Definitive E",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806061/movie.293x165.jpg?t=1603387370",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1238810/321074/ced8eed0ae8f8f0056d4f40cb35a8056f9777f2d/1750647963/dash_av1.mpd?t=1603387370",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1238810/321074/ced8eed0ae8f8f0056d4f40cb35a8056f9777f2d/1750647963/dash_h264.mpd?t=1603387370",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1238810/321074/ced8eed0ae8f8f0056d4f40cb35a8056f9777f2d/1750647963/hls_264_master.m3u8?t=1603387370",
+      "highlight": true
+    },
+    {
+      "id": 256794469,
+      "name": "Battlefield V - Ch. 7",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794469/movie.293x165.jpg?t=1596658054",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1238810/301277/2994a310a21a4ec9720afc9ce1f139261eb26a17/1750647961/dash_av1.mpd?t=1596658054",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1238810/301277/2994a310a21a4ec9720afc9ce1f139261eb26a17/1750647961/dash_h264.mpd?t=1596658054",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1238810/301277/2994a310a21a4ec9720afc9ce1f139261eb26a17/1750647961/hls_264_master.m3u8?t=1596658054",
+      "highlight": true
+    },
+    {
+      "id": 256787467,
+      "name": "Battlefield V #1",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256787467/movie.293x165.jpg?t=1591887406",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1238810/289622/040bc540513cabe5650282354df7586b081a3de9/1750647953/dash_av1.mpd?t=1591887406",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1238810/289622/040bc540513cabe5650282354df7586b081a3de9/1750647953/dash_h264.mpd?t=1591887406",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1238810/289622/040bc540513cabe5650282354df7586b081a3de9/1750647953/hls_264_master.m3u8?t=1591887406",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 238235
+  },
+  "achievements": {
+    "total": 21,
+    "highlighted": [
+      {
+        "icon": "54c4576524cab87c12a5c0d3f650cf595bb45af5.jpg",
+        "localized_name": "讲述者",
+        "archived": 0,
+        "hidden": 0,
+        "name": "讲述者",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/54c4576524cab87c12a5c0d3f650cf595bb45af5.jpg"
+      },
+      {
+        "icon": "e2bb44d2c49dacc758b5adc44b1b89bc632fb457.jpg",
+        "localized_name": "老兵",
+        "archived": 0,
+        "hidden": 0,
+        "name": "老兵",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/e2bb44d2c49dacc758b5adc44b1b89bc632fb457.jpg"
+      },
+      {
+        "icon": "96a628b9e0af74a9ca1c3f7456461a6ebae9a3e2.jpg",
+        "localized_name": "父辈之罪",
+        "archived": 0,
+        "hidden": 0,
+        "name": "父辈之罪",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/96a628b9e0af74a9ca1c3f7456461a6ebae9a3e2.jpg"
+      },
+      {
+        "icon": "d835582ee5845d25d1303ead3525d064b2d0f941.jpg",
+        "localized_name": "美好",
+        "archived": 0,
+        "hidden": 0,
+        "name": "美好",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/d835582ee5845d25d1303ead3525d064b2d0f941.jpg"
+      },
+      {
+        "icon": "f35bb58fb776fe211d0dbc34058fe4727869ab86.jpg",
+        "localized_name": "杀鸡焉用牛刀",
+        "archived": 0,
+        "hidden": 0,
+        "name": "杀鸡焉用牛刀",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/f35bb58fb776fe211d0dbc34058fe4727869ab86.jpg"
+      },
+      {
+        "icon": "e1243d622fe1c804519111634bcc27ecd86d264a.jpg",
+        "localized_name": "毋宁死",
+        "archived": 0,
+        "hidden": 0,
+        "name": "毋宁死",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/e1243d622fe1c804519111634bcc27ecd86d264a.jpg"
+      },
+      {
+        "icon": "996ee6fa9ef863496f0868c10e3f5f42077024c6.jpg",
+        "localized_name": "信手拈来",
+        "archived": 0,
+        "hidden": 0,
+        "name": "信手拈来",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/996ee6fa9ef863496f0868c10e3f5f42077024c6.jpg"
+      },
+      {
+        "icon": "9a83eb3a13dca0fbd6a1848d0102fd873a6a65fb.jpg",
+        "localized_name": "损耗敌军",
+        "archived": 0,
+        "hidden": 0,
+        "name": "损耗敌军",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/9a83eb3a13dca0fbd6a1848d0102fd873a6a65fb.jpg"
+      },
+      {
+        "icon": "d82dcc4d48b9204fec5cbd0859a9deb709f999e9.jpg",
+        "localized_name": "升起旗帜",
+        "archived": 0,
+        "hidden": 0,
+        "name": "升起旗帜",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/d82dcc4d48b9204fec5cbd0859a9deb709f999e9.jpg"
+      },
+      {
+        "icon": "ad700f5bff350e2eb5c9ec48f63f22cfc3261d54.jpg",
+        "localized_name": "环球旅行家",
+        "archived": 0,
+        "hidden": 0,
+        "name": "环球旅行家",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1238810/ad700f5bff350e2eb5c9ec48f63f22cfc3261d54.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2020 年 10 月 22 日"
+  },
+  "support_info": {
+    "url": "https://help.ea.com/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1238810?t=1772707365",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/page_bg_raw.jpg?t=1772707365",
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "m",
+      "descriptors": "Blood\r\nStrong Language\r\nViolence",
+      "display_online_notice": "true",
+      "interactive_elements": "Users Interact\r\nIn-Game Purchases",
+      "use_age_gate": "true",
+      "required_age": "17"
+    },
+    "pegi": {
+      "rating": "16",
+      "descriptors": "Bad Language \r\nViolence\r\nIn-Game Purchases"
+    },
+    "usk": {
+      "rating": "16"
+    },
+    "oflc": {
+      "rating": "ma15",
+      "descriptors": "Strong violence and coarse language, online interactivity"
+    },
+    "nzoflc": {
+      "rating": "r16",
+      "descriptors": "Violence and offensive language"
+    },
+    "kgrb": {
+      "rating": "18"
+    },
+    "fpb": {
+      "rating": "18",
+      "descriptors": "L V PPS CI"
+    },
+    "csrr": {
+      "rating": "R"
+    },
+    "crl": {
+      "rating": "18"
+    },
+    "dejus": {
+      "rating": "16"
+    },
+    "mda": {
+      "rating": "M18"
+    }
+  }
+}

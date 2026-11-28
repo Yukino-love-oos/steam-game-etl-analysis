@@ -1,0 +1,449 @@
+{
+  "type": "game",
+  "name": "红色沙漠：增强版",
+  "steam_appid": 3321460,
+  "required_age": "18",
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    5001840,
+    4024620,
+    4572870,
+    5555930
+  ],
+  "detailed_description": "<h1>数字豪华版</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/fa0407de2966d6120db9b0e522b0ee30.avif?t=1794478066\" width=1024 height=1024 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">想为帕卫尔的旅程增添色彩吗？</p><p class=\"bb_paragraph\" style=\"text-align: center\">通过红色沙漠豪华版，您不仅能获得游戏本体，还能获得以下限定道具。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/c5d1d3b4b3078f16ed77903da31fd8bf.avif?t=1794478066\" width=1560 height=100 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">■ 卡伊洛斯板金套装</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 卡伊洛斯板金头盔</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 卡伊洛斯板金手套</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 卡伊洛斯板金鞋子</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 卡伊洛斯板金披风</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 卡伊洛斯板金盔甲</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">■ 巴尔格兰盾牌</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">■ 迪克拉尔马具套装</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 迪克拉尔马面</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 迪克拉尔马甲</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 迪克拉尔马鞍</p><p class=\"bb_paragraph\" style=\"text-align: center\">· 迪克拉尔马镫</p></p><br><h1>关于游戏</h1><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/254d28e39178df2fd65780a158b40a2a.avif?t=1794478066\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras_big/254d28e39178df2fd65780a158b40a2a.webp?t=1794478066 width=1560 height=81 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">除了全新剧情与动画，还新增更多配音和翻译。一起来体验更加丰富多彩的红色沙漠吧！<br><br>红色沙漠自发售以来历经多次更新，包括全新内容、坐骑、宠物及自定义功能，并进行了多项便利性优化，使得整体完成度不断提升。相信数百万玩家的选择，马上开启全新冒险之旅吧！</p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\">佩伦势力之间的角力，让帕卫尔大陆维持着紧绷的平衡。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在这里，灰鬃的克里夫与可靠的同伴们一同生活。</p><p class=\"bb_paragraph\" style=\"text-align: center\">然而，在某个深沉寒冷的夜晚，觊觎灰鬃的宿敌黑熊发动了大规模突袭。</p><p class=\"bb_paragraph\" style=\"text-align: center\">灰鬃成员在死斗后或丧命，或被迫流散到大陆各地。</p><p class=\"bb_paragraph\" style=\"text-align: center\">失去如家人般同伴的克里夫，将带着重新集结幸存的灰鬃们，重建势力的坚定决心迈出脚步。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在这段旅途中，他将遇见新的同盟、新的威胁，以及身份不明的势力，</p><p class=\"bb_paragraph\" style=\"text-align: center\">并为对抗那些企图撼动大陆秩序的人，挑战前所未有的任务。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/294181dc9ecb5c4087bf1f553199fa91.avif?t=1794478066\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras_big/294181dc9ecb5c4087bf1f553199fa91.webp?t=1794478066 width=1560 height=81 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/14a48a0b2e19e5a2e707cc756c5d927a.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/14a48a0b2e19e5a2e707cc756c5d927a.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/14a48a0b2e19e5a2e707cc756c5d927a.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\">帕卫尔大陆——旅程的开始 邀请你一同踏入其中。绵延无尽的葱郁平原与茂密森林、</p><p class=\"bb_paragraph\" style=\"text-align: center\">到干旱的沙漠与崎岖的群山 帕卫尔充满大自然的奇观。从繁华城市的喧嚣，</p><p class=\"bb_paragraph\" style=\"text-align: center\">到无名小村的静谧，无数人都在这里延续各自的生活。沿着遍布各处、引人好奇的古老遗迹与隐藏的宝藏前行，</p><p class=\"bb_paragraph\" style=\"text-align: center\">你终将抵达天空彼端的神秘领域——“阿比斯”。在那里，一场威胁世界的神秘失衡正等待被修复。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/b34e2f26672fac172022ed8927a0f0c0.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/b34e2f26672fac172022ed8927a0f0c0.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/b34e2f26672fac172022ed8927a0f0c0.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">世界由你自由探索，众多道路等待你去发现。</p><p class=\"bb_paragraph\" style=\"text-align: center\">你可以抓住马鬃横穿草原，也可以乘坐巨龙或机器人驰骋大地；可以攀爬陡峭悬崖，也能从高处跃下自由滑行。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在无数任务、与陌生人的遇见、以及巨大的挑战与战斗等待着你的地方，你的故事将由此展开。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/deb34f7a79f77ce972dcabd11cff893d.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/deb34f7a79f77ce972dcabd11cff893d.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/deb34f7a79f77ce972dcabd11cff893d.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">《红色沙漠》的故事核心，正是克里夫。</p><p class=\"bb_paragraph\" style=\"text-align: center\">随着克里夫继续前行，两位新人物——翁卡和德米安——也将加入旅程。</p><p class=\"bb_paragraph\" style=\"text-align: center\">你可以选择游玩翁卡或德米安，自由穿行帕卫尔，并推进丰富多样的支线任务。</p><p class=\"bb_paragraph\" style=\"text-align: center\">通过每位角色独有的战斗风格、专属武器与技能，体验截然不同的探险与战斗。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/30a57c3e9d7655dc231ef943ec1e0547.avif?t=1794478066\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras_big/30a57c3e9d7655dc231ef943ec1e0547.webp?t=1794478066 width=1560 height=81 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/9061a72622eb272ec9c951e3e29bf112.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/9061a72622eb272ec9c951e3e29bf112.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/9061a72622eb272ec9c951e3e29bf112.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">《红色沙漠》残酷的战场从没有标准答案。</p><p class=\"bb_paragraph\" style=\"text-align: center\">如何组合并运用你所拥有的各类技能与装备，取决于你的选择。</p><p class=\"bb_paragraph\" style=\"text-align: center\">以强力武器发动的攻击，可与沉重的空手搏击、踢踹以及多样的投技交织，形成不断档的连招。</p><p class=\"bb_paragraph\" style=\"text-align: center\">获得剑与枪、大剑、斧、双持武器，以及多种远程武器等各式装备，</p><p class=\"bb_paragraph\" style=\"text-align: center\">用强势连招攻击施放强力技能与元素强化能力。你也能策略性运用滑行、闪避与反击，以毫不停歇的机动性掌控战局。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在一次攻击与一次移动都可能改写命运的高强度战斗中，你必须开拓属于自己的路。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/ccbc4a9252a6582db0257462c096f294.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/ccbc4a9252a6582db0257462c096f294.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/ccbc4a9252a6582db0257462c096f294.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">从冷酷无情的战士到凶猛的野兽，帕卫尔各处都潜伏着试图将你击倒的人。</p><p class=\"bb_paragraph\" style=\"text-align: center\">从令人手心冒汗的1对1战斗，到小规模混战与大规模战争，迎战各类敌人与BOSS怪，</p><p class=\"bb_paragraph\" style=\"text-align: center\">击倒并战胜一切挡在你面前的威胁。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/b660a4e2b4d060f8eb6ad8a919194842.avif?t=1794478066\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras_big/b660a4e2b4d060f8eb6ad8a919194842.webp?t=1794478066 width=1560 height=81 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/cbdb296a72ab39ee9e7af18e8bc0f89a.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/cbdb296a72ab39ee9e7af18e8bc0f89a.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/cbdb296a72ab39ee9e7af18e8bc0f89a.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">帕卫尔并非只由战斗与探险构成的大陆。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在这里，无数细小瞬间汇聚成你的旅程，也塑造着日复一日的生活。</p><p class=\"bb_paragraph\" style=\"text-align: center\">为夺回失去的家园“佩伦”而踏上的旅程，第一步将从灰鬃营地开始。随着扩建营地，它将不再只是休息的空间，</p><p class=\"bb_paragraph\" style=\"text-align: center\">而会成为更具意义的据点。在广阔的帕卫尔大地上探险，采集资源，并通过料理、钓鱼、</p><p class=\"bb_paragraph\" style=\"text-align: center\">狩猎等多样活动补充物资，让装备得到更强的锻造与强化。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在旅途中你也可以与当地居民一起游玩各种小游戏，享受片刻的悠闲时光。</p><p class=\"bb_paragraph\" style=\"text-align: center\">别忘了在开始一天之前，按当日心情设置发型与纹身；可以使用在旅途中发现或亲手制作染料，</p><p class=\"bb_paragraph\" style=\"text-align: center\">并用它变更服装颜色的自定义功能，同样不可错过。</p>",
+  "about_the_game": "<p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/254d28e39178df2fd65780a158b40a2a.avif?t=1794478066\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras_big/254d28e39178df2fd65780a158b40a2a.webp?t=1794478066 width=1560 height=81 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">除了全新剧情与动画，还新增更多配音和翻译。一起来体验更加丰富多彩的红色沙漠吧！<br><br>红色沙漠自发售以来历经多次更新，包括全新内容、坐骑、宠物及自定义功能，并进行了多项便利性优化，使得整体完成度不断提升。相信数百万玩家的选择，马上开启全新冒险之旅吧！</p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\">佩伦势力之间的角力，让帕卫尔大陆维持着紧绷的平衡。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在这里，灰鬃的克里夫与可靠的同伴们一同生活。</p><p class=\"bb_paragraph\" style=\"text-align: center\">然而，在某个深沉寒冷的夜晚，觊觎灰鬃的宿敌黑熊发动了大规模突袭。</p><p class=\"bb_paragraph\" style=\"text-align: center\">灰鬃成员在死斗后或丧命，或被迫流散到大陆各地。</p><p class=\"bb_paragraph\" style=\"text-align: center\">失去如家人般同伴的克里夫，将带着重新集结幸存的灰鬃们，重建势力的坚定决心迈出脚步。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在这段旅途中，他将遇见新的同盟、新的威胁，以及身份不明的势力，</p><p class=\"bb_paragraph\" style=\"text-align: center\">并为对抗那些企图撼动大陆秩序的人，挑战前所未有的任务。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/294181dc9ecb5c4087bf1f553199fa91.avif?t=1794478066\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras_big/294181dc9ecb5c4087bf1f553199fa91.webp?t=1794478066 width=1560 height=81 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/14a48a0b2e19e5a2e707cc756c5d927a.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/14a48a0b2e19e5a2e707cc756c5d927a.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/14a48a0b2e19e5a2e707cc756c5d927a.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\">帕卫尔大陆——旅程的开始 邀请你一同踏入其中。绵延无尽的葱郁平原与茂密森林、</p><p class=\"bb_paragraph\" style=\"text-align: center\">到干旱的沙漠与崎岖的群山 帕卫尔充满大自然的奇观。从繁华城市的喧嚣，</p><p class=\"bb_paragraph\" style=\"text-align: center\">到无名小村的静谧，无数人都在这里延续各自的生活。沿着遍布各处、引人好奇的古老遗迹与隐藏的宝藏前行，</p><p class=\"bb_paragraph\" style=\"text-align: center\">你终将抵达天空彼端的神秘领域——“阿比斯”。在那里，一场威胁世界的神秘失衡正等待被修复。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/b34e2f26672fac172022ed8927a0f0c0.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/b34e2f26672fac172022ed8927a0f0c0.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/b34e2f26672fac172022ed8927a0f0c0.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">世界由你自由探索，众多道路等待你去发现。</p><p class=\"bb_paragraph\" style=\"text-align: center\">你可以抓住马鬃横穿草原，也可以乘坐巨龙或机器人驰骋大地；可以攀爬陡峭悬崖，也能从高处跃下自由滑行。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在无数任务、与陌生人的遇见、以及巨大的挑战与战斗等待着你的地方，你的故事将由此展开。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/deb34f7a79f77ce972dcabd11cff893d.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/deb34f7a79f77ce972dcabd11cff893d.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/deb34f7a79f77ce972dcabd11cff893d.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">《红色沙漠》的故事核心，正是克里夫。</p><p class=\"bb_paragraph\" style=\"text-align: center\">随着克里夫继续前行，两位新人物——翁卡和德米安——也将加入旅程。</p><p class=\"bb_paragraph\" style=\"text-align: center\">你可以选择游玩翁卡或德米安，自由穿行帕卫尔，并推进丰富多样的支线任务。</p><p class=\"bb_paragraph\" style=\"text-align: center\">通过每位角色独有的战斗风格、专属武器与技能，体验截然不同的探险与战斗。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/30a57c3e9d7655dc231ef943ec1e0547.avif?t=1794478066\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras_big/30a57c3e9d7655dc231ef943ec1e0547.webp?t=1794478066 width=1560 height=81 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/9061a72622eb272ec9c951e3e29bf112.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/9061a72622eb272ec9c951e3e29bf112.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/9061a72622eb272ec9c951e3e29bf112.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">《红色沙漠》残酷的战场从没有标准答案。</p><p class=\"bb_paragraph\" style=\"text-align: center\">如何组合并运用你所拥有的各类技能与装备，取决于你的选择。</p><p class=\"bb_paragraph\" style=\"text-align: center\">以强力武器发动的攻击，可与沉重的空手搏击、踢踹以及多样的投技交织，形成不断档的连招。</p><p class=\"bb_paragraph\" style=\"text-align: center\">获得剑与枪、大剑、斧、双持武器，以及多种远程武器等各式装备，</p><p class=\"bb_paragraph\" style=\"text-align: center\">用强势连招攻击施放强力技能与元素强化能力。你也能策略性运用滑行、闪避与反击，以毫不停歇的机动性掌控战局。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在一次攻击与一次移动都可能改写命运的高强度战斗中，你必须开拓属于自己的路。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/ccbc4a9252a6582db0257462c096f294.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/ccbc4a9252a6582db0257462c096f294.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/ccbc4a9252a6582db0257462c096f294.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">从冷酷无情的战士到凶猛的野兽，帕卫尔各处都潜伏着试图将你击倒的人。</p><p class=\"bb_paragraph\" style=\"text-align: center\">从令人手心冒汗的1对1战斗，到小规模混战与大规模战争，迎战各类敌人与BOSS怪，</p><p class=\"bb_paragraph\" style=\"text-align: center\">击倒并战胜一切挡在你面前的威胁。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/b660a4e2b4d060f8eb6ad8a919194842.avif?t=1794478066\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras_big/b660a4e2b4d060f8eb6ad8a919194842.webp?t=1794478066 width=1560 height=81 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/cbdb296a72ab39ee9e7af18e8bc0f89a.poster.avif?t=1794478066\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/cbdb296a72ab39ee9e7af18e8bc0f89a.webm?t=1794478066\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/extras/cbdb296a72ab39ee9e7af18e8bc0f89a.mp4?t=1794478066\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">帕卫尔并非只由战斗与探险构成的大陆。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在这里，无数细小瞬间汇聚成你的旅程，也塑造着日复一日的生活。</p><p class=\"bb_paragraph\" style=\"text-align: center\">为夺回失去的家园“佩伦”而踏上的旅程，第一步将从灰鬃营地开始。随着扩建营地，它将不再只是休息的空间，</p><p class=\"bb_paragraph\" style=\"text-align: center\">而会成为更具意义的据点。在广阔的帕卫尔大地上探险，采集资源，并通过料理、钓鱼、</p><p class=\"bb_paragraph\" style=\"text-align: center\">狩猎等多样活动补充物资，让装备得到更强的锻造与强化。</p><p class=\"bb_paragraph\" style=\"text-align: center\">在旅途中你也可以与当地居民一起游玩各种小游戏，享受片刻的悠闲时光。</p><p class=\"bb_paragraph\" style=\"text-align: center\">别忘了在开始一天之前，按当日心情设置发型与纹身；可以使用在旅途中发现或亲手制作染料，</p><p class=\"bb_paragraph\" style=\"text-align: center\">并用它变更服装颜色的自定义功能，同样不可错过。</p>",
+  "short_description": "以帕卫尔大陆为背景展开的开放世界动作冒险游戏——《红色沙漠》。 你将化身灰鬃的克里夫，踏上夺回失去的一切、从迫近的威胁中拯救世界的旅程。 驰骋广袤的野生大陆、深入隐藏的古代遗迹、行走于神秘的阿比斯领域，在战斗、探险与发现中开辟只属于你的道路。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 日语<strong>*</strong>, 韩语<strong>*</strong>, 波兰语, 俄语, 简体中文<strong>*</strong>, 西班牙语 - 拉丁美洲, 繁体中文, 葡萄牙语 - 巴西<strong>*</strong>, 土耳其语, 阿拉伯语<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72caf7e120e63fcf25b92e3b4b6477b76baffa45/header_schinese.jpg?t=1794478066",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b850aad0d2cc638245befbcff22fc9de83988321/capsule_231x87_schinese.jpg?t=1794478066",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b850aad0d2cc638245befbcff22fc9de83988321/capsule_184x69_schinese.jpg?t=1794478066",
+  "website": "https://crimsondesert.pearlabyss.com",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 64-bit\t<br></li><li><strong>处理器:</strong> Ryzen 5 2600X / i5-8500<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> RX 5500 XT / GTX 1060 <br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>存储空间:</strong> 需要 180 GB 可用空间<br></li><li><strong>声卡:</strong> Windows Compatible Audio Device<br></li><li><strong>附注事项:</strong> 必须使用SSD。</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 64-bit\t<br></li><li><strong>处理器:</strong> Ryzen 5 5600 / i5-11600K<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> RX 6700 XT / RTX 2080<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>存储空间:</strong> 需要 180 GB 可用空间<br></li><li><strong>声卡:</strong> Windows Compatible Audio Device<br></li><li><strong>附注事项:</strong> 必须使用SSD。</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 Apple 处理器<br></li><li><strong>操作系统:</strong> MacOS 15.0 or later<br></li><li><strong>处理器:</strong> Apple M2 Pro, M3, M4<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> M2 Pro, M3, M4<br></li><li><strong>存储空间:</strong> 需要 180 GB 可用空间<br></li><li><strong>声卡:</strong> macOS compatible audio device</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 Apple 处理器<br></li><li><strong>操作系统:</strong> MacOS 15.0 or later<br></li><li><strong>处理器:</strong> Apple M3 Pro, M4 Pro, M5<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> M3 Pro, M4 Pro, M5<br></li><li><strong>存储空间:</strong> 需要 180 GB 可用空间<br></li><li><strong>声卡:</strong> macOS compatible audio device</li></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "Copyright ⓒ Pearl Abyss Corp. All Rights Reserved.",
+  "drm_notice": "Denuvo Anti-tamper<br>5 different PC within a day – 机器激活限制",
+  "developers": [
+    "Pearl Abyss"
+  ],
+  "publishers": [
+    "Pearl Abyss"
+  ],
+  "price_overview": {
+    "currency": "HKD",
+    "initial": 55800,
+    "final": 44640,
+    "discount_percent": 20,
+    "initial_formatted": "HK$ 558.00",
+    "final_formatted": "HK$ 446.40"
+  },
+  "packages": [
+    1176092,
+    1418529
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 红色沙漠：增强版",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 1176092,
+          "percent_savings_text": "-20% ",
+          "percent_savings": 0,
+          "option_text": "红色沙漠：增强版 - <span class=\"discount_original_price\">HK$ 558.00</span> HK$ 446.40",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 44640
+        },
+        {
+          "packageid": 1418529,
+          "percent_savings_text": "-20% ",
+          "percent_savings": 0,
+          "option_text": "红色沙漠：增强豪华版 - <span class=\"discount_original_price\">HK$ 638.00</span> HK$ 510.40",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 51040
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 68,
+      "description": "自定义音量控制"
+    },
+    {
+      "id": 60,
+      "description": "推荐使用手柄"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 79,
+      "description": "随时保存"
+    },
+    {
+      "id": 69,
+      "description": "立体声"
+    },
+    {
+      "id": 65,
+      "description": "字幕选项"
+    },
+    {
+      "id": 70,
+      "description": "环绕声"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 61,
+      "description": "可用 HDR"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "25",
+      "description": "冒险"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b154a083ff9a746c71a1513334042e1bb9403a8b/ss_b154a083ff9a746c71a1513334042e1bb9403a8b.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b154a083ff9a746c71a1513334042e1bb9403a8b/ss_b154a083ff9a746c71a1513334042e1bb9403a8b.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/286938f408f5f0c6409f49584f33e8d497433123/ss_286938f408f5f0c6409f49584f33e8d497433123.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/286938f408f5f0c6409f49584f33e8d497433123/ss_286938f408f5f0c6409f49584f33e8d497433123.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/91f6ddd6a4cc0f704bee1956701a3f36447fe02a/ss_91f6ddd6a4cc0f704bee1956701a3f36447fe02a.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/91f6ddd6a4cc0f704bee1956701a3f36447fe02a/ss_91f6ddd6a4cc0f704bee1956701a3f36447fe02a.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/a14943bf53cb2d32075ed7c42ee50ea085e49fea/ss_a14943bf53cb2d32075ed7c42ee50ea085e49fea.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/a14943bf53cb2d32075ed7c42ee50ea085e49fea/ss_a14943bf53cb2d32075ed7c42ee50ea085e49fea.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b24b12cb001104fe90753f043a7f788c705593c2/ss_b24b12cb001104fe90753f043a7f788c705593c2.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b24b12cb001104fe90753f043a7f788c705593c2/ss_b24b12cb001104fe90753f043a7f788c705593c2.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/669119c3747653f41a46c59f213168448d094e04/ss_669119c3747653f41a46c59f213168448d094e04.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/669119c3747653f41a46c59f213168448d094e04/ss_669119c3747653f41a46c59f213168448d094e04.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/4b178bdd24ed576458116d8d3383b5352dad0fae/ss_4b178bdd24ed576458116d8d3383b5352dad0fae.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/4b178bdd24ed576458116d8d3383b5352dad0fae/ss_4b178bdd24ed576458116d8d3383b5352dad0fae.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/55e514af688f459364b3d0ffb288faf73580c8e5/ss_55e514af688f459364b3d0ffb288faf73580c8e5.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/55e514af688f459364b3d0ffb288faf73580c8e5/ss_55e514af688f459364b3d0ffb288faf73580c8e5.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/d889c95c5f37b3a081cc7be68daf4ad2ffb9e291/ss_d889c95c5f37b3a081cc7be68daf4ad2ffb9e291.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/d889c95c5f37b3a081cc7be68daf4ad2ffb9e291/ss_d889c95c5f37b3a081cc7be68daf4ad2ffb9e291.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/ab4e6544853a3ecb4e1e714b0fa706c50144fbbb/ss_ab4e6544853a3ecb4e1e714b0fa706c50144fbbb.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/ab4e6544853a3ecb4e1e714b0fa706c50144fbbb/ss_ab4e6544853a3ecb4e1e714b0fa706c50144fbbb.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 11,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/17861390a1d7e6bbf3c44854605c63d68127afac/ss_17861390a1d7e6bbf3c44854605c63d68127afac.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/17861390a1d7e6bbf3c44854605c63d68127afac/ss_17861390a1d7e6bbf3c44854605c63d68127afac.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 12,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/acbecac845c724dd50dfece5e420f5c6e4a2d171/ss_acbecac845c724dd50dfece5e420f5c6e4a2d171.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/acbecac845c724dd50dfece5e420f5c6e4a2d171/ss_acbecac845c724dd50dfece5e420f5c6e4a2d171.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 13,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/10fa299935f8baed56b2311a6d905e2a5d751fa3/ss_10fa299935f8baed56b2311a6d905e2a5d751fa3.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/10fa299935f8baed56b2311a6d905e2a5d751fa3/ss_10fa299935f8baed56b2311a6d905e2a5d751fa3.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 14,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/2fd06c82a96ba625e5e348e964e48ca372022549/ss_2fd06c82a96ba625e5e348e964e48ca372022549.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/2fd06c82a96ba625e5e348e964e48ca372022549/ss_2fd06c82a96ba625e5e348e964e48ca372022549.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 15,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/da5b8d5347b66aa994119fc7052ca43896971da9/ss_da5b8d5347b66aa994119fc7052ca43896971da9.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/da5b8d5347b66aa994119fc7052ca43896971da9/ss_da5b8d5347b66aa994119fc7052ca43896971da9.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 16,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b64711208534731f57e0a4595241cdbb43a0cbc2/ss_b64711208534731f57e0a4595241cdbb43a0cbc2.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b64711208534731f57e0a4595241cdbb43a0cbc2/ss_b64711208534731f57e0a4595241cdbb43a0cbc2.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 17,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/65dce9f0199332d1dc43aa5dd3684e1967d7a551/ss_65dce9f0199332d1dc43aa5dd3684e1967d7a551.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/65dce9f0199332d1dc43aa5dd3684e1967d7a551/ss_65dce9f0199332d1dc43aa5dd3684e1967d7a551.1920x1080.jpg?t=1794478066"
+    },
+    {
+      "id": 18,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/54b5c0b89a83fd2383b67861c148144461d5a87c/ss_54b5c0b89a83fd2383b67861c148144461d5a87c.600x338.jpg?t=1794478066",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/54b5c0b89a83fd2383b67861c148144461d5a87c/ss_54b5c0b89a83fd2383b67861c148144461d5a87c.1920x1080.jpg?t=1794478066"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257409773,
+      "name": "红色沙漠：增强版 - 官方预告片",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257409773/5ff151d0a01c60f079462d188896613a3fd1a05b/movie_600x337.jpg?t=1787809900",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3321460/1207624805/7387fb437a920655c6a7d5db91beafb4ba06ee72/1787797462/dash_av1.mpd?t=1787809900",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3321460/1207624805/7387fb437a920655c6a7d5db91beafb4ba06ee72/1787797462/dash_h264.mpd?t=1787809900",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3321460/1207624805/7387fb437a920655c6a7d5db91beafb4ba06ee72/1787797462/hls_264_master.m3u8?t=1787809900",
+      "highlight": true
+    },
+    {
+      "id": 257313827,
+      "name": "谢谢你们，各位灰鬃！",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257313827/13a3bf5c37fe011f52997ef3f01b8cc10f88faaf/movie_600x337.jpg?t=1781602382",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3321460/1600056544/cabd244bd27d7397754b9e953b3b96283932eac3/1781593390/dash_av1.mpd?t=1781602382",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3321460/1600056544/cabd244bd27d7397754b9e953b3b96283932eac3/1781593390/dash_h264.mpd?t=1781602382",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3321460/1600056544/cabd244bd27d7397754b9e953b3b96283932eac3/1781593390/hls_264_master.m3u8?t=1781602382",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 121550
+  },
+  "achievements": {
+    "total": 41,
+    "highlighted": [
+      {
+        "icon": "c05f04fc5033ff67d2078db084751b45eba3b91d.jpg",
+        "localized_name": "新手冒险家",
+        "archived": 0,
+        "hidden": 0,
+        "name": "新手冒险家",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/c05f04fc5033ff67d2078db084751b45eba3b91d.jpg"
+      },
+      {
+        "icon": "2df91d42db90145457a0561585d88108054d66f7.jpg",
+        "localized_name": "营地达人",
+        "archived": 0,
+        "hidden": 0,
+        "name": "营地达人",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/2df91d42db90145457a0561585d88108054d66f7.jpg"
+      },
+      {
+        "icon": "119768c5fce4b96db3c8a45c5b918f75844c1d2d.jpg",
+        "localized_name": "迷宫猎人",
+        "archived": 0,
+        "hidden": 0,
+        "name": "迷宫猎人",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/119768c5fce4b96db3c8a45c5b918f75844c1d2d.jpg"
+      },
+      {
+        "icon": "9c791e66809413ced99624b9e0fe2ac18d0f1101.jpg",
+        "localized_name": "高塔征服者",
+        "archived": 0,
+        "hidden": 0,
+        "name": "高塔征服者",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/9c791e66809413ced99624b9e0fe2ac18d0f1101.jpg"
+      },
+      {
+        "icon": "6abf780b94efe545a78862dd886ab29012e126e2.jpg",
+        "localized_name": "星之引路人",
+        "archived": 0,
+        "hidden": 0,
+        "name": "星之引路人",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/6abf780b94efe545a78862dd886ab29012e126e2.jpg"
+      },
+      {
+        "icon": "076ddb13bb16683a13fff314b792314a133a0ded.jpg",
+        "localized_name": "剑术大师",
+        "archived": 0,
+        "hidden": 0,
+        "name": "剑术大师",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/076ddb13bb16683a13fff314b792314a133a0ded.jpg"
+      },
+      {
+        "icon": "3b1df180431b87706ad49798cb1361b9fa5bb6e4.jpg",
+        "localized_name": "盾术大师",
+        "archived": 0,
+        "hidden": 0,
+        "name": "盾术大师",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/3b1df180431b87706ad49798cb1361b9fa5bb6e4.jpg"
+      },
+      {
+        "icon": "8c3495c4c5e0a4ae6f4475aca2cf2a0210c9b92c.jpg",
+        "localized_name": "箭术大师",
+        "archived": 0,
+        "hidden": 0,
+        "name": "箭术大师",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/8c3495c4c5e0a4ae6f4475aca2cf2a0210c9b92c.jpg"
+      },
+      {
+        "icon": "257444acc5d9411a3d3324d7cc8b814de492a070.jpg",
+        "localized_name": "枪术大师",
+        "archived": 0,
+        "hidden": 0,
+        "name": "枪术大师",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/257444acc5d9411a3d3324d7cc8b814de492a070.jpg"
+      },
+      {
+        "icon": "69affa1164fe87c2b391b5ccf54e92ad6b09d5d7.jpg",
+        "localized_name": "双手武器大师",
+        "archived": 0,
+        "hidden": 0,
+        "name": "双手武器大师",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/69affa1164fe87c2b391b5ccf54e92ad6b09d5d7.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2026 年 3 月 19 日"
+  },
+  "support_info": {
+    "url": "https://crimsondesert.pearlabyss.com",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3321460?t=1794478066",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/3eb4fa25db870d727842f0d0a3399597b6c2d22f/page_bg_raw.jpg?t=1794478066",
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Violent, Gore"
+  },
+  "ratings": {
+    "pegi": {
+      "rating": "18",
+      "descriptors": "Violence\r\nBad Language",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "oflc": {
+      "rating": "ma15",
+      "descriptors": "Strong Suicide Scenes\r\nStrong Violence\r\nStrong Coarse Language",
+      "use_age_gate": "true",
+      "required_age": "15"
+    },
+    "dejus": {
+      "rating": "18",
+      "use_age_gate": "true",
+      "required_age": "18",
+      "descriptors": "Drogas ilícitas\r\nLinguagem imprópria\r\nViolência Extrema\r\n"
+    },
+    "csrr": {
+      "rating": "R",
+      "descriptors": "Violence\r\nAlcohol and Tobacco\r\nInappropriate Language",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "usk": {
+      "rating": "18",
+      "required_age": "18",
+      "rating_id": "57853/25",
+      "descriptors": "Drastische Gewalt",
+      "use_age_gate": "true"
+    },
+    "cero": {
+      "rating": "z",
+      "descriptors": "犯罪\r\n暴力",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "kgrb": {
+      "rating": "19",
+      "descriptors": "폭력성\r\n언어의 부적절성\r\n범죄\r\n사행성",
+      "use_age_gate": "true",
+      "required_age": "19"
+    },
+    "nzoflc": {
+      "rating": "r16",
+      "descriptors": "Violence\r\nOffensive Language",
+      "required_age": "16",
+      "use_age_gate": "true"
+    },
+    "fpb": {
+      "rating": "18",
+      "descriptors": "Substance Abuse\r\nLanguage\r\nPrejudice \r\nViolence",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "mda": {
+      "rating": "M18",
+      "descriptors": "VIOLENCE\r\nCOARSE LANGUAGE",
+      "required_age": "18",
+      "use_age_gate": "true"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "18",
+      "required_age": "18",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Drastische Gewalt\nAlkohol / Tabak\nDerbe Sprache"
+    }
+  }
+}

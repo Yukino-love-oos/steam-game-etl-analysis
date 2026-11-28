@@ -1,0 +1,425 @@
+{
+  "type": "game",
+  "name": "Age of Empires IV: Anniversary Edition",
+  "steam_appid": 1466860,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    4336170,
+    3746540,
+    3067190,
+    3144890,
+    1959430,
+    2131250,
+    1797050,
+    1668560
+  ],
+  "detailed_description": "<h1>Raiders of the North DLC Available Now</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/extras/1e2997f98b47ff3c43743c76919e2df3.avif?t=1794937680\" width=616 height=353 /></span></p></p><br><h1>数字豪华版</h1><p><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/extras/8b48d1ce7cd520e651735309abce7ff2.avif?t=1794937680\" width=624 height=800 /></span><br><br>《数字豪华版》 除了《帝国时代 IV》所有好物之外，还加赠数字赠品内容：《帝国时代 IV》官方原声带、单位反制图和艺术家克雷格·穆林斯所绘制的数字画作，以及专属游戏内容：盾徽、玩家档案和纪念碑。</p><br><h1>关于游戏</h1>为了庆祝全球玩家在第一年达到数百万人，这款屡获殊荣且最受欢迎的即时战略游戏系列将随《帝国时代 IV：周年纪念版》荣耀回归，让您置身于更多史诗般历史战役的中心，塑造一个全新的世界。<br><br>《帝国时代 IV：周年纪念版》同时采用常见及创新手法，让您能在以令人惊艳 4K 视觉保真度呈现的浩大场景中拓展帝国版图，并成功带领进化版即时战略游戏迈向新世代。本作包括许多免费的新内容，例如全新的文明、新地图、游戏内更多更新和语言，以及全新的精通项目、挑战、叫嚣文件和作弊码。这些带来了惊人的价值，提供比以往版本更丰富的历史体验！<br><br>两个全新的文明，8 个新地图 – 您可以带领西非强大的马里文明，依靠他们发达的采矿和黄金产业打造强大的经济实力，建设史上最富有的贸易帝国。<br><br>或者使用奥斯曼文明集结其训练有素的军队，打造历史上存续时间最长的帝国之一，该帝国的军队包括当时全世界最大尺寸的火药攻城武器：重型火炮，这种强大的火炮足以摧毁胆敢挡在您路上的一切敌人。<br><br>运用模组自定义游戏 (测试版) - 在最新的模组编辑器测试版本中使用强大的创作者工具撰写自己的命运。打造自己的小规模战斗和多人游戏地图、制作独一无二的任务剧本、建立由资料驱动的调整包，并构思《帝国时代 IV》的全新游玩模式。<br><br>重返历史 – 当您沉浸于涵盖英格兰、中国乃至德里苏丹国等横跨世界十大文明的丰富历史场景时，这些辉煌的过去都是您追求最终胜利的序章。建造城市、管理资源并带领您的军队征战海陆，完成从黑暗时代以至文艺复兴时期共横跨 500 年历史的 4 场独特战役及其所属的 35 项任务。<br><br>适合所有玩家的一代 – 《帝国时代 IV》能为新手玩家带来愉快的游戏体验，内含专供学习即时战略游戏精华的教程系统，以及特别设计的战役故事模式，让新手玩家能轻松完成设置、获得胜利；而其全新游戏机制、进化策略及战斗技术对资深玩家而言也不乏挑战性。<br><br>挑战世界 – 立即上线就可使用 PVP 和 PVE 多人游戏模式 (包括排名赛季等)，与最多 7 名好友进行竞赛、合作或观战。<br><br>选择历史人物，共同成就非凡道路 – 不论是重新体验圣女贞德击败英格兰人的冒险旅程，或以成吉思汗的身份指挥强大蒙古军队征服整个亚洲，都由您主!您的每一个决定都是左右历史成败的关键。",
+  "about_the_game": "为了庆祝全球玩家在第一年达到数百万人，这款屡获殊荣且最受欢迎的即时战略游戏系列将随《帝国时代 IV：周年纪念版》荣耀回归，让您置身于更多史诗般历史战役的中心，塑造一个全新的世界。<br />\r\n<br />\r\n《帝国时代 IV：周年纪念版》同时采用常见及创新手法，让您能在以令人惊艳 4K 视觉保真度呈现的浩大场景中拓展帝国版图，并成功带领进化版即时战略游戏迈向新世代。本作包括许多免费的新内容，例如全新的文明、新地图、游戏内更多更新和语言，以及全新的精通项目、挑战、叫嚣文件和作弊码。这些带来了惊人的价值，提供比以往版本更丰富的历史体验！<br />\r\n<br />\r\n两个全新的文明，8 个新地图 – 您可以带领西非强大的马里文明，依靠他们发达的采矿和黄金产业打造强大的经济实力，建设史上最富有的贸易帝国。<br />\r\n<br />\r\n或者使用奥斯曼文明集结其训练有素的军队，打造历史上存续时间最长的帝国之一，该帝国的军队包括当时全世界最大尺寸的火药攻城武器：重型火炮，这种强大的火炮足以摧毁胆敢挡在您路上的一切敌人。<br />\r\n<br />\r\n运用模组自定义游戏 (测试版) - 在最新的模组编辑器测试版本中使用强大的创作者工具撰写自己的命运。打造自己的小规模战斗和多人游戏地图、制作独一无二的任务剧本、建立由资料驱动的调整包，并构思《帝国时代 IV》的全新游玩模式。<br />\r\n<br />\r\n重返历史 – 当您沉浸于涵盖英格兰、中国乃至德里苏丹国等横跨世界十大文明的丰富历史场景时，这些辉煌的过去都是您追求最终胜利的序章。建造城市、管理资源并带领您的军队征战海陆，完成从黑暗时代以至文艺复兴时期共横跨 500 年历史的 4 场独特战役及其所属的 35 项任务。<br />\r\n<br />\r\n适合所有玩家的一代 – 《帝国时代 IV》能为新手玩家带来愉快的游戏体验，内含专供学习即时战略游戏精华的教程系统，以及特别设计的战役故事模式，让新手玩家能轻松完成设置、获得胜利；而其全新游戏机制、进化策略及战斗技术对资深玩家而言也不乏挑战性。<br />\r\n<br />\r\n挑战世界 – 立即上线就可使用 PVP 和 PVE 多人游戏模式 (包括排名赛季等)，与最多 7 名好友进行竞赛、合作或观战。<br />\r\n<br />\r\n选择历史人物，共同成就非凡道路 – 不论是重新体验圣女贞德击败英格兰人的冒险旅程，或以成吉思汗的身份指挥强大蒙古军队征服整个亚洲，都由您主!您的每一个决定都是左右历史成败的关键。",
+  "short_description": "最受欢迎的即时战略游戏之一将随《帝国时代 IV》荣耀回归，让您置身于塑造现代世界的史诗般历史战役的中心。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语<strong>*</strong>, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 日语, 韩语<strong>*</strong>, 葡萄牙语 - 巴西<strong>*</strong>, 俄语, 简体中文<strong>*</strong>, 西班牙语 - 拉丁美洲<strong>*</strong>, 繁体中文, 土耳其语, 越南语, 捷克语, 丹麦语, 荷兰语, 芬兰语, 希腊语, 匈牙利语, 挪威语, 波兰语, 葡萄牙语 - 葡萄牙, 瑞典语, 印地语, 马来语<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg?t=1794937680",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/capsule_231x87.jpg?t=1794937680",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/capsule_184x69.jpg?t=1794937680",
+  "website": "https://www.ageofempires.com/",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 64bit | Windows 11 64bit<br></li><li><strong>处理器:</strong> Intel Core i5-6300U or AMD Ryzen 5 2400G | CPU with AVX support required<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> Intel HD 520 or AMD Radeon RX Vega 11<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>存储空间:</strong> 需要 50 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 64bit | Windows 11 64bit<br></li><li><strong>处理器:</strong> 3.6 GHz 6-core (Intel i5) or AMD Ryzen 5 1600 | CPU with AVX support required<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> Nvidia GeForce 970 GPU or AMD Radeon RX 570 GPU with 4GB of VRAM<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>存储空间:</strong> 需要 50 GB 可用空间<br></li><li><strong>附注事项:</strong> 4 GB of video RAM and 16 GB of system RAM</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "© 2024 Microsoft. Microsoft, World’s Edge, Age of Empires, and the Age of Empires logo are trademarks of the Microsoft group of companies. All rights reserved. Acceptance of Microsoft Services Agreement and Privacy Statement required to play. Features and system requirements may vary by country and are subject to change or retirement over time. Microsoft Services Agreement | Microsoft Privacy Statement",
+  "developers": [
+    "World's Edge",
+    "Relic Entertainment",
+    "Forgotten Empires",
+    "Climax Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 17900,
+    "final": 6265,
+    "discount_percent": 65,
+    "initial_formatted": "¥ 179.00",
+    "final_formatted": "¥ 62.65"
+  },
+  "packages": [
+    587467,
+    587469
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 Age of Empires IV: Anniversary Edition",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 587467,
+          "percent_savings_text": "-65% ",
+          "percent_savings": 0,
+          "option_text": "Age of Empires IV - <span class=\"discount_original_price\">¥ 179.00</span> ¥ 62.65",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 6265
+        },
+        {
+          "packageid": 587469,
+          "percent_savings_text": "-65% ",
+          "percent_savings": 0,
+          "option_text": "Age of Empires IV: Digital Deluxe Edition - <span class=\"discount_original_price\">¥ 224.00</span> ¥ 78.40",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 7840
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "metacritic": {
+    "score": 81,
+    "url": "https://www.metacritic.com/game/pc/age-of-empires-iv?ftag=MCD-06-10aaa1f"
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 27,
+      "description": "跨平台多人"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 58,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 59,
+      "description": "Steam 输入 API 支持"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "2",
+      "description": "策略"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_2ae5b5a2a779c31e3acae486ec359b0d9087bc8c.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_2ae5b5a2a779c31e3acae486ec359b0d9087bc8c.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_5384805fa5d365b069f197498269fabd7143cb4c.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_5384805fa5d365b069f197498269fabd7143cb4c.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_4da9632574ab355b1a581190c262d21a1d3248ba.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_4da9632574ab355b1a581190c262d21a1d3248ba.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_48195285a60c6208f8bd722f74c556b9a224f4b0.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_48195285a60c6208f8bd722f74c556b9a224f4b0.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_758b154dbd4cbfc943ba34010f514348580968c7.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_758b154dbd4cbfc943ba34010f514348580968c7.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_c1284fc0ac8145df0811411adbbe9ab0ed512fef.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_c1284fc0ac8145df0811411adbbe9ab0ed512fef.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_4d48fbd0aa828322c76239c03c591181c69b3049.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_4d48fbd0aa828322c76239c03c591181c69b3049.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_71e788f069dd226f40ce6dd7cce06430abbaf918.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_71e788f069dd226f40ce6dd7cce06430abbaf918.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_c25da9518ef1b2111a7fc370ed118a798bd26d9d.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_c25da9518ef1b2111a7fc370ed118a798bd26d9d.1920x1080.jpg?t=1794937680"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_211aff1f8fc934d486c017920dfce676abb06a52.600x338.jpg?t=1794937680",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/ss_211aff1f8fc934d486c017920dfce676abb06a52.1920x1080.jpg?t=1794937680"
+    }
+  ],
+  "movies": [
+    {
+      "id": 256913281,
+      "name": "Age IV Anniversary Launch Trailer (10/2022)",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256913281/movie.293x165.jpg?t=1666907093",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1466860/508877/3b34a780bf9c93550bcbdb69b2c251f2445497b0/1750692421/dash_av1.mpd?t=1666907093",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/508877/3b34a780bf9c93550bcbdb69b2c251f2445497b0/1750692421/dash_h264.mpd?t=1666907093",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/508877/3b34a780bf9c93550bcbdb69b2c251f2445497b0/1750692421/hls_264_master.m3u8?t=1666907093",
+      "highlight": true
+    },
+    {
+      "id": 256858859,
+      "name": "Age of Empires IV Post-Launch Trailer - No Rating",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256858859/movie.293x165.jpg?t=1636080473",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1466860/414295/f6ef49ca08ef02a674cfd615318e2809e80ce59b/1750692401/dash_av1.mpd?t=1636080473",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/414295/f6ef49ca08ef02a674cfd615318e2809e80ce59b/1750692401/dash_h264.mpd?t=1636080473",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/414295/f6ef49ca08ef02a674cfd615318e2809e80ce59b/1750692401/hls_264_master.m3u8?t=1636080473",
+      "highlight": false
+    },
+    {
+      "id": 256838714,
+      "name": "Xbox Game Showcase Trailer - June 2021",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838714/movie.293x165.jpg?t=1623614101",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1466860/376799/2cd8c10e4bfc585ff9891ec3e7b1de6ebdb6ab29/1750692396/dash_av1.mpd?t=1623614101",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/376799/2cd8c10e4bfc585ff9891ec3e7b1de6ebdb6ab29/1750692396/dash_h264.mpd?t=1623614101",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/376799/2cd8c10e4bfc585ff9891ec3e7b1de6ebdb6ab29/1750692396/hls_264_master.m3u8?t=1623614101",
+      "highlight": false
+    },
+    {
+      "id": 256902931,
+      "name": "Ottomans and Malians - Announce",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256902931/movie.293x165.jpg?t=1686763588",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1466860/491239/9ee64d28db4572687a522e1e9ce39a1c7af3f93f/1750692413/dash_av1.mpd?t=1686763588",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/491239/9ee64d28db4572687a522e1e9ce39a1c7af3f93f/1750692413/dash_h264.mpd?t=1686763588",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/491239/9ee64d28db4572687a522e1e9ce39a1c7af3f93f/1750692413/hls_264_master.m3u8?t=1686763588",
+      "highlight": false
+    },
+    {
+      "id": 256913294,
+      "name": "Season 3 - Launch Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256913294/movie.293x165.jpg?t=1666907098",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1466860/508899/47ee4eea8354b333850dbb45735343363708400b/1750692429/dash_av1.mpd?t=1666907098",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/508899/47ee4eea8354b333850dbb45735343363708400b/1750692429/dash_h264.mpd?t=1666907098",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/508899/47ee4eea8354b333850dbb45735343363708400b/1750692429/hls_264_master.m3u8?t=1666907098",
+      "highlight": false
+    },
+    {
+      "id": 256952877,
+      "name": "Season 5 - Launch Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256952877/movie.293x165.jpg?t=1686763583",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1466860/578220/a180d0b82d95372eff04c8bdbcafcfe85f81679b/1750692429/dash_av1.mpd?t=1686763583",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/578220/a180d0b82d95372eff04c8bdbcafcfe85f81679b/1750692429/dash_h264.mpd?t=1686763583",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1466860/578220/a180d0b82d95372eff04c8bdbcafcfe85f81679b/1750692429/hls_264_master.m3u8?t=1686763583",
+      "highlight": false
+    }
+  ],
+  "recommendations": {
+    "total": 73384
+  },
+  "achievements": {
+    "total": 195,
+    "highlighted": [
+      {
+        "icon": "a51c21d6563c95bcbdf21d1c5252ed45802ce01d.jpg",
+        "localized_name": "帝国崛起",
+        "archived": 0,
+        "hidden": 0,
+        "name": "帝国崛起",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/a51c21d6563c95bcbdf21d1c5252ed45802ce01d.jpg"
+      },
+      {
+        "icon": "2341aa974fb9d279d361477db4c360ca16b11f02.jpg",
+        "localized_name": "王国陨落",
+        "archived": 0,
+        "hidden": 0,
+        "name": "王国陨落",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/2341aa974fb9d279d361477db4c360ca16b11f02.jpg"
+      },
+      {
+        "icon": "658480662c2b1a1cabbe56131317021751365e03.jpg",
+        "localized_name": "全新时代",
+        "archived": 0,
+        "hidden": 0,
+        "name": "全新时代",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/658480662c2b1a1cabbe56131317021751365e03.jpg"
+      },
+      {
+        "icon": "be6b32ebe789165f3a5990978c6aace12f8bd945.jpg",
+        "localized_name": "诺曼人",
+        "archived": 0,
+        "hidden": 0,
+        "name": "诺曼人",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/be6b32ebe789165f3a5990978c6aace12f8bd945.jpg"
+      },
+      {
+        "icon": "eec7418ddd1b9005fc4c91d22854ff13ad5d3ec7.jpg",
+        "localized_name": "百年战争",
+        "archived": 0,
+        "hidden": 0,
+        "name": "百年战争",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/eec7418ddd1b9005fc4c91d22854ff13ad5d3ec7.jpg"
+      },
+      {
+        "icon": "15c00a5039bd3fe14b84bcc75ee6c2a257d9a387.jpg",
+        "localized_name": "蒙古帝国",
+        "archived": 0,
+        "hidden": 0,
+        "name": "蒙古帝国",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/15c00a5039bd3fe14b84bcc75ee6c2a257d9a387.jpg"
+      },
+      {
+        "icon": "4ad5607ff42ebe9be57feb5101208c29ecb605d5.jpg",
+        "localized_name": "莫斯科的崛起",
+        "archived": 0,
+        "hidden": 0,
+        "name": "莫斯科的崛起",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/4ad5607ff42ebe9be57feb5101208c29ecb605d5.jpg"
+      },
+      {
+        "icon": "06445819bdbd109d1cda4f4560df7029a989b4b3.jpg",
+        "localized_name": "帝国时代 IV 战役",
+        "archived": 0,
+        "hidden": 0,
+        "name": "帝国时代 IV 战役",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/06445819bdbd109d1cda4f4560df7029a989b4b3.jpg"
+      },
+      {
+        "icon": "24c49aa46dcfc9dcfffd1f48744809a1bcc903e9.jpg",
+        "localized_name": "反击掠夺者",
+        "archived": 0,
+        "hidden": 0,
+        "name": "反击掠夺者",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/24c49aa46dcfc9dcfffd1f48744809a1bcc903e9.jpg"
+      },
+      {
+        "icon": "9e549940a2059c96dd37878759084f4cb296a29b.jpg",
+        "localized_name": "骑士精神",
+        "archived": 0,
+        "hidden": 0,
+        "name": "骑士精神",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1466860/9e549940a2059c96dd37878759084f4cb296a29b.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2021 年 10 月 28 日"
+  },
+  "support_info": {
+    "url": "https://www.ageofempires.com/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1466860?t=1794937680",
+  "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1466860?t=1794937680",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "t",
+      "descriptors": "Mild Blood\r\nMild Violence",
+      "interactive_elements": "Users Interact"
+    },
+    "usk": {
+      "rating": "12"
+    },
+    "oflc": {
+      "rating": "pg",
+      "descriptors": "Mild themes and violence\r\nOnline interactivity"
+    },
+    "nzoflc": {
+      "rating": "pg",
+      "descriptors": "Mild themes and violence\r\nOnline interactivity"
+    },
+    "dejus": {
+      "rating": "12",
+      "descriptors": "Violência"
+    },
+    "pegi": {
+      "rating": "12",
+      "descriptors": "Violence"
+    },
+    "cero": {
+      "rating": "c",
+      "descriptors": "Crime"
+    },
+    "kgrb": {
+      "rating": "12",
+      "descriptors": "Violence"
+    },
+    "fpb": {
+      "rating": "16",
+      "descriptors": "Competitive Intensity\r\nPrejudice\r\nViolence"
+    },
+    "csrr": {
+      "rating": "C15",
+      "descriptors": "Violence"
+    },
+    "crl": {
+      "rating": "12"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "16",
+      "required_age": "16",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Gewalt"
+    }
+  }
+}

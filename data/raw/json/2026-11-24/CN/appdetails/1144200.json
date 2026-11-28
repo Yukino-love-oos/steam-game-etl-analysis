@@ -1,0 +1,384 @@
+{
+  "type": "game",
+  "name": "Ready or Not",
+  "steam_appid": 1144200,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    4224910,
+    3174120,
+    3015760,
+    3089910,
+    5326990
+  ],
+  "detailed_description": "<h2 class=\"bb_tag\" >成为精英SWAT指挥官，在被混乱和腐败淹没的城市里带来秩序。</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >带领一队训练有素的SWAT警员执行难以预测的高风险任务，打击凶残的罪犯，防止城市陷入混乱。装备源自真实世界的武器和装备，执行受当前事件启发的任务，打击凶残的洛斯苏埃诺斯犯罪分子。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >从小队选择到战术突破和交战，每一个决定都将决定生死。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >准备好了吗？</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >游戏特色</p><p class=\"bb_paragraph\" ><strong>临阵指挥</strong></p><p class=\"bb_paragraph\" >《Ready or Not》提供了身临其境的SWAT特警体验。为团队配备真实武器和装备，前往执行受现实世界启发的高风险任务，拿下潜藏着未知犯罪威胁和可能平民的地点。每项任务都会对战术精准水平与态势感知能力发起挑战。来自已知和隐蔽威胁的子弹会与环境产生真实反应，穿透墙壁、家具以及人体。小心背后，清理角落，逮捕危险分子，拯救无辜群众。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>警徽之重</strong></p><p class=\"bb_paragraph\" >SWAT指挥官肩负着打击洛斯苏埃诺斯犯罪与腐败现象，阻止其裹挟该市市民的重任。每一个战术决策都至关重要，每一个战场后果都需要自行承担。战场上的选择决定着任务成败、小队存亡和人质安全。队友和人质的死亡，会给幸存队员造成沉重的心理创伤，影响了其战场表现，甚至会彻底葬送职业生涯。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>真实的战术游戏体验</strong></p><p class=\"bb_paragraph\" >《Ready or Not》是一款原汁原味的战术射击游戏。每次任务都是生死攸关的高风险行动。从战略角度出发挑选精英警员，组建SWAT小队，配备合适的武器和装备，灵活运用战术手段攻破犯罪分子据点，在遍布生命威胁的高压场景中快速识别和消除威胁。遵循交战规则，与团队充分沟通，精准执行每项指令——只有准备不周的人才会失败。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>任务即故事</strong></p><p class=\"bb_paragraph\" >《Ready or Not》通过多任务交织的故事情节直面真实的犯罪世界，揭露人口贩卖、贩毒、非法军火交易、极端主义和恐怖主义的可怕之处。在面对洛斯苏埃诺斯最卑劣的罪犯时，您必须要平衡自己的职责与良知，在规定的界限内行动，在道德的困境中挣扎。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>跨平台作战</strong></p><p class=\"bb_paragraph\" >与好友组队，遏制城市中的犯罪浪潮。有了跨平台游玩功能的助力，《Ready or Not》支持最多五名玩家的全平台合作战术体验。高效沟通，强化战术精准度，与小队成员相互保护，成功完成任务。</p>",
+  "about_the_game": "<h2 class=\"bb_tag\" >成为精英SWAT指挥官，在被混乱和腐败淹没的城市里带来秩序。</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >带领一队训练有素的SWAT警员执行难以预测的高风险任务，打击凶残的罪犯，防止城市陷入混乱。装备源自真实世界的武器和装备，执行受当前事件启发的任务，打击凶残的洛斯苏埃诺斯犯罪分子。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >从小队选择到战术突破和交战，每一个决定都将决定生死。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >准备好了吗？</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >游戏特色</p><p class=\"bb_paragraph\" ><strong>临阵指挥</strong></p><p class=\"bb_paragraph\" >《Ready or Not》提供了身临其境的SWAT特警体验。为团队配备真实武器和装备，前往执行受现实世界启发的高风险任务，拿下潜藏着未知犯罪威胁和可能平民的地点。每项任务都会对战术精准水平与态势感知能力发起挑战。来自已知和隐蔽威胁的子弹会与环境产生真实反应，穿透墙壁、家具以及人体。小心背后，清理角落，逮捕危险分子，拯救无辜群众。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>警徽之重</strong></p><p class=\"bb_paragraph\" >SWAT指挥官肩负着打击洛斯苏埃诺斯犯罪与腐败现象，阻止其裹挟该市市民的重任。每一个战术决策都至关重要，每一个战场后果都需要自行承担。战场上的选择决定着任务成败、小队存亡和人质安全。队友和人质的死亡，会给幸存队员造成沉重的心理创伤，影响了其战场表现，甚至会彻底葬送职业生涯。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>真实的战术游戏体验</strong></p><p class=\"bb_paragraph\" >《Ready or Not》是一款原汁原味的战术射击游戏。每次任务都是生死攸关的高风险行动。从战略角度出发挑选精英警员，组建SWAT小队，配备合适的武器和装备，灵活运用战术手段攻破犯罪分子据点，在遍布生命威胁的高压场景中快速识别和消除威胁。遵循交战规则，与团队充分沟通，精准执行每项指令——只有准备不周的人才会失败。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>任务即故事</strong></p><p class=\"bb_paragraph\" >《Ready or Not》通过多任务交织的故事情节直面真实的犯罪世界，揭露人口贩卖、贩毒、非法军火交易、极端主义和恐怖主义的可怕之处。在面对洛斯苏埃诺斯最卑劣的罪犯时，您必须要平衡自己的职责与良知，在规定的界限内行动，在道德的困境中挣扎。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>跨平台作战</strong></p><p class=\"bb_paragraph\" >与好友组队，遏制城市中的犯罪浪潮。有了跨平台游玩功能的助力，《Ready or Not》支持最多五名玩家的全平台合作战术体验。高效沟通，强化战术精准度，与小队成员相互保护，成功完成任务。</p>",
+  "short_description": "洛斯苏埃诺斯市——LSPD报告称，泛洛斯苏埃诺斯地区的暴力犯罪事件急剧增加。警局已派遣SWAT小队应对包括人质危机、炸弹威胁、嫌犯固守在内的各类高危情形。建议广大市民非必要不外出。",
+  "supported_languages": "英语<strong>*</strong>, 法语, 德语, 韩语, 简体中文, 意大利语, 西班牙语 - 西班牙, 日语, 波兰语, 葡萄牙语 - 葡萄牙, 土耳其语, 俄语<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1790846188",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2f6ca7ad511531beb421122efb376141f068ebbb/capsule_231x87.jpg?t=1790846188",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2f6ca7ad511531beb421122efb376141f068ebbb/capsule_184x69.jpg?t=1790846188",
+  "website": "https://voidinteractive.net",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10, Windows 11<br></li><li><strong>处理器:</strong> Intel Core i5-4430 / AMD FX-6300<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 60 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> 64-bit Windows 10, 64-bit Windows 11<br></li><li><strong>处理器:</strong> AMD Ryzen 5-1600 / Intel Core i5-7600K<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> Nvidia GTX 1060 6GB or better<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 60 GB 可用空间</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "Ready or Not © VOID Interactive Ltd",
+  "developers": [
+    "VOID Interactive"
+  ],
+  "publishers": [
+    "VOID Interactive"
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 15900,
+    "final": 7950,
+    "discount_percent": 50,
+    "initial_formatted": "¥ 159.00",
+    "final_formatted": "¥ 79.50"
+  },
+  "packages": [
+    389471,
+    1559731
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 Ready or Not",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 389471,
+          "percent_savings_text": "-50% ",
+          "percent_savings": 0,
+          "option_text": "Ready Or Not - <span class=\"discount_original_price\">¥ 159.00</span> ¥ 79.50",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 7950
+        },
+        {
+          "packageid": 1559731,
+          "percent_savings_text": "-50% ",
+          "percent_savings": 0,
+          "option_text": "Ready or Not: Digital Deluxe Edition - <span class=\"discount_original_price\">¥ 238.00</span> ¥ 119.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 11900
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 55,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 56,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 58,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "25",
+      "description": "冒险"
+    },
+    {
+      "id": "23",
+      "description": "独立"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/88aec4ee3fba8860070370032495e0c9ff87a607/ss_88aec4ee3fba8860070370032495e0c9ff87a607.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/88aec4ee3fba8860070370032495e0c9ff87a607/ss_88aec4ee3fba8860070370032495e0c9ff87a607.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/8003fd0791fbaaef24bb3da768603eca92449a4d/ss_8003fd0791fbaaef24bb3da768603eca92449a4d.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/8003fd0791fbaaef24bb3da768603eca92449a4d/ss_8003fd0791fbaaef24bb3da768603eca92449a4d.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_795edc39907b6c6aba8db40fcb34cc0eb27f5547.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_795edc39907b6c6aba8db40fcb34cc0eb27f5547.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/29c4fc0ed7925fb34a32cbc95c4519311420f439/ss_29c4fc0ed7925fb34a32cbc95c4519311420f439.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/29c4fc0ed7925fb34a32cbc95c4519311420f439/ss_29c4fc0ed7925fb34a32cbc95c4519311420f439.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/bbcb0ea9c2d360a3492af71ce3a4f07df2eb5b6e/ss_bbcb0ea9c2d360a3492af71ce3a4f07df2eb5b6e.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/bbcb0ea9c2d360a3492af71ce3a4f07df2eb5b6e/ss_bbcb0ea9c2d360a3492af71ce3a4f07df2eb5b6e.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_f0e0b11fa6f1bf6b436f1e17cd3f72f956180405.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_f0e0b11fa6f1bf6b436f1e17cd3f72f956180405.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_873f74f54ca8ce5f4ac7d675563129417a1fd0c9.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_873f74f54ca8ce5f4ac7d675563129417a1fd0c9.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_4b928ab5fa37af0ef9d0cf0727e76d1a2cd5d6c1.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/ss_4b928ab5fa37af0ef9d0cf0727e76d1a2cd5d6c1.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/987e58774c746af82402934262e23c887977ebe9/ss_987e58774c746af82402934262e23c887977ebe9.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/987e58774c746af82402934262e23c887977ebe9/ss_987e58774c746af82402934262e23c887977ebe9.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/21c748dc43e90596677fac5e690ca2679c94bc7d/ss_21c748dc43e90596677fac5e690ca2679c94bc7d.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/21c748dc43e90596677fac5e690ca2679c94bc7d/ss_21c748dc43e90596677fac5e690ca2679c94bc7d.1920x1080.jpg?t=1790846188"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/819d4272f95196ae9be6f1571fe03d9edccff17f/ss_819d4272f95196ae9be6f1571fe03d9edccff17f.600x338.jpg?t=1790846188",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/819d4272f95196ae9be6f1571fe03d9edccff17f/ss_819d4272f95196ae9be6f1571fe03d9edccff17f.1920x1080.jpg?t=1790846188"
+    }
+  ],
+  "movies": [
+    {
+      "id": 256987629,
+      "name": "Are you Ready?",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256987629/movie.293x165.jpg?t=1702510541",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1144200/638244/12f8bb50a5d59521ffec9607bd2b6df0ae6b16a5/1750627363/dash_av1.mpd?t=1702510541",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/638244/12f8bb50a5d59521ffec9607bd2b6df0ae6b16a5/1750627363/dash_h264.mpd?t=1702510541",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/638244/12f8bb50a5d59521ffec9607bd2b6df0ae6b16a5/1750627363/hls_264_master.m3u8?t=1702510541",
+      "highlight": true
+    },
+    {
+      "id": 256956326,
+      "name": "Streamer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256956326/movie.293x165.jpg?t=1688390709",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1144200/584012/a50e981798bfcaf98d7952e79e497f99c90f4756/1750628437/dash_av1.mpd?t=1688390709",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/584012/a50e981798bfcaf98d7952e79e497f99c90f4756/1750628437/dash_h264.mpd?t=1688390709",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/584012/a50e981798bfcaf98d7952e79e497f99c90f4756/1750628437/hls_264_master.m3u8?t=1688390709",
+      "highlight": true
+    },
+    {
+      "id": 256923857,
+      "name": "Neon Tomb",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256923857/movie.293x165.jpg?t=1688390713",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1144200/526990/4f0ee613d625e8ec4939251d6299e99480c4b56a/1750627336/dash_av1.mpd?t=1688390713",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/526990/4f0ee613d625e8ec4939251d6299e99480c4b56a/1750627336/dash_h264.mpd?t=1688390713",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/526990/4f0ee613d625e8ec4939251d6299e99480c4b56a/1750627336/hls_264_master.m3u8?t=1688390713",
+      "highlight": true
+    },
+    {
+      "id": 256894227,
+      "name": "AI Update Teaser 2",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256894227/movie.293x165.jpg?t=1656646873",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1144200/476073/383fde27bb726787c64cd146b86b7e736fede00c/1750627316/dash_av1.mpd?t=1656646873",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/476073/383fde27bb726787c64cd146b86b7e736fede00c/1750627316/dash_h264.mpd?t=1656646873",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/476073/383fde27bb726787c64cd146b86b7e736fede00c/1750627316/hls_264_master.m3u8?t=1656646873",
+      "highlight": true
+    },
+    {
+      "id": 256920171,
+      "name": "ADAM Update Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256920171/movie.293x165.jpg?t=1688390717",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1144200/520545/e63e098eef2a34b02ab93aef160a3cc31fd59e1c/1750627330/dash_av1.mpd?t=1688390717",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/520545/e63e098eef2a34b02ab93aef160a3cc31fd59e1c/1750627330/dash_h264.mpd?t=1688390717",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1144200/520545/e63e098eef2a34b02ab93aef160a3cc31fd59e1c/1750627330/hls_264_master.m3u8?t=1688390717",
+      "highlight": false
+    }
+  ],
+  "recommendations": {
+    "total": 269399
+  },
+  "achievements": {
+    "total": 66,
+    "highlighted": [
+      {
+        "icon": "0003116331dc9fa164a519f692d30d12fec3dde9.jpg",
+        "localized_name": "First Arrest",
+        "archived": 0,
+        "hidden": 0,
+        "name": "First Arrest",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/0003116331dc9fa164a519f692d30d12fec3dde9.jpg"
+      },
+      {
+        "icon": "baa2a32bfc29e9447596bd45472953a988c442f7.jpg",
+        "localized_name": "The War",
+        "archived": 0,
+        "hidden": 0,
+        "name": "The War",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/baa2a32bfc29e9447596bd45472953a988c442f7.jpg"
+      },
+      {
+        "icon": "a24aea602a98344efb27de36e2d144847ae5d15c.jpg",
+        "localized_name": "The Decaying City",
+        "archived": 0,
+        "hidden": 0,
+        "name": "The Decaying City",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/a24aea602a98344efb27de36e2d144847ae5d15c.jpg"
+      },
+      {
+        "icon": "2e182b922591fbd7b150419826176e240352c1e1.jpg",
+        "localized_name": "The Left Behind",
+        "archived": 0,
+        "hidden": 0,
+        "name": "The Left Behind",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/2e182b922591fbd7b150419826176e240352c1e1.jpg"
+      },
+      {
+        "icon": "54d701e2aea434dbbeada2d29b7d534c0326d1cd.jpg",
+        "localized_name": "The Abducted",
+        "archived": 0,
+        "hidden": 0,
+        "name": "The Abducted",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/54d701e2aea434dbbeada2d29b7d534c0326d1cd.jpg"
+      },
+      {
+        "icon": "59911d94f75586aa8f0c0f2c7625b1e1f2437894.jpg",
+        "localized_name": "The Exploited",
+        "archived": 0,
+        "hidden": 0,
+        "name": "The Exploited",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/59911d94f75586aa8f0c0f2c7625b1e1f2437894.jpg"
+      },
+      {
+        "icon": "fb8f19ef3a5d49451e89c9b436ec0ecec787849f.jpg",
+        "localized_name": "Medal of Valor",
+        "archived": 0,
+        "hidden": 0,
+        "name": "Medal of Valor",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/fb8f19ef3a5d49451e89c9b436ec0ecec787849f.jpg"
+      },
+      {
+        "icon": "81ea23d20ae8b26bf5b5a8cda6affb9d94aed40b.jpg",
+        "localized_name": "The World",
+        "archived": 0,
+        "hidden": 0,
+        "name": "The World",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/81ea23d20ae8b26bf5b5a8cda6affb9d94aed40b.jpg"
+      },
+      {
+        "icon": "cd3a3d52a679a3be88a4dca54ebe21bf0ea09181.jpg",
+        "localized_name": "The Hermit",
+        "archived": 0,
+        "hidden": 0,
+        "name": "The Hermit",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/cd3a3d52a679a3be88a4dca54ebe21bf0ea09181.jpg"
+      },
+      {
+        "icon": "933403485beddf9371034b2264f5f37200aeb5c0.jpg",
+        "localized_name": "The Hanged Man",
+        "archived": 0,
+        "hidden": 0,
+        "name": "The Hanged Man",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1144200/933403485beddf9371034b2264f5f37200aeb5c0.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2023 年 12 月 13 日"
+  },
+  "support_info": {
+    "url": "https://voidinteractive.net/",
+    "email": "support@voidinteractive.net"
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1144200?t=1790846188",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/page_bg_raw.jpg?t=1790846188",
+  "content_descriptors": {
+    "ids": [
+      1,
+      2,
+      5
+    ],
+    "notes": "Given the graphic nature of the game and the gritty realism it portrays, the game is for mature audiences. We will also strongly recommend that people who have experienced personal traumatic events from criminal violence, hostage situations or terrorism refrain from playing. At its core, the game honors the work of dedicated law enforcement officers across the world and in no way intends on glorifying cowardly criminal acts."
+  },
+  "ratings": {
+    "dejus": {
+      "rating": "18",
+      "descriptors": "Violência Extrema\r\nDrogas ilícitas\r\nConteúdo sexual",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "oflc": {
+      "rating": "r18",
+      "descriptors": "References to sexual violence, online Interactivity and chat",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "18",
+      "required_age": "18",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Drastische Gewalt\nDrogen\nDerbe Sprache"
+    }
+  }
+}

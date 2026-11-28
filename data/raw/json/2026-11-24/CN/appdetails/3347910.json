@@ -1,0 +1,325 @@
+{
+  "type": "game",
+  "name": "Rat Game",
+  "steam_appid": 3347910,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    5472970
+  ],
+  "detailed_description": "<h2 class=\"bb_tag\" >游戏概览 📙</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >非对称在线多人玩法：1 名厨师对抗 2 到 7 只老鼠</p></li><li><p class=\"bb_paragraph\" >与真人玩家或机械厨师展开对抗</p></li><li><p class=\"bb_paragraph\" >地图各处彼此相连，任务与秘密散布其中</p></li><li><p class=\"bb_paragraph\" >约 3 小时的游玩体验</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >哎呀，有老鼠！！！🐀</h2><p class=\"bb_paragraph\" >厨师执意要把老鼠赶尽杀绝，老鼠们自然不会坐以待毙。钻进隐秘通道，藏身阴暗角落，在偌大的餐厅里与厨师斗智斗勇。2-8 只老鼠一起行动，咬断电线、堵住马桶、骇入电脑！只要能让餐厅关门大吉，怎么做都可以！</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/5cb17d501bb8bd69353a989863643a6f.poster.avif?t=1793365217\" width=780 height=272 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/5cb17d501bb8bd69353a989863643a6f.webm?t=1793365217\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/5cb17d501bb8bd69353a989863643a6f.mp4?t=1793365217\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >准备下锅吧老鼠们！！！👨‍🍳</h2><p class=\"bb_paragraph\" >老鼠们正在祸害你视若珍宝的家族餐厅。四处搜寻，仔细聆听它们爪子的抓挠声，瞅准时机抓住它们，再把它们关进笼子里。真拿它们没办法时，别忘了你还有手枪。灭鼠时间到了！</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/9eafe4be39135684e283c1c5d8e8330e.poster.avif?t=1793365217\" width=780 height=272 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/9eafe4be39135684e283c1c5d8e8330e.webm?t=1793365217\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/9eafe4be39135684e283c1c5d8e8330e.mp4?t=1793365217\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >打倒机械厨师！！！！🤖</h2><p class=\"bb_paragraph\" >在合作模式中和鼠友们联手对抗强大的机械厨师！烹饪美食和打扫卫生是它的本职……灭鼠也不例外！</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/6eb749415977dd58c9d1bffbc94c00aa.poster.avif?t=1793365217\" width=780 height=272 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/6eb749415977dd58c9d1bffbc94c00aa.webm?t=1793365217\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/6eb749415977dd58c9d1bffbc94c00aa.mp4?t=1793365217\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >《Rat Game》是一款融合非对称玩法、搞笑与恐怖元素的游戏，拥有动态变化的配乐、遍布暗道的地图、鼠声变调的近距离语音系统，还有数不清的奶酪！谁能笑到最后，谁就是赢家！</p>",
+  "about_the_game": "<h2 class=\"bb_tag\" >游戏概览 📙</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >非对称在线多人玩法：1 名厨师对抗 2 到 7 只老鼠</p></li><li><p class=\"bb_paragraph\" >与真人玩家或机械厨师展开对抗</p></li><li><p class=\"bb_paragraph\" >地图各处彼此相连，任务与秘密散布其中</p></li><li><p class=\"bb_paragraph\" >约 3 小时的游玩体验</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >哎呀，有老鼠！！！🐀</h2><p class=\"bb_paragraph\" >厨师执意要把老鼠赶尽杀绝，老鼠们自然不会坐以待毙。钻进隐秘通道，藏身阴暗角落，在偌大的餐厅里与厨师斗智斗勇。2-8 只老鼠一起行动，咬断电线、堵住马桶、骇入电脑！只要能让餐厅关门大吉，怎么做都可以！</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/5cb17d501bb8bd69353a989863643a6f.poster.avif?t=1793365217\" width=780 height=272 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/5cb17d501bb8bd69353a989863643a6f.webm?t=1793365217\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/5cb17d501bb8bd69353a989863643a6f.mp4?t=1793365217\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >准备下锅吧老鼠们！！！👨‍🍳</h2><p class=\"bb_paragraph\" >老鼠们正在祸害你视若珍宝的家族餐厅。四处搜寻，仔细聆听它们爪子的抓挠声，瞅准时机抓住它们，再把它们关进笼子里。真拿它们没办法时，别忘了你还有手枪。灭鼠时间到了！</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/9eafe4be39135684e283c1c5d8e8330e.poster.avif?t=1793365217\" width=780 height=272 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/9eafe4be39135684e283c1c5d8e8330e.webm?t=1793365217\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/9eafe4be39135684e283c1c5d8e8330e.mp4?t=1793365217\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >打倒机械厨师！！！！🤖</h2><p class=\"bb_paragraph\" >在合作模式中和鼠友们联手对抗强大的机械厨师！烹饪美食和打扫卫生是它的本职……灭鼠也不例外！</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/6eb749415977dd58c9d1bffbc94c00aa.poster.avif?t=1793365217\" width=780 height=272 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/6eb749415977dd58c9d1bffbc94c00aa.webm?t=1793365217\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/extras/6eb749415977dd58c9d1bffbc94c00aa.mp4?t=1793365217\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >《Rat Game》是一款融合非对称玩法、搞笑与恐怖元素的游戏，拥有动态变化的配乐、遍布暗道的地图、鼠声变调的近距离语音系统，还有数不清的奶酪！谁能笑到最后，谁就是赢家！</p>",
+  "short_description": "最多支持 8 人的非对称恐怖喜剧合作游戏！你可以扮演老鼠和朋友一起破坏餐厅；也可以扮演厨师开展灭鼠行动。",
+  "supported_languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 荷兰语, 日语, 韩语, 葡萄牙语 - 巴西, 简体中文, 繁体中文",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/29f97d17f9bf4292e6a27e4d7da1089f16e32e69/header.jpg?t=1793365217",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/198ca56fb49080fb6d2fa715396bde4dfe063785/capsule_231x87.jpg?t=1793365217",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/198ca56fb49080fb6d2fa715396bde4dfe063785/capsule_184x69.jpg?t=1793365217",
+  "website": "https://sokpop.co",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统 *:</strong> Windows 8<br></li><li><strong>处理器:</strong> Dual Core 2 GHz<br></li><li><strong>内存:</strong> 2 GB RAM<br></li><li><strong>显卡:</strong> DirectX11 compatible with at least 1GB of memory<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 1 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> MacOS (minimum version 10.13)<br></li><li><strong>处理器:</strong> Apple M1 or Intel Core M<br></li><li><strong>内存:</strong> 2 GB RAM<br></li><li><strong>显卡:</strong> Metal Graphics compatible<br></li><li><strong>存储空间:</strong> 需要 1 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "developers": [
+    "Sokpop Collective"
+  ],
+  "publishers": [
+    "Sokpop Collective"
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 2200,
+    "final": 2200,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "¥ 22.00"
+  },
+  "packages": [
+    1184998
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 Rat Game",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 1184998,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "Rat Game - ¥ 22.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 2200
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 67,
+      "description": "视角舒适度"
+    },
+    {
+      "id": 66,
+      "description": "可选颜色"
+    },
+    {
+      "id": 68,
+      "description": "自定义音量控制"
+    },
+    {
+      "id": 78,
+      "description": "可调整难度"
+    },
+    {
+      "id": 55,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 56,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 58,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 69,
+      "description": "立体声"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "23",
+      "description": "独立"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/550eaf2e2b00493c4c674678b26d05f4bacbb681/ss_550eaf2e2b00493c4c674678b26d05f4bacbb681.600x338.jpg?t=1793365217",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/550eaf2e2b00493c4c674678b26d05f4bacbb681/ss_550eaf2e2b00493c4c674678b26d05f4bacbb681.1920x1080.jpg?t=1793365217"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/3e3cc0a690b58fe70ef811608b769805300fa3c3/ss_3e3cc0a690b58fe70ef811608b769805300fa3c3.600x338.jpg?t=1793365217",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/3e3cc0a690b58fe70ef811608b769805300fa3c3/ss_3e3cc0a690b58fe70ef811608b769805300fa3c3.1920x1080.jpg?t=1793365217"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/cfaca25b69d52827175f8c0c5177d9302805cbf9/ss_cfaca25b69d52827175f8c0c5177d9302805cbf9.600x338.jpg?t=1793365217",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/cfaca25b69d52827175f8c0c5177d9302805cbf9/ss_cfaca25b69d52827175f8c0c5177d9302805cbf9.1920x1080.jpg?t=1793365217"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/d259addecb9307d5ea75b2fd57d458e58a6f38f0/ss_d259addecb9307d5ea75b2fd57d458e58a6f38f0.600x338.jpg?t=1793365217",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/d259addecb9307d5ea75b2fd57d458e58a6f38f0/ss_d259addecb9307d5ea75b2fd57d458e58a6f38f0.1920x1080.jpg?t=1793365217"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/3391116fd00f60cb1c228e9a0c56e117bcaa992a/ss_3391116fd00f60cb1c228e9a0c56e117bcaa992a.600x338.jpg?t=1793365217",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/3391116fd00f60cb1c228e9a0c56e117bcaa992a/ss_3391116fd00f60cb1c228e9a0c56e117bcaa992a.1920x1080.jpg?t=1793365217"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/8ae0130905f75ae2e519eb91245d70f8ad767001/ss_8ae0130905f75ae2e519eb91245d70f8ad767001.600x338.jpg?t=1793365217",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/8ae0130905f75ae2e519eb91245d70f8ad767001/ss_8ae0130905f75ae2e519eb91245d70f8ad767001.1920x1080.jpg?t=1793365217"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/f457f901384e6fe7a2113af4962d22c6be467f09/ss_f457f901384e6fe7a2113af4962d22c6be467f09.600x338.jpg?t=1793365217",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/f457f901384e6fe7a2113af4962d22c6be467f09/ss_f457f901384e6fe7a2113af4962d22c6be467f09.1920x1080.jpg?t=1793365217"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/ddeda5964e8b62d2073ee61031805c5925e1a44d/ss_ddeda5964e8b62d2073ee61031805c5925e1a44d.600x338.jpg?t=1793365217",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347910/ddeda5964e8b62d2073ee61031805c5925e1a44d/ss_ddeda5964e8b62d2073ee61031805c5925e1a44d.1920x1080.jpg?t=1793365217"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257485423,
+      "name": "Launch trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257485423/40b2269969e230060cffce5b5cc8ef0df0f3ad57/movie_600x337.jpg?t=1793363825",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3347910/88542158/883fb9fce17da3f1aee0d9569f68aad53ac7648b/1793363361/dash_av1.mpd?t=1793363825",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3347910/88542158/883fb9fce17da3f1aee0d9569f68aad53ac7648b/1793363361/dash_h264.mpd?t=1793363825",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3347910/88542158/883fb9fce17da3f1aee0d9569f68aad53ac7648b/1793363361/hls_264_master.m3u8?t=1793363825",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 382
+  },
+  "achievements": {
+    "total": 9,
+    "highlighted": [
+      {
+        "icon": "6828adf7bb601dbf637b0781f3e994400f35f0e9.jpg",
+        "localized_name": "智胜机器",
+        "archived": 0,
+        "hidden": 0,
+        "name": "智胜机器",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/6828adf7bb601dbf637b0781f3e994400f35f0e9.jpg"
+      },
+      {
+        "icon": "d73dd1f9c93a2b854d9df1703c38d8c1e5c783c4.jpg",
+        "localized_name": "鼠群出动",
+        "archived": 0,
+        "hidden": 0,
+        "name": "鼠群出动",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/d73dd1f9c93a2b854d9df1703c38d8c1e5c783c4.jpg"
+      },
+      {
+        "icon": "b51ed461537d06905ee1d16f3d6c0ac214cf2779.jpg",
+        "localized_name": "灭鼠专家",
+        "archived": 0,
+        "hidden": 0,
+        "name": "灭鼠专家",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/b51ed461537d06905ee1d16f3d6c0ac214cf2779.jpg"
+      },
+      {
+        "icon": "58d11c9d1811c131e596b2e0be3f5806ecfeec7a.jpg",
+        "localized_name": "枪在鼠手",
+        "archived": 0,
+        "hidden": 0,
+        "name": "枪在鼠手",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/58d11c9d1811c131e596b2e0be3f5806ecfeec7a.jpg"
+      },
+      {
+        "icon": "64eb66ad3a9fc4fa85fdda87911bcdf20cca5118.jpg",
+        "localized_name": "冷血无情",
+        "archived": 0,
+        "hidden": 0,
+        "name": "冷血无情",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/64eb66ad3a9fc4fa85fdda87911bcdf20cca5118.jpg"
+      },
+      {
+        "icon": "31cc6af107dae51707fc2b6308ca2ecebb21dd3e.jpg",
+        "localized_name": "黑暗魔法",
+        "archived": 0,
+        "hidden": 0,
+        "name": "黑暗魔法",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/31cc6af107dae51707fc2b6308ca2ecebb21dd3e.jpg"
+      },
+      {
+        "icon": "1e999b704e1d7ddff58c30998e800d030447c0c0.jpg",
+        "localized_name": "闲来无事",
+        "archived": 0,
+        "hidden": 0,
+        "name": "闲来无事",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/1e999b704e1d7ddff58c30998e800d030447c0c0.jpg"
+      },
+      {
+        "icon": "72b770b62dd6b1186bdda08d076d07d3f91f1060.jpg",
+        "localized_name": "逃脱大师",
+        "archived": 0,
+        "hidden": 0,
+        "name": "逃脱大师",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/72b770b62dd6b1186bdda08d076d07d3f91f1060.jpg"
+      },
+      {
+        "icon": "144c3f0872b243908fcd3095042a052fda9563a6.jpg",
+        "localized_name": "真假传闻",
+        "archived": 0,
+        "hidden": 0,
+        "name": "真假传闻",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3347910/144c3f0872b243908fcd3095042a052fda9563a6.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2026 年 10 月 30 日"
+  },
+  "support_info": {
+    "url": "https://sokpop.co",
+    "email": "bugs@sokpop.co"
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3347910?t=1793365217",
+  "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3347910?t=1793365217",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "dejus": {
+      "rating_generated": "1",
+      "rating": "14",
+      "required_age": "14",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Drogas lícitas\nViolência"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "12",
+      "required_age": "12",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Alkohol / Tabak\nGewalt"
+    }
+  }
+}

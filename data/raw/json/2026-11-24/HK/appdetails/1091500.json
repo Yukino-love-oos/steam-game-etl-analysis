@@ -1,0 +1,627 @@
+{
+  "type": "game",
+  "name": "赛博朋克 2077",
+  "steam_appid": 1091500,
+  "required_age": "18",
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    2138330,
+    1495710,
+    2060310
+  ],
+  "detailed_description": "<h1>《赛博朋克 2077：终极版》</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/d68972fb48e4603246e6da5d49239b84.avif?t=1794474878\" width=616 height=670 /></span></p></p><br><h1>关于游戏</h1><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/2b870d65c172d1836965916df40837c7.avif?t=1794474878\" width=1170 height=450 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/bc6661c7ff3744a669a1dbe1df46e23b.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/bc6661c7ff3744a669a1dbe1df46e23b.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/bc6661c7ff3744a669a1dbe1df46e23b.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/1c256b705c717fdb795af513ae705ef4.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/1c256b705c717fdb795af513ae705ef4.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/1c256b705c717fdb795af513ae705ef4.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/a8528a83c6af6685523850efe8df8c01.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/a8528a83c6af6685523850efe8df8c01.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/a8528a83c6af6685523850efe8df8c01.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f44cd0d347fb2d7476a6fb09f2cd9fcc.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f44cd0d347fb2d7476a6fb09f2cd9fcc.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f44cd0d347fb2d7476a6fb09f2cd9fcc.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f23c014c7a41805721e7c39335cad60b.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f23c014c7a41805721e7c39335cad60b.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f23c014c7a41805721e7c39335cad60b.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/ba2db44b37abac30286ae9340232ca86.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/ba2db44b37abac30286ae9340232ca86.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/ba2db44b37abac30286ae9340232ca86.mp4?t=1794474878\" type=\"video/mp4\"></video></span></p>",
+  "about_the_game": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/2b870d65c172d1836965916df40837c7.avif?t=1794474878\" width=1170 height=450 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/bc6661c7ff3744a669a1dbe1df46e23b.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/bc6661c7ff3744a669a1dbe1df46e23b.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/bc6661c7ff3744a669a1dbe1df46e23b.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/1c256b705c717fdb795af513ae705ef4.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/1c256b705c717fdb795af513ae705ef4.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/1c256b705c717fdb795af513ae705ef4.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/a8528a83c6af6685523850efe8df8c01.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/a8528a83c6af6685523850efe8df8c01.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/a8528a83c6af6685523850efe8df8c01.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f44cd0d347fb2d7476a6fb09f2cd9fcc.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f44cd0d347fb2d7476a6fb09f2cd9fcc.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f44cd0d347fb2d7476a6fb09f2cd9fcc.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f23c014c7a41805721e7c39335cad60b.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f23c014c7a41805721e7c39335cad60b.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/f23c014c7a41805721e7c39335cad60b.mp4?t=1794474878\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/ba2db44b37abac30286ae9340232ca86.poster.avif?t=1794474878\" width=1170 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/ba2db44b37abac30286ae9340232ca86.webm?t=1794474878\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/extras/ba2db44b37abac30286ae9340232ca86.mp4?t=1794474878\" type=\"video/mp4\"></video></span></p>",
+  "short_description": "《赛博朋克 2077》是一款开放世界动作冒险 RPG 游戏。故事发生在暗黑未来的夜之城，一座五光十色、危机四伏的超级大都会，权力更迭和无尽的身体改造是这里不变的主题。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语<strong>*</strong>, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 阿拉伯语, 捷克语, 匈牙利语, 日语<strong>*</strong>, 韩语<strong>*</strong>, 波兰语<strong>*</strong>, 葡萄牙语 - 巴西<strong>*</strong>, 俄语<strong>*</strong>, 简体中文<strong>*</strong>, 西班牙语 - 拉丁美洲, 泰语, 繁体中文, 土耳其语, 乌克兰语<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/33086f30470a5f4921c913561a0a5c05b583e292/header_alt_assets_9_schinese.jpg?t=1794474878",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/8162d394b8608d0ce90f648e12f5aecc154f4ac9/capsule_231x87_alt_assets_9_schinese.jpg?t=1794474878",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/8162d394b8608d0ce90f648e12f5aecc154f4ac9/capsule_184x69_alt_assets_9_schinese.jpg?t=1794474878",
+  "website": "https://www.cyberpunk.net",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> 64-bit Windows 10<br></li><li><strong>处理器:</strong> Core i7-6700 or Ryzen 5 1600<br></li><li><strong>内存:</strong> 12 GB RAM<br></li><li><strong>显卡:</strong> GeForce GTX 1060 6GB or Radeon RX 580 8GB or Arc A380<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>存储空间:</strong> 需要 70 GB 可用空间<br></li><li><strong>附注事项:</strong> SSD required. Attention: In this game you will encounter a variety of visual effects that may provide seizures or loss of consciousness in a minority of people. If you or someone you know experiences any of the above symptoms while playing, stop and seek medical attention immediately.</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> 64-bit Windows 10<br></li><li><strong>处理器:</strong> Core i7-12700 or Ryzen 7 7800X3D<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> GeForce RTX 2060 SUPER or Radeon RX 5700 XT or Arc A770<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>存储空间:</strong> 需要 70 GB 可用空间<br></li><li><strong>附注事项:</strong> SSD required.</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 Apple 处理器<br></li><li><strong>操作系统:</strong> macOS: 26.4 or later<br></li><li><strong>处理器:</strong> M1<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>存储空间:</strong> 需要 80 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 Apple 处理器<br></li><li><strong>操作系统:</strong> macOS: 26.4 or later<br></li><li><strong>处理器:</strong> M3 Pro<br></li><li><strong>内存:</strong> 18 GB RAM<br></li><li><strong>存储空间:</strong> 需要 80 GB 可用空间</li></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "CDPROJEKT®，Cyber​​punk®，Cyber​​punk2077® 是 CD PROJEKT S.A.的注册商标。© CD PROJEKT S.A.保留所有权利。所有其他版权和商标均为其各自所有者的财产。",
+  "developers": [
+    "CD PROJEKT RED"
+  ],
+  "publishers": [
+    "CD PROJEKT RED"
+  ],
+  "price_overview": {
+    "currency": "HKD",
+    "initial": 39900,
+    "final": 39900,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "HK$ 399.00"
+  },
+  "packages": [
+    367653
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 赛博朋克 2077",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 367653,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "赛博朋克 2077 - HK$ 399.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 39900
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "metacritic": {
+    "score": 86,
+    "url": "https://www.metacritic.com/game/pc/cyberpunk-2077?ftag=MCD-06-10aaa1f"
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 29,
+      "description": "Steam 集换式卡牌"
+    },
+    {
+      "id": 64,
+      "description": "可调整文字大小"
+    },
+    {
+      "id": 67,
+      "description": "视角舒适度"
+    },
+    {
+      "id": 66,
+      "description": "可选颜色"
+    },
+    {
+      "id": 68,
+      "description": "自定义音量控制"
+    },
+    {
+      "id": 78,
+      "description": "可调整难度"
+    },
+    {
+      "id": 74,
+      "description": "无需应对快速反应事件"
+    },
+    {
+      "id": 55,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 58,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 79,
+      "description": "随时保存"
+    },
+    {
+      "id": 69,
+      "description": "立体声"
+    },
+    {
+      "id": 65,
+      "description": "字幕选项"
+    },
+    {
+      "id": 70,
+      "description": "环绕声"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 61,
+      "description": "可用 HDR"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "3",
+      "description": "角色扮演"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/0ed9487e305983d60646ba163a3d8970efb6b347/ss_0ed9487e305983d60646ba163a3d8970efb6b347.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/0ed9487e305983d60646ba163a3d8970efb6b347/ss_0ed9487e305983d60646ba163a3d8970efb6b347.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_0e64170751e1ae20ff8fdb7001a8892fd48260e7.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_0e64170751e1ae20ff8fdb7001a8892fd48260e7.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f39ac45fd0d29c687b0c822b704f93a0764ce3e0/ss_f39ac45fd0d29c687b0c822b704f93a0764ce3e0.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f39ac45fd0d29c687b0c822b704f93a0764ce3e0/ss_f39ac45fd0d29c687b0c822b704f93a0764ce3e0.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_af2804aa4bf35d4251043744412ce3b359a125ef.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_af2804aa4bf35d4251043744412ce3b359a125ef.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_7924f64b6e5d586a80418c9896a1c92881a7905b.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_7924f64b6e5d586a80418c9896a1c92881a7905b.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_4eb068b1cf52c91b57157b84bed18a186ed7714b.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_4eb068b1cf52c91b57157b84bed18a186ed7714b.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_b529b0abc43f55fc23fe8058eddb6e37c9629a6a.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_b529b0abc43f55fc23fe8058eddb6e37c9629a6a.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_8640d9db74f7cad714f6ecfb0e1aceaa3f887e58.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_8640d9db74f7cad714f6ecfb0e1aceaa3f887e58.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 11,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_9284d1c5b248726760233a933dbb83757d7d5d95.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_9284d1c5b248726760233a933dbb83757d7d5d95.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 12,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_4bda6f67580d94832ed2d5814e41ebe018ba1d9e.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_4bda6f67580d94832ed2d5814e41ebe018ba1d9e.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 13,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_e5a94665dbfa5a30931cff2f45cdc0ebea9fcebb.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_e5a94665dbfa5a30931cff2f45cdc0ebea9fcebb.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 14,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_429db1d013a0366417d650d84f1eff02d1a18c2d.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_429db1d013a0366417d650d84f1eff02d1a18c2d.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 15,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_872822c5e50dc71f345416098d29fc3ae5cd26c1.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_872822c5e50dc71f345416098d29fc3ae5cd26c1.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 16,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_ae4465fa8a44dd330dbeb7992ba196c2f32cabb1.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_ae4465fa8a44dd330dbeb7992ba196c2f32cabb1.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 17,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_f79fda81e6f3a37e0978054102102d71840f8b57.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_f79fda81e6f3a37e0978054102102d71840f8b57.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 18,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_bb1a60b8e5061caef7208369f42c5c9d574c9ac4.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_bb1a60b8e5061caef7208369f42c5c9d574c9ac4.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 19,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_a0c4e4015b5cf766d19bf97eee8b086183510e04.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_a0c4e4015b5cf766d19bf97eee8b086183510e04.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 20,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_b20689e73e3ac19bcc5fad2c18d0353c769de144.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_b20689e73e3ac19bcc5fad2c18d0353c769de144.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 21,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_ff3d920e254d18aa2a25d3765ac2ebe845efd208.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_ff3d920e254d18aa2a25d3765ac2ebe845efd208.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 22,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_0002f18563d313bdd1d82c725d411408ebf762b0.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_0002f18563d313bdd1d82c725d411408ebf762b0.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 23,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_526123764d1c628caa1eb62c596f1b732f416c8c.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_526123764d1c628caa1eb62c596f1b732f416c8c.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 24,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_284ba40590de8f604ae693631c751a0aefdc452e.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_284ba40590de8f604ae693631c751a0aefdc452e.1920x1080.jpg?t=1794474878"
+    },
+    {
+      "id": 25,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_9beef14102f164fa1163536d0fb3a51d0a2e4a3f.600x338.jpg?t=1794474878",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_9beef14102f164fa1163536d0fb3a51d0a2e4a3f.1920x1080.jpg?t=1794474878"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257474209,
+      "name": "《赛博朋克 2077》| 破碎之梦 |《边缘行者 2》更新上线预告",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257474209/dd4c8d3e205c601bf3110ccee956b864ef02e270/movie_600x337.jpg?t=1792682484",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/340837534/f483ea492f5c565fed0726efe23f53c6ea160574/1792677608/dash_av1.mpd?t=1792682484",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/340837534/f483ea492f5c565fed0726efe23f53c6ea160574/1792677608/dash_h264.mpd?t=1792682484",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/340837534/f483ea492f5c565fed0726efe23f53c6ea160574/1792677608/hls_264_master.m3u8?t=1792682484",
+      "highlight": true
+    },
+    {
+      "id": 257472757,
+      "name": "《赛博朋克 2077》| 《边缘行者 2》更新亮点一览",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257472757/046e4765063fe582bc464740b4994d308082f346/movie_600x337.jpg?t=1792663557",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/14132081/e0a2349dd0705449d509d1184aebc028a2ea8b1b/1792596307/dash_av1.mpd?t=1792663557",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/14132081/e0a2349dd0705449d509d1184aebc028a2ea8b1b/1792596307/dash_h264.mpd?t=1792663557",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/14132081/e0a2349dd0705449d509d1184aebc028a2ea8b1b/1792596307/hls_264_master.m3u8?t=1792663557",
+      "highlight": true
+    },
+    {
+      "id": 257082814,
+      "name": "《赛博朋克 2077: 终极版》 梦想之城",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257082814/9698fdf58d051fb4d2967ed29612dcb0edc3dd2c/movie_600x337.jpg?t=1734434708",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/801266/da80df2704c63f5972eb25a4d8686d8370c6dd98/1750618075/dash_av1.mpd?t=1734434708",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/801266/da80df2704c63f5972eb25a4d8686d8370c6dd98/1750618075/dash_h264.mpd?t=1734434708",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/801266/da80df2704c63f5972eb25a4d8686d8370c6dd98/1750618075/hls_264_master.m3u8?t=1734434708",
+      "highlight": true
+    },
+    {
+      "id": 256987142,
+      "name": "041_2_1_UpdateTrailer_ZH-S_NoRating_16x9_1080_Burned in Subs",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256987142/movie.293x165.jpg?t=1701872721",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/637454/b08d2aab2b4c87f7c982c4563fa327bc93435f7d/1750617847/dash_av1.mpd?t=1701872721",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/637454/b08d2aab2b4c87f7c982c4563fa327bc93435f7d/1750617847/dash_h264.mpd?t=1701872721",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/637454/b08d2aab2b4c87f7c982c4563fa327bc93435f7d/1750617847/hls_264_master.m3u8?t=1701872721",
+      "highlight": true
+    },
+    {
+      "id": 256984155,
+      "name": "010 BaseGame Accolades Trailer ZHS NoRating 16x9 1080",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256984155/movie.293x165.jpg?t=1700653141",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/632432/69ed96d3118ea063dff4d3a1095b0534b4f9bdf8/1750617692/dash_av1.mpd?t=1700653141",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/632432/69ed96d3118ea063dff4d3a1095b0534b4f9bdf8/1750617692/dash_h264.mpd?t=1700653141",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/632432/69ed96d3118ea063dff4d3a1095b0534b4f9bdf8/1750617692/hls_264_master.m3u8?t=1700653141",
+      "highlight": true
+    },
+    {
+      "id": 256977948,
+      "name": "009_EP1_2.0_trailer_ZH-S_NoRating_16x9_1080",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256977948/movie.293x165.jpg?t=1698157602",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/622181/7ecc6ff78941efeb478823bf882cf0925cb9b817/1750617467/dash_av1.mpd?t=1698157602",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/622181/7ecc6ff78941efeb478823bf882cf0925cb9b817/1750617467/dash_h264.mpd?t=1698157602",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/622181/7ecc6ff78941efeb478823bf882cf0925cb9b817/1750617467/hls_264_master.m3u8?t=1698157602",
+      "highlight": true
+    },
+    {
+      "id": 256979907,
+      "name": "106_NWTP_trailer_ZH-S_NoRating_16x9_1080_",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256979907/movie.293x165.jpg?t=1699262639",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/625548/d4c2936bbaf50dc64899169a2a6b128b5645715c/1750617621/dash_av1.mpd?t=1699262639",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/625548/d4c2936bbaf50dc64899169a2a6b128b5645715c/1750617621/dash_h264.mpd?t=1699262639",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/625548/d4c2936bbaf50dc64899169a2a6b128b5645715c/1750617621/hls_264_master.m3u8?t=1699262639",
+      "highlight": true
+    },
+    {
+      "id": 256975600,
+      "name": "075_BuildVideos_Ninja_ZH-S_NoRating_16x9_1080__Burned in Subs",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256975600/movie.293x165.jpg?t=1697117065",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/617962/766844393afd2660e06ac1bb090307fd3ea68e35/1750617402/dash_av1.mpd?t=1697117065",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/617962/766844393afd2660e06ac1bb090307fd3ea68e35/1750617402/dash_h264.mpd?t=1697117065",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/617962/766844393afd2660e06ac1bb090307fd3ea68e35/1750617402/hls_264_master.m3u8?t=1697117065",
+      "highlight": true
+    },
+    {
+      "id": 256975568,
+      "name": "057_BuildVideos_Netrunner_ZH-S_NoRating_16x9_1080__Burned in Subs in Subs in Subs",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256975568/movie.293x165.jpg?t=1697117153",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/617911/ad048293c7faddd690069c5c8aa9b3b6dfac6f6b/1750617254/dash_av1.mpd?t=1697117153",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/617911/ad048293c7faddd690069c5c8aa9b3b6dfac6f6b/1750617254/dash_h264.mpd?t=1697117153",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/617911/ad048293c7faddd690069c5c8aa9b3b6dfac6f6b/1750617254/hls_264_master.m3u8?t=1697117153",
+      "highlight": true
+    },
+    {
+      "id": 256975526,
+      "name": "039_BuildVideos_Solo_ZH-S_NoRating_16x9_1080__Burned in Subs",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256975526/movie.293x165.jpg?t=1697117241",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/617841/b46d0419891d1c106c52b0138413f5b2dc62bdcd/1750617016/dash_av1.mpd?t=1697117241",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/617841/b46d0419891d1c106c52b0138413f5b2dc62bdcd/1750617016/dash_h264.mpd?t=1697117241",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/617841/b46d0419891d1c106c52b0138413f5b2dc62bdcd/1750617016/hls_264_master.m3u8?t=1697117241",
+      "highlight": true
+    },
+    {
+      "id": 256904576,
+      "name": "080_CP_ER_trailer_ZH-S_NoRating_16x9_1080__",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904576/movie.293x165.jpg?t=1662480328",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/494033/9d4d96f9379e88e165c350de94eb23dc321d991d/1750616835/dash_av1.mpd?t=1662480328",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/494033/9d4d96f9379e88e165c350de94eb23dc321d991d/1750616835/dash_h264.mpd?t=1662480328",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/494033/9d4d96f9379e88e165c350de94eb23dc321d991d/1750616835/hls_264_master.m3u8?t=1662480328",
+      "highlight": true
+    },
+    {
+      "id": 256876053,
+      "name": "171_CPNG_LOBI_EN UK_PEGI 18 _16x9_1080_PC__",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256876053/movie.293x165.jpg?t=1697117313",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/443828/c00741d0287b71653b879b77c1af1141614741cb/1750616492/dash_av1.mpd?t=1697117313",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/443828/c00741d0287b71653b879b77c1af1141614741cb/1750616492/dash_h264.mpd?t=1697117313",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/443828/c00741d0287b71653b879b77c1af1141614741cb/1750616492/hls_264_master.m3u8?t=1697117313",
+      "highlight": true
+    },
+    {
+      "id": 256810254,
+      "name": "018_CP_Gameplay_Trailer_ZH-S_NoRating_16x9_1080__Burned in Subs",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256810254/movie.293x165.jpg?t=1611326528",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/327939/fa3e494b87892135288107a9bd1463a4685ab352/1750616135/dash_av1.mpd?t=1611326528",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/327939/fa3e494b87892135288107a9bd1463a4685ab352/1750616135/dash_h264.mpd?t=1611326528",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/327939/fa3e494b87892135288107a9bd1463a4685ab352/1750616135/hls_264_master.m3u8?t=1611326528",
+      "highlight": true
+    },
+    {
+      "id": 256812969,
+      "name": "001_CP_Launch_Trailer_ZH-S_NoRating_16x9_4K__",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256812969/movie.293x165.jpg?t=1611328088",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1091500/332526/47565d3f9009dafa778571dca68ec931c0136a80/1750616464/dash_av1.mpd?t=1611328088",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/332526/47565d3f9009dafa778571dca68ec931c0136a80/1750616464/dash_h264.mpd?t=1611328088",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1091500/332526/47565d3f9009dafa778571dca68ec931c0136a80/1750616464/hls_264_master.m3u8?t=1611328088",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 916896
+  },
+  "achievements": {
+    "total": 57,
+    "highlighted": [
+      {
+        "icon": "7975d6e5d790b88f030195e3b1a38e49a5de1c8d.jpg",
+        "localized_name": "愚者",
+        "archived": 0,
+        "hidden": 1,
+        "name": "愚者",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/7975d6e5d790b88f030195e3b1a38e49a5de1c8d.jpg"
+      },
+      {
+        "icon": "25bab7e2288262ad801664e62f241e2839edb457.jpg",
+        "localized_name": "恋人",
+        "archived": 0,
+        "hidden": 1,
+        "name": "恋人",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/25bab7e2288262ad801664e62f241e2839edb457.jpg"
+      },
+      {
+        "icon": "d1e79618b612be87bff4f5c70b1e825e37b05540.jpg",
+        "localized_name": "隐士",
+        "archived": 0,
+        "hidden": 1,
+        "name": "隐士",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/d1e79618b612be87bff4f5c70b1e825e37b05540.jpg"
+      },
+      {
+        "icon": "61c7ccea74b66ef3f5d51c078d900d930346e74a.jpg",
+        "localized_name": "命运之轮",
+        "archived": 0,
+        "hidden": 1,
+        "name": "命运之轮",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/61c7ccea74b66ef3f5d51c078d900d930346e74a.jpg"
+      },
+      {
+        "icon": "8f5eacf50eb2ad11fe9dbd1d3a98c306d54ff545.jpg",
+        "localized_name": "女祭司",
+        "archived": 0,
+        "hidden": 1,
+        "name": "女祭司",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/8f5eacf50eb2ad11fe9dbd1d3a98c306d54ff545.jpg"
+      },
+      {
+        "icon": "25c57ecea783efc3f9d04eec43401264ed5eb9b2.jpg",
+        "localized_name": "世界",
+        "archived": 0,
+        "hidden": 0,
+        "name": "世界",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/25c57ecea783efc3f9d04eec43401264ed5eb9b2.jpg"
+      },
+      {
+        "icon": "e63819b5dc0e127a2535e4fd76f726b1ba442afa.jpg",
+        "localized_name": "恶魔",
+        "archived": 0,
+        "hidden": 1,
+        "name": "恶魔",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/e63819b5dc0e127a2535e4fd76f726b1ba442afa.jpg"
+      },
+      {
+        "icon": "96506dab554565fd3dc78446a6df17040b353f16.jpg",
+        "localized_name": "星星",
+        "archived": 0,
+        "hidden": 1,
+        "name": "星星",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/96506dab554565fd3dc78446a6df17040b353f16.jpg"
+      },
+      {
+        "icon": "8bf8ad71b62614b329eab2bac069724d34d69b27.jpg",
+        "localized_name": "太阳",
+        "archived": 0,
+        "hidden": 1,
+        "name": "太阳",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/8bf8ad71b62614b329eab2bac069724d34d69b27.jpg"
+      },
+      {
+        "icon": "c81713b7813e1675add335a1ce778588b70d09f9.jpg",
+        "localized_name": "节制",
+        "archived": 0,
+        "hidden": 1,
+        "name": "节制",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/c81713b7813e1675add335a1ce778588b70d09f9.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2020 年 12 月 9 日"
+  },
+  "support_info": {
+    "url": "http://en.cdprojektred.com/support",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1091500?t=1794474878",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/644eb087007768417a847e52c38eeaf34b57fd12/page_bg_raw.jpg?t=1794474878",
+  "content_descriptors": {
+    "ids": [
+      1,
+      2,
+      5
+    ],
+    "notes": "Cyberpunk 2077 contains strong language, intense violence, blood and gore, as well as nudity and sexual material.\r\n"
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "m",
+      "descriptors": "Blood and Gore\r\nIntense Violence\r\nNudity\r\nStrong Language\r\nStrong Sexual Content\r\nUse of Drugs\r\nUse of Alcohol",
+      "required_age": "17",
+      "use_age_gate": "true"
+    },
+    "pegi": {
+      "rating": "18",
+      "descriptors": "Violence\r\nSex\r\nBad Language\r\nIn-game purchases",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "oflc": {
+      "rating": "r18",
+      "descriptors": "High impact themes\r\nSex\r\nViolence\r\nReferences to sexual violence",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "nzoflc": {
+      "rating": "r18",
+      "descriptors": "Violence\r\nOffensive language\r\nSex scenes",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "kgrb": {
+      "rating": "18",
+      "descriptors": "Sexuality\r\nViolence\r\nCrude Language\r\nUsage of Drugs",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "dejus": {
+      "rating": "18",
+      "descriptors": "Conteúdo sexual\r\nDrogas\r\nViolência Extrema",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "mda": {
+      "rating": "M18",
+      "descriptors": "Violence\r\nSexual scenes\r\nCoarse language",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "csrr": {
+      "rating": "R",
+      "descriptors": "Sex\r\nViolence\r\nTabacco\r\nAlcohol",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "crl": {
+      "rating": "18",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "usk": {
+      "rating": "18",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "gmedia": {
+      "rating": "18",
+      "required_age": "18"
+    },
+    "cero": {
+      "rating": "z",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "fpb": {
+      "rating": "18",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "18",
+      "required_age": "18",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Sexuelle Inhalte\nDrastische Gewalt\nDrogen"
+    },
+    "steam_australia": {
+      "rating_generated": "1",
+      "rating": "R18",
+      "required_age": "18",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "High Impact Sexual Themes\nStrong Violence\nMature themes\nDrug Themes"
+    }
+  }
+}

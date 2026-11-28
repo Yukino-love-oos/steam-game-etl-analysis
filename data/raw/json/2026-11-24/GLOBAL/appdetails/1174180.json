@@ -1,0 +1,340 @@
+{
+  "type": "game",
+  "name": "Red Dead Redemption 2",
+  "steam_appid": 1174180,
+  "required_age": "17",
+  "is_free": false,
+  "detailed_description": "<h1>Ultimate Edition</h1><p><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/extras/53502f85ab23215cde9e1f8ed71c5993.avif?t=1759502961\" width=614 height=346 /></span><br>Red Dead Redemption 2：终极版将提供特别版中的全部故事模式内容及额外的在线模式奖励，包括在线模式角色的奖励装束、等级奖励、黑栗色纯血马以及您还可免费使用生存者营地主题。<br><br>另外，您可于在线模式中免费获取额外的武器。</p><br><h1>关于游戏</h1>美国，1899 年。亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和全国顶尖的赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的美国腹地上四处劫掠、挣扎求生。而帮派内部的矛盾分化日渐加深，摆在亚瑟面前的将是他无法避免的抉择：究竟是选择自己的理想，还是选择效忠于抚养了自己的帮派。<br><br>Red Dead Redemption 2 已荣获超过 175 项年度游戏奖项且获得超过 250 个满分评价，游戏以 19 世纪的最后岁月为背景，述说一个关于荣誉与忠诚的史诗故事。<br><br>Red Dead Redemption 2 还包含 Red Dead 在线模式，一款以 Red Dead Redemption 2 生活世界为背景的多人游戏体验，玩家可以独自骑行或组建团队，酿造私酒，与执法人员、不法帮派和凶猛的野生动物战斗，在美洲边境开辟自己的道路。",
+  "about_the_game": "美国，1899 年。亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和全国顶尖的赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的美国腹地上四处劫掠、挣扎求生。而帮派内部的矛盾分化日渐加深，摆在亚瑟面前的将是他无法避免的抉择：究竟是选择自己的理想，还是选择效忠于抚养了自己的帮派。<br />\r\n<br />\r\nRed Dead Redemption 2 已荣获超过 175 项年度游戏奖项且获得超过 250 个满分评价，游戏以 19 世纪的最后岁月为背景，述说一个关于荣誉与忠诚的史诗故事。<br />\r\n<br />\r\nRed Dead Redemption 2 还包含 Red Dead 在线模式，一款以 Red Dead Redemption 2 生活世界为背景的多人游戏体验，玩家可以独自骑行或组建团队，酿造私酒，与执法人员、不法帮派和凶猛的野生动物战斗，在美洲边境开辟自己的道路。",
+  "short_description": "亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的腹地上四处劫掠、挣扎求生。",
+  "supported_languages": "英语<strong>*</strong>, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 日语, 韩语, 波兰语, 俄语, 简体中文, 西班牙语 - 拉丁美洲, 繁体中文, 葡萄牙语 - 巴西<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_184x69.jpg?t=1759502961",
+  "website": "https://www.rockstargames.com/reddeadredemption2/",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 - 64-bit<br></li><li><strong>处理器:</strong> Intel® Core™ i5-2500K / AMD FX-6300<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 150 GB 可用空间<br></li><li><strong>声卡:</strong> Direct X Compatible</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 - 64-bit<br></li><li><strong>处理器:</strong> Intel® Core™ i7-4770K / AMD Ryzen 5 1500X<br></li><li><strong>内存:</strong> 12 GB RAM<br></li><li><strong>显卡:</strong> Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 150 GB 可用空间<br></li><li><strong>声卡:</strong> Direct X Compatible</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "软件授权条款请参阅游戏内说明及 rockstargames.com/zh/eula；在线游戏账户使用条款请参阅 zh-cn.socialclub.rockstargames.com/。使用不得转让的特殊功能，例如独家提供、可解锁、可下载、多人游戏、在线与额外内容、服务、功能时，可能需要单次使用的序号、额外负担费用和/或不可转让的在线注册账号（需年满十三岁）。使用特别游戏功能可能需要配备因特网联机，并非所有用户或在任何时间内皆能使用，并且可能不经通知而终止、修改或以不同条款提供。违反 EULA、 行为准则或是其他政策，可能导致使用本游戏或在线账号的权利遭到限制或终止。如需信息、客户及技术支持，请前往 support.rockstargames.com/zh。本游戏纯属虚构。游戏中可能出现与现实生活中相似的人物、地点、公司、团体、活动、建筑等内容；它们与本游戏无任何关系，且相关内容亦非事实。本游戏的制造商、发行商和授权人并未批准、容忍或鼓励任何内容。严禁未经授权进行拷贝、修改、逆向工程、反编译、传播、公共展示、租借、盈利性游玩或制售盗版和违反 EULA 等行为。某些限制适用于购买，使用和兑换。 更多详情，敬请查看 EULA（www.rockstargames.com/zh/eula）和服务条款（www.rockstargames.com/zh/legal）。<br />\r\n<br />\r\nRockstar Games, Inc.  ©2005-19. Rockstar Games、Red Dead Redemption、R*、Redemption、Red Dead 和 Dead Eye 是 Take-Two Interactive 的标志/徽标/版权。杜比和双 D 符号为杜比实验室的商标。所有其他标志和商标均为其各自所有者的产权。保留所有权利。",
+  "ext_user_account_notice": "Rockstar Games （支持与 Steam 帐户关联）",
+  "developers": [
+    "Rockstar Games"
+  ],
+  "publishers": [
+    "Rockstar Games"
+  ],
+  "price_overview": {
+    "currency": "USD",
+    "initial": 5999,
+    "final": 1499,
+    "discount_percent": 75,
+    "initial_formatted": "$59.99",
+    "final_formatted": "$14.99"
+  },
+  "packages": [
+    402134,
+    412454
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 Red Dead Redemption 2",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 402134,
+          "percent_savings_text": "-75% ",
+          "percent_savings": 0,
+          "option_text": "Red Dead Redemption 2 - <span class=\"discount_original_price\">$59.99</span> $14.99",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 1499
+        },
+        {
+          "packageid": 412454,
+          "percent_savings_text": "-80% ",
+          "percent_savings": 0,
+          "option_text": "Red Dead Redemption 2: Ultimate Edition - <span class=\"discount_original_price\">$99.99</span> $19.99",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 1999
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "metacritic": {
+    "score": 93,
+    "url": "https://www.metacritic.com/game/pc/red-dead-redemption-2?ftag=MCD-06-10aaa1f"
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 35,
+      "description": "应用内购买"
+    },
+    {
+      "id": 18,
+      "description": "部分支持控制器"
+    },
+    {
+      "id": 41,
+      "description": "在手机上远程畅玩"
+    },
+    {
+      "id": 42,
+      "description": "在平板上远程畅玩"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "25",
+      "description": "冒险"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.600x338.jpg?t=1759502961",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.600x338.jpg?t=1759502961",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.600x338.jpg?t=1759502961",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.600x338.jpg?t=1759502961",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.600x338.jpg?t=1759502961",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg?t=1759502961"
+    }
+  ],
+  "movies": [
+    {
+      "id": 256767979,
+      "name": "RDR2 Launch Trailer (US)",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767979/movie.293x165.jpg?t=1574881964",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1174180/254050/b2cc520c692391e65f2d09067f95001dcf4b434d/1750634049/dash_av1.mpd?t=1574881964",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1174180/254050/b2cc520c692391e65f2d09067f95001dcf4b434d/1750634049/dash_h264.mpd?t=1574881964",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1174180/254050/b2cc520c692391e65f2d09067f95001dcf4b434d/1750634049/hls_264_master.m3u8?t=1574881964",
+      "highlight": true
+    },
+    {
+      "id": 256767971,
+      "name": "RDR2 60 FPS Trailer (US)",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767971/movie.293x165.jpg?t=1574881973",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1174180/254038/f9d6239440402cbc2d1a8dac68da112c9c7f45a9/1750634048/dash_av1.mpd?t=1574881973",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1174180/254038/f9d6239440402cbc2d1a8dac68da112c9c7f45a9/1750634048/dash_h264.mpd?t=1574881973",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1174180/254038/f9d6239440402cbc2d1a8dac68da112c9c7f45a9/1750634048/hls_264_master.m3u8?t=1574881973",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 867302
+  },
+  "achievements": {
+    "total": 51,
+    "highlighted": [
+      {
+        "icon": "3f5b6b4295a58d39b7619e5723f94b8f475dd81e.jpg",
+        "localized_name": "重归泥土",
+        "archived": 0,
+        "hidden": 1,
+        "name": "重归泥土",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/3f5b6b4295a58d39b7619e5723f94b8f475dd81e.jpg"
+      },
+      {
+        "icon": "1d0bdc25d376a74b0ee37355ee32f9eb308dd90c.jpg",
+        "localized_name": "不过皮外伤",
+        "archived": 0,
+        "hidden": 1,
+        "name": "不过皮外伤",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/1d0bdc25d376a74b0ee37355ee32f9eb308dd90c.jpg"
+      },
+      {
+        "icon": "cede247d21de983c4d0d8aed8b75d1324cac9bf3.jpg",
+        "localized_name": "去更青的草原",
+        "archived": 0,
+        "hidden": 1,
+        "name": "去更青的草原",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/cede247d21de983c4d0d8aed8b75d1324cac9bf3.jpg"
+      },
+      {
+        "icon": "ab025f0eacc998f62125d7a7bb186e9fbdd95d24.jpg",
+        "localized_name": "握手言和",
+        "archived": 0,
+        "hidden": 1,
+        "name": "握手言和",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/ab025f0eacc998f62125d7a7bb186e9fbdd95d24.jpg"
+      },
+      {
+        "icon": "a07e4dac160f638c24ac851ffc0aea19bc51f12d.jpg",
+        "localized_name": "冲刷上岸",
+        "archived": 0,
+        "hidden": 1,
+        "name": "冲刷上岸",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/a07e4dac160f638c24ac851ffc0aea19bc51f12d.jpg"
+      },
+      {
+        "icon": "79a6c1cb5ac1f88150802768ab8c6a7078d272c1.jpg",
+        "localized_name": "叛徒必死",
+        "archived": 0,
+        "hidden": 1,
+        "name": "叛徒必死",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/79a6c1cb5ac1f88150802768ab8c6a7078d272c1.jpg"
+      },
+      {
+        "icon": "70286589047c58568477e6ba124161d6047cd023.jpg",
+        "localized_name": "事不过三",
+        "archived": 0,
+        "hidden": 1,
+        "name": "事不过三",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/70286589047c58568477e6ba124161d6047cd023.jpg"
+      },
+      {
+        "icon": "94fa0722da3453c6cd222b97b77880c29f7dc97c.jpg",
+        "localized_name": "救赎",
+        "archived": 0,
+        "hidden": 1,
+        "name": "救赎",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/94fa0722da3453c6cd222b97b77880c29f7dc97c.jpg"
+      },
+      {
+        "icon": "d2fdc9461799c466b1ff7a9f3666cd2dbb4f61e3.jpg",
+        "localized_name": "牛仔建筑工",
+        "archived": 0,
+        "hidden": 1,
+        "name": "牛仔建筑工",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/d2fdc9461799c466b1ff7a9f3666cd2dbb4f61e3.jpg"
+      },
+      {
+        "icon": "caca2e3bed70ec5ce18c7d7e9a261aef5cf55737.jpg",
+        "localized_name": "无尽的夏日",
+        "archived": 0,
+        "hidden": 1,
+        "name": "无尽的夏日",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1174180/caca2e3bed70ec5ce18c7d7e9a261aef5cf55737.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2019 年 12 月 5 日"
+  },
+  "support_info": {
+    "url": "https://support.rockstargames.com/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1174180?t=1759502961",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/page_bg_raw.jpg?t=1759502961",
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "m",
+      "use_age_gate": "true",
+      "required_age": "17",
+      "descriptors": "Blood and Gore\r\nIntense Violence\r\nNudity\r\nSexual Content\r\nStrong Language\r\nUse of Drugs and Alcohol",
+      "interactive_elements": "In-Game Purchases\r\nUsers Interact"
+    },
+    "pegi": {
+      "rating": "18",
+      "descriptors": "Strong Language\r\nViolence\r\nGambling"
+    },
+    "usk": {
+      "rating": "18",
+      "descriptors": "No youth"
+    },
+    "oflc": {
+      "rating": "ma15",
+      "descriptors": "Online Interactivity\r\nStrong Themes\r\nViolence"
+    },
+    "nzoflc": {
+      "rating": "r16",
+      "descriptors": "Cruelty\r\nOffensive Language\r\nViolence"
+    },
+    "kgrb": {
+      "rating": "18",
+      "descriptors": "Alcohol, Tobacco, Drug\r\nCrime, Anti-Societal or Anti-Governmental\r\nMessages\r\nGambling\r\nLanguage\r\nSexuality\r\nViolence"
+    },
+    "dejus": {
+      "rating": "18",
+      "descriptors": "Violência\r\nAtos criminosos\r\nDrogas ilícitas"
+    },
+    "fpb": {
+      "rating": "18",
+      "descriptors": "Competitive Intensity\r\nLanguage\r\nNudity\r\nPrejudice\r\nSex\r\nViolence"
+    },
+    "csrr": {
+      "rating": "R",
+      "descriptors": "Inappropriate Language\r\nSex\r\nViolence"
+    },
+    "crl": {
+      "rating": "18"
+    }
+  }
+}

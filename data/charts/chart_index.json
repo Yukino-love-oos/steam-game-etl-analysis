@@ -1,0 +1,58 @@
+[
+  {
+    "file": "01_genre_distribution.png",
+    "title": "热销游戏品类分布"
+  },
+  {
+    "file": "02_tag_top20.png",
+    "title": "玩家标签热度"
+  },
+  {
+    "file": "03_price_bands.png",
+    "title": "价格区间分布"
+  },
+  {
+    "file": "04_discount_bands.png",
+    "title": "折扣力度分布"
+  },
+  {
+    "file": "05_region_top10.png",
+    "title": "中国区热销榜 TOP 10"
+  },
+  {
+    "file": "06_review_sentiment.png",
+    "title": "抽样评论情感"
+  },
+  {
+    "file": "07_review_timeline.png",
+    "title": "评论时间趋势"
+  },
+  {
+    "file": "08_developer_output.png",
+    "title": "开发商游戏数量"
+  },
+  {
+    "file": "09_price_rank.png",
+    "title": "排名与价格关系"
+  },
+  {
+    "file": "10_region_genre_stack.png",
+    "title": "各地区品类结构"
+  },
+  {
+    "file": "11_region_share_pie.png",
+    "title": "区域榜单记录构成"
+  },
+  {
+    "file": "12_genre_discount_heatmap.png",
+    "title": "品类与折扣交叉分布"
+  },
+  {
+    "file": "13_cny_price_box.png",
+    "title": "中国区品类价格分布"
+  },
+  {
+    "file": "14_discount_review_regplot.png",
+    "title": "折扣与评论量回归"
+  }
+]

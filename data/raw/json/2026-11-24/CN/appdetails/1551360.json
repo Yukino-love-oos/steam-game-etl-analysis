@@ -1,0 +1,463 @@
+{
+  "type": "game",
+  "name": "极限竞速：地平线 5",
+  "steam_appid": 1551360,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    3339980,
+    3051730,
+    2997790,
+    2676380,
+    2638820,
+    1613284,
+    1648020,
+    1613282,
+    1613285,
+    1613283,
+    1613280,
+    1613281,
+    1764060,
+    1764061,
+    1764062,
+    1812150,
+    1812151,
+    1812152,
+    1812153,
+    1824140,
+    1824141,
+    1824142,
+    1824143,
+    1846790,
+    1846791,
+    1852790,
+    1846792,
+    1890180,
+    1890181,
+    1890182,
+    1890183,
+    1919260,
+    1919261,
+    1919262,
+    1919263,
+    1949470,
+    1949471,
+    1949472,
+    1949473,
+    1949474,
+    1949475,
+    1949476,
+    1949477,
+    2013600,
+    2013620,
+    2013621,
+    2507010,
+    2614920,
+    2738880,
+    2814020,
+    2868420,
+    2894270
+  ],
+  "detailed_description": "<h1>Forza Horizo n 5 版本比较</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/extras/6940bde5963247151ce890d7b9e0cb00.avif?t=1788546569\" width=600 height=388 /></span></p></p><br><h1>社区</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/extras/d1c0e9e981dba72e4087773c0c624077.avif?t=1788546569\" width=616 height=160 /></span></p></p><br><h1>关于游戏</h1><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >您的终极地平线冒险正等着您展开！探索墨西哥充满活力且不断变化的开放世界景色，驾驶百辆世界级好车，享受无拘无束又有趣的驾驶体验。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是您的地平线冒险</p><p class=\"bb_paragraph\" >在墨西哥充满活力并不断变化的开放世界景色中，驾驶百辆世界级好车，享受无拘无束又有趣的驾驶体验，并开始令人屏息的探险。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是多元化的开放世界</p><p class=\"bb_paragraph\" >探索景色反差悬殊、美丽无比的世界。发掘充满生气的沙漠、茂密的丛林、充满历史的城市、隐藏的废墟、原始的海滩、广大的峡谷和终年积雪的高耸火山。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是充满冒险的开放世界</p><p class=\"bb_paragraph\" >让自己沉浸在充满百种挑战的深度剧情，并以从事自己喜爱的活动作为奖励。认识全新的角色，并为这些角色的地平线故事任务选择结局。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是不断变化的开放世界</p><p class=\"bb_paragraph\" >挑战墨西哥独一无二、令人惊艳不已的气候赛事，从高耸的沙尘暴到剧烈的热带风暴赛事，不断变化的季节每周都将改变这个世界。持续回来游戏，以享受全新赛事、挑战、收藏品、奖励，以及可供探险的全新区域。每个季节都有着自己独特的美。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是社交开放世界 </p><p class=\"bb_paragraph\" >和其他玩家组队，并加入地平线过关挑战赛享受一连串的乐趣，让您和好友不断进行挑战，无需菜单、下载画面或大厅就可以玩得开心。在地平线公开赛和巡回赛中认识新好友，并利用新的社区礼物共享功能共享您的创作。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是您的开放世界</p><p class=\"bb_paragraph\" >利用强大的全新 EventLab 游戏工具组展现自己对乐趣的想法，其中包含自定义比赛、挑战、特技赛和全新的游戏模式。全新选项可让您以前所未有的方式来改装您的车辆，如可以开启和关闭的敞篷、涂装刹车卡钳，以及更多功能。使用全新礼物掉落箱功能，来和社区共享您设计的创作。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >立即展开您的地平线冒险吧！</p>",
+  "about_the_game": "<p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >您的终极地平线冒险正等着您展开！探索墨西哥充满活力且不断变化的开放世界景色，驾驶百辆世界级好车，享受无拘无束又有趣的驾驶体验。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是您的地平线冒险</p><p class=\"bb_paragraph\" >在墨西哥充满活力并不断变化的开放世界景色中，驾驶百辆世界级好车，享受无拘无束又有趣的驾驶体验，并开始令人屏息的探险。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是多元化的开放世界</p><p class=\"bb_paragraph\" >探索景色反差悬殊、美丽无比的世界。发掘充满生气的沙漠、茂密的丛林、充满历史的城市、隐藏的废墟、原始的海滩、广大的峡谷和终年积雪的高耸火山。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是充满冒险的开放世界</p><p class=\"bb_paragraph\" >让自己沉浸在充满百种挑战的深度剧情，并以从事自己喜爱的活动作为奖励。认识全新的角色，并为这些角色的地平线故事任务选择结局。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是不断变化的开放世界</p><p class=\"bb_paragraph\" >挑战墨西哥独一无二、令人惊艳不已的气候赛事，从高耸的沙尘暴到剧烈的热带风暴赛事，不断变化的季节每周都将改变这个世界。持续回来游戏，以享受全新赛事、挑战、收藏品、奖励，以及可供探险的全新区域。每个季节都有着自己独特的美。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是社交开放世界 </p><p class=\"bb_paragraph\" >和其他玩家组队，并加入地平线过关挑战赛享受一连串的乐趣，让您和好友不断进行挑战，无需菜单、下载画面或大厅就可以玩得开心。在地平线公开赛和巡回赛中认识新好友，并利用新的社区礼物共享功能共享您的创作。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >这是您的开放世界</p><p class=\"bb_paragraph\" >利用强大的全新 EventLab 游戏工具组展现自己对乐趣的想法，其中包含自定义比赛、挑战、特技赛和全新的游戏模式。全新选项可让您以前所未有的方式来改装您的车辆，如可以开启和关闭的敞篷、涂装刹车卡钳，以及更多功能。使用全新礼物掉落箱功能，来和社区共享您设计的创作。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >立即展开您的地平线冒险吧！</p>",
+  "short_description": "驾驶世界上最棒的赛车，探索墨西哥生机勃勃的开放世界景观，体验无限的驾驶乐趣。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语<strong>*</strong>, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 捷克语, 匈牙利语, 日语<strong>*</strong>, 韩语<strong>*</strong>, 波兰语, 葡萄牙语 - 巴西<strong>*</strong>, 俄语, 简体中文<strong>*</strong>, 西班牙语 - 拉丁美洲<strong>*</strong>, 繁体中文<strong>*</strong>, 土耳其语<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1788546569",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_231x87.jpg?t=1788546569",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_184x69.jpg?t=1788546569",
+  "website": "http://www.forzamotorsport.net",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 version 18362.0 or higher<br></li><li><strong>处理器:</strong> Intel i5-4460 or AMD Ryzen 3 1200<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> NVidia GTX 970, AMD RX 470, OR Intel Arc A380<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 110 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 version 18362.0 or higher<br></li><li><strong>处理器:</strong> Intel i5-8400 or AMD Ryzen 5 1500X<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> NVidia GTX 1070, AMD RX 590, OR Intel Arc A750<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 110 GB 可用空间</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "© Microsoft 2025. All Rights Reserved. Microsoft, Turn10 Studios, the Turn10 logo and Forza Horizon 5 are trademarks of the Microsoft group of companies. All other trademarks are property of their respective owners. Microsoft account registration, acceptance of Microsoft Services Agreement and Microsoft Privacy Statement required to play. Microsoft account registration required for cross-platform play.  Game offers in-app purchases. Persistent internet connection required. Features, online services and system requirements may vary by country and are subject to change or retirement over time.",
+  "ext_user_account_notice": "Xbox Live （支持与 Steam 帐户关联）",
+  "developers": [
+    "Playground Games"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 19800,
+    "final": 7920,
+    "discount_percent": 60,
+    "initial_formatted": "¥ 198.00",
+    "final_formatted": "¥ 79.20"
+  },
+  "packages": [
+    547831,
+    596608,
+    596609
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 极限竞速：地平线 5",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 547831,
+          "percent_savings_text": "-60% ",
+          "percent_savings": 0,
+          "option_text": "极限竞速：地平线 5 标准版 - <span class=\"discount_original_price\">¥ 198.00</span> ¥ 79.20",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 7920
+        },
+        {
+          "packageid": 596608,
+          "percent_savings_text": "-60% ",
+          "percent_savings": 0,
+          "option_text": "极限竞速：地平线 5 豪华版 - <span class=\"discount_original_price\">¥ 268.00</span> ¥ 107.20",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 10720
+        },
+        {
+          "packageid": 596609,
+          "percent_savings_text": "-60% ",
+          "percent_savings": 0,
+          "option_text": "极限竞速：地平线 5 顶级版 - <span class=\"discount_original_price\">¥ 328.00</span> ¥ 131.20",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 13120
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 27,
+      "description": "跨平台多人"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 29,
+      "description": "Steam 集换式卡牌"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 61,
+      "description": "可用 HDR"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "25",
+      "description": "冒险"
+    },
+    {
+      "id": "9",
+      "description": "竞速"
+    },
+    {
+      "id": "28",
+      "description": "模拟"
+    },
+    {
+      "id": "18",
+      "description": "体育"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_cf56e25a0290556ba83229eb0ab370d10be0407c.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_cf56e25a0290556ba83229eb0ab370d10be0407c.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_00f0090174380eeaf8753bd3d1028b6772c3aebf.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_00f0090174380eeaf8753bd3d1028b6772c3aebf.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_b65236b365315ebb6da6114ce42cd74b59cab3c8.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_b65236b365315ebb6da6114ce42cd74b59cab3c8.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_0a13a7ccd38e7c3e6a5f1720050732833b53b6a8.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_0a13a7ccd38e7c3e6a5f1720050732833b53b6a8.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_3654a5988db68f9b47740f9f6a9299682c365599.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_3654a5988db68f9b47740f9f6a9299682c365599.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_0bc32360d32b21abdf889422385cd753862dd73e.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_0bc32360d32b21abdf889422385cd753862dd73e.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_1da0673f82eccc3c9d222237dec40e36bf10eef3.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_1da0673f82eccc3c9d222237dec40e36bf10eef3.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_78e4f63e05d50e59b9966ba8da9a53dbf84fd8f4.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_78e4f63e05d50e59b9966ba8da9a53dbf84fd8f4.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_c8390c1e88ba5e660a58e8e435ebc77dcda5c91d.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_c8390c1e88ba5e660a58e8e435ebc77dcda5c91d.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_3c16188972c826942f47991d91b0f6dc17e01fc9.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_3c16188972c826942f47991d91b0f6dc17e01fc9.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_49297af1ddef7779e644c2deb1df611a5f5cd344.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_49297af1ddef7779e644c2deb1df611a5f5cd344.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 11,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_733100a0e305025cfea4797c14cb55a9e2673521.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_733100a0e305025cfea4797c14cb55a9e2673521.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 12,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_4f2da231c28c5cb6a1ed4f62aaad6f51ca4a5c05.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_4f2da231c28c5cb6a1ed4f62aaad6f51ca4a5c05.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 13,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_af9712cbc5121307926cb3e7dfc7228d45940557.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_af9712cbc5121307926cb3e7dfc7228d45940557.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 14,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_d26239d188301bb6f2475c6d323ae007195b7542.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_d26239d188301bb6f2475c6d323ae007195b7542.1920x1080.jpg?t=1788546569"
+    },
+    {
+      "id": 15,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_16be1ecc46e7c0a3aa68e646af904c66ea8e1c81.600x338.jpg?t=1788546569",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_16be1ecc46e7c0a3aa68e646af904c66ea8e1c81.1920x1080.jpg?t=1788546569"
+    }
+  ],
+  "movies": [
+    {
+      "id": 256875134,
+      "name": "Forza Horizon 5 Accolades Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256875134/movie.293x165.jpg?t=1647525311",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1551360/442268/66eddb8cdf196bf7c8d9bb8e8895bd7f60133cc1/1750700745/dash_av1.mpd?t=1647525311",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1551360/442268/66eddb8cdf196bf7c8d9bb8e8895bd7f60133cc1/1750700745/dash_h264.mpd?t=1647525311",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1551360/442268/66eddb8cdf196bf7c8d9bb8e8895bd7f60133cc1/1750700745/hls_264_master.m3u8?t=1647525311",
+      "highlight": true
+    },
+    {
+      "id": 256859757,
+      "name": "Forza Horizon 5 Launch Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256859757/movie.293x165.jpg?t=1636489104",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1551360/415818/c7f56150fb05a56618bd5675f8d2770a2c9b1a20/1750700743/dash_av1.mpd?t=1636489104",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1551360/415818/c7f56150fb05a56618bd5675f8d2770a2c9b1a20/1750700743/dash_h264.mpd?t=1636489104",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1551360/415818/c7f56150fb05a56618bd5675f8d2770a2c9b1a20/1750700743/hls_264_master.m3u8?t=1636489104",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 263370
+  },
+  "achievements": {
+    "total": 164,
+    "highlighted": [
+      {
+        "icon": "40153665d46a9bce58d9d153d6365d9d3413a5b5.jpg",
+        "localized_name": "欢迎来到墨西哥",
+        "archived": 0,
+        "hidden": 0,
+        "name": "欢迎来到墨西哥",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/40153665d46a9bce58d9d153d6365d9d3413a5b5.jpg"
+      },
+      {
+        "icon": "10d173cb881cf8fc9a354d8679e15b3778864ff9.jpg",
+        "localized_name": "勇往直前",
+        "archived": 0,
+        "hidden": 0,
+        "name": "勇往直前",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/10d173cb881cf8fc9a354d8679e15b3778864ff9.jpg"
+      },
+      {
+        "icon": "f7c941bef5e64ef39b9ead33bffdd7e7a9cbfa5a.jpg",
+        "localized_name": "高适应性",
+        "archived": 0,
+        "hidden": 0,
+        "name": "高适应性",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/f7c941bef5e64ef39b9ead33bffdd7e7a9cbfa5a.jpg"
+      },
+      {
+        "icon": "6b8bd318d1edff99cbafd488557888d8f891e2fb.jpg",
+        "localized_name": "破冰",
+        "archived": 0,
+        "hidden": 0,
+        "name": "破冰",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/6b8bd318d1edff99cbafd488557888d8f891e2fb.jpg"
+      },
+      {
+        "icon": "9bf2e86bc189c9ac4370e81de419e9dea5cb42f3.jpg",
+        "localized_name": "我爱我家",
+        "archived": 0,
+        "hidden": 0,
+        "name": "我爱我家",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/9bf2e86bc189c9ac4370e81de419e9dea5cb42f3.jpg"
+      },
+      {
+        "icon": "e709de6e97aac1ba734462fd3e7437f2cc22f713.jpg",
+        "localized_name": "首部爱车",
+        "archived": 0,
+        "hidden": 0,
+        "name": "首部爱车",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/e709de6e97aac1ba734462fd3e7437f2cc22f713.jpg"
+      },
+      {
+        "icon": "1250c4fa4d7d90ccf944e61b975c03f6ab917684.jpg",
+        "localized_name": "邀请方式",
+        "archived": 0,
+        "hidden": 0,
+        "name": "邀请方式",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/1250c4fa4d7d90ccf944e61b975c03f6ab917684.jpg"
+      },
+      {
+        "icon": "7c8d3419c7df6691fc7a17ad909df961ce7d6ae5.jpg",
+        "localized_name": "地平线万岁！",
+        "archived": 0,
+        "hidden": 0,
+        "name": "地平线万岁！",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/7c8d3419c7df6691fc7a17ad909df961ce7d6ae5.jpg"
+      },
+      {
+        "icon": "861b29f2dc18daa79c0c2bc2489b1f63ba3e8e36.jpg",
+        "localized_name": "开始表演",
+        "archived": 0,
+        "hidden": 0,
+        "name": "开始表演",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/861b29f2dc18daa79c0c2bc2489b1f63ba3e8e36.jpg"
+      },
+      {
+        "icon": "785162936f1781c5564fb2569e336f72932eba45.jpg",
+        "localized_name": "四驱漂流记",
+        "archived": 0,
+        "hidden": 0,
+        "name": "四驱漂流记",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1551360/785162936f1781c5564fb2569e336f72932eba45.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2021 年 11 月 8 日"
+  },
+  "support_info": {
+    "url": "https://support.forzamotorsport.net/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1551360?t=1788546569",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/page_bg_raw.jpg?t=1788546569",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "e",
+      "interactive_elements": "In-Game Purchases\r\nUsers Interact",
+      "display_online_notice": "true",
+      "descriptors": "Users Interact / Online Interactions Not Rated"
+    },
+    "dejus": {
+      "rating": "l"
+    },
+    "usk": {
+      "rating": "6"
+    },
+    "pegi": {
+      "rating": "3",
+      "descriptors": "In-Game Purchases"
+    },
+    "nzoflc": {
+      "rating": "g"
+    },
+    "cero": {
+      "rating": "b"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "0",
+      "required_age": "0",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    }
+  }
+}

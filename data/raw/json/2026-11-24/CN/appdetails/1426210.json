@@ -1,0 +1,398 @@
+{
+  "type": "game",
+  "name": "双人成行",
+  "steam_appid": 1426210,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    4110940
+  ],
+  "detailed_description": "游玩《双人成行》，踏上生命中最疯狂的旅程，这是一款别开生面的平台冒险游戏，完全为合作模式而设计。利用好友通行证*邀请一位好友免费游玩，共同体验多种多样的乐趣，享受颠覆性的玩法挑战。扮演相互看不顺眼的科迪和小梅夫妇，这两个人被魔咒变成了玩偶。他们一起被困在一个奇幻世界里，每个角落都隐藏着意想不到的东西，他们不得不一起克服挑战，同时挽救他们破裂的关系。<br><br>在每个新关卡中，掌握角色独特且与对方息息相关的能力。一定要互相帮助，克服大量出乎意料的障碍，共度搞笑欢乐的时刻。用力踢流氓松鼠毛茸茸的尾巴，绕过一条内裤，在热闹的夜店里开舞会，坐雪橇穿过神奇的雪花玻璃球。一个真挚又搞笑的故事在游戏中徐徐展开，交织成独特的隐喻体验。<br><br>《双人成行》由业界合作游戏领导者且屡获殊荣的工作室 Hazelight 开发。他们即将带您踏上狂野而奇妙的旅程，只有一件事是确定的：二人同心，其利断金。<h2 class=\"bb_tag\" ><strong>主要特色</strong></h2><ul class=\"bb_ul\"><li><strong>纯粹而完美的合作模式</strong>——通过远程同乐**邀请好友免费畅玩，体验一场纯粹为两位玩家打造的惊奇冒险。体验分屏显示模式，选择本地合作或在线联机，面对不断变化的挑战，团结一致是前进的唯一途径。<br><br></li><li><strong>搞笑又颠覆想像的游戏</strong>——从暴走的真空吸尘器到走心的爱情大师，您永远不会知道接下来会遇到什么。每个关卡都有大量别开生面的挑战和需要掌握的全新角色技能，体验故事和游戏交织的隐喻风格，推动互动式故事徐徐展开。<br><br></li><li><strong>关于人际关系的故事</strong>——在克服挑战的相处中发现真挚情感。帮助科迪和小梅学习如何克服他们之间的分歧。结识各种奇特和可爱的角色。团结一致，一起踏上冒险之旅！</li></ul><h2 class=\"bb_tag\" ><strong>关于 HAZELIGHT</strong></h2>Hazelight 位于瑞典斯德哥尔摩，是一家屡获殊荣的独立游戏开发工作室。在 2014 年由 Josef Fares（影片导演和获奖游戏《兄弟：双子传说》的创作者）创办，Hazelight 致力于推动游戏的创意界限。在 2018 年，Hazelight 发布了荣获 BAFTA 奖的游戏《A Way Out》——史上第一款第三人称动作-冒险合作游戏——这是 EA Originals 计划的一部分。<h2 class=\"bb_tag\" ><strong>关于 EA ORIGINALS</strong></h2>EA Originals 帮助全球充满热情,自成一格,才华横溢的游戏工作室崭露头角。发掘别出心裁的游戏制作者，探索他们天马行空的想象力，展现新颖而难忘的游戏体验。",
+  "about_the_game": "游玩《双人成行》，踏上生命中最疯狂的旅程，这是一款别开生面的平台冒险游戏，完全为合作模式而设计。利用好友通行证*邀请一位好友免费游玩，共同体验多种多样的乐趣，享受颠覆性的玩法挑战。扮演相互看不顺眼的科迪和小梅夫妇，这两个人被魔咒变成了玩偶。他们一起被困在一个奇幻世界里，每个角落都隐藏着意想不到的东西，他们不得不一起克服挑战，同时挽救他们破裂的关系。<br><br>在每个新关卡中，掌握角色独特且与对方息息相关的能力。一定要互相帮助，克服大量出乎意料的障碍，共度搞笑欢乐的时刻。用力踢流氓松鼠毛茸茸的尾巴，绕过一条内裤，在热闹的夜店里开舞会，坐雪橇穿过神奇的雪花玻璃球。一个真挚又搞笑的故事在游戏中徐徐展开，交织成独特的隐喻体验。<br><br>《双人成行》由业界合作游戏领导者且屡获殊荣的工作室 Hazelight 开发。他们即将带您踏上狂野而奇妙的旅程，只有一件事是确定的：二人同心，其利断金。<h2 class=\"bb_tag\" ><strong>主要特色</strong></h2><ul class=\"bb_ul\"><li><strong>纯粹而完美的合作模式</strong>——通过远程同乐**邀请好友免费畅玩，体验一场纯粹为两位玩家打造的惊奇冒险。体验分屏显示模式，选择本地合作或在线联机，面对不断变化的挑战，团结一致是前进的唯一途径。<br><br></li><li><strong>搞笑又颠覆想像的游戏</strong>——从暴走的真空吸尘器到走心的爱情大师，您永远不会知道接下来会遇到什么。每个关卡都有大量别开生面的挑战和需要掌握的全新角色技能，体验故事和游戏交织的隐喻风格，推动互动式故事徐徐展开。<br><br></li><li><strong>关于人际关系的故事</strong>——在克服挑战的相处中发现真挚情感。帮助科迪和小梅学习如何克服他们之间的分歧。结识各种奇特和可爱的角色。团结一致，一起踏上冒险之旅！</li></ul><h2 class=\"bb_tag\" ><strong>关于 HAZELIGHT</strong></h2>Hazelight 位于瑞典斯德哥尔摩，是一家屡获殊荣的独立游戏开发工作室。在 2014 年由 Josef Fares（影片导演和获奖游戏《兄弟：双子传说》的创作者）创办，Hazelight 致力于推动游戏的创意界限。在 2018 年，Hazelight 发布了荣获 BAFTA 奖的游戏《A Way Out》——史上第一款第三人称动作-冒险合作游戏——这是 EA Originals 计划的一部分。<h2 class=\"bb_tag\" ><strong>关于 EA ORIGINALS</strong></h2>EA Originals 帮助全球充满热情,自成一格,才华横溢的游戏工作室崭露头角。发掘别出心裁的游戏制作者，探索他们天马行空的想象力，展现新颖而难忘的游戏体验。",
+  "short_description": "游玩《双人成行》，踏上生命中最疯狂的旅程。利用好友通行证*邀请一位好友免费游玩，共同体验多种多样的乐趣，享受颠覆性的玩法挑战。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 日语<strong>*</strong>, 韩语, 波兰语, 葡萄牙语 - 巴西, 俄语, 简体中文, 繁体中文<br><strong>*</strong>具有完全音频支持的语言",
+  "reviews": "“A roaring success.  Hazelight's biggest triumph.  An expertly designed cooperative experience.”<br>9.25/10 – Game Informer<br><br>“Makes the most of what it means to offer truly co-operative gameplay”<br>5/5 – GamesRadar+<br><br>“It Takes Two is the best co-op game since Portal 2”<br>4.5/5 – TheGamer<br>",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_schinese.jpg?t=1777395376",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_231x87.jpg?t=1777395376",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_184x69.jpg?t=1777395376",
+  "website": "https://www.ea.com/games/it-takes-two",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统 *:</strong> Windows 8.1 64-bit or Windows 10 64-bit<br></li><li><strong>处理器:</strong> Intel Core i3-2100T or AMD FX 6100<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> Nvidia GeForce GTX 660 or AMD R7 260x<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 50 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统 *:</strong> Windows 8.1 64-bit or Windows 10 64-bit<br></li><li><strong>处理器:</strong> Intel Core i5 3570K or AMD Ryzen 3 1300x<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> Nvidia GeForce GTX 980 or AMD R9 290X<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 50 GB 可用空间</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "要进行游戏，可能需要拥有互联网连接、EA账户、STEAM账户并接受EA用户协议 (terms.ea.com/sc)，并使用一次性产品代码进行注册。使用EA服务时适用EA保密和COOKIE协议。在www.ea.com/zh-cn/legal上查看最终产品详细信息、内容保护技术、是否可用和可用时间。连接EA账户和STEAM账户后，方可开始游戏；EA将与STEAM共享您的账户ID、个人游戏和比赛记录，便于验证您的购买和/或退款申请。您可能需要年满13周岁才能使用在线功能。可能会自动下载必要的更新内容，这需要额外储存空间并会产生宽带使用费用。EA 可能会在 www.ea.com/service-updates 上发布公告 30 天后撤除相关的在线游戏内容和服务。<br />\r\n<br />\r\nEA用户协议：德国居民请访问 terms.ea.com/de；所有其他地区居民请访问 terms.ea.com/sc。<br />\r\nEA保密和Cookie协议：德国居民请访问 privacy.ea.com/de；所有其他地区居民请访问 privacy.ea.com/sc。<br />\r\n<br />\r\n*好友通行证需要安装好友通行证免费试玩版，以及一名在相同平台及/或次世代平台上拥有该游戏的线上好友<br />\r\n**远程同乐需要使用远程同乐，以及一名在 Steam 上拥有该游戏的线上好友<br />\r\n<br />\r\n© 2021 Hazelight Studios AB. 保留所有权利。《双人成行》为 Hazelight Studios AB 所有商标。 EA 及 EA 徽标为 Electronic Arts Inc. 的商标",
+  "ext_user_account_notice": "EA Account (for online play) （支持与 Steam 帐户关联）",
+  "developers": [
+    "Hazelight Studios"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 19800,
+    "final": 3960,
+    "discount_percent": 80,
+    "initial_formatted": "¥ 198.00",
+    "final_formatted": "¥ 39.60"
+  },
+  "packages": [
+    1075472,
+    500812
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 双人成行",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 1075472,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "It Takes Two - Friend's Pass - 免费",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": true,
+          "price_in_cents_with_discount": 0
+        },
+        {
+          "packageid": 500812,
+          "percent_savings_text": "-80% ",
+          "percent_savings": 0,
+          "option_text": "双人成行 - <span class=\"discount_original_price\">¥ 198.00</span> ¥ 39.60",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 3960
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "metacritic": {
+    "score": 89,
+    "url": "https://www.metacritic.com/game/pc/it-takes-two?ftag=MCD-06-10aaa1f"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 39,
+      "description": "同屏/分屏合作"
+    },
+    {
+      "id": 24,
+      "description": "同屏/分屏"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 29,
+      "description": "Steam 集换式卡牌"
+    },
+    {
+      "id": 55,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 69,
+      "description": "立体声"
+    },
+    {
+      "id": 70,
+      "description": "环绕声"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 44,
+      "description": "远程同乐"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "25",
+      "description": "冒险"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_3e59753eefaba9a7704a18e902b48e8d38e95e0b.600x338.jpg?t=1777395376",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_3e59753eefaba9a7704a18e902b48e8d38e95e0b.1920x1080.jpg?t=1777395376"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6e987a0678b013bfd0073a9ac4703e1f04ca4dea.600x338.jpg?t=1777395376",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6e987a0678b013bfd0073a9ac4703e1f04ca4dea.1920x1080.jpg?t=1777395376"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_fdac523e3ea4d2f32a44449bb8c224857563bd7d.600x338.jpg?t=1777395376",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_fdac523e3ea4d2f32a44449bb8c224857563bd7d.1920x1080.jpg?t=1777395376"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_4a62bc8fa398fc5b2094a6225dc5ecff9485f824.600x338.jpg?t=1777395376",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_4a62bc8fa398fc5b2094a6225dc5ecff9485f824.1920x1080.jpg?t=1777395376"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_a15164ddd357ab3c0b2aff575a6b215b2d91b406.600x338.jpg?t=1777395376",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_a15164ddd357ab3c0b2aff575a6b215b2d91b406.1920x1080.jpg?t=1777395376"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_d7a931229cbf1cc25975bb5860cbde5b9bbc826a.600x338.jpg?t=1777395376",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_d7a931229cbf1cc25975bb5860cbde5b9bbc826a.1920x1080.jpg?t=1777395376"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6f7b65b8613afbcb2616bff8ed0283d0629b6572.600x338.jpg?t=1777395376",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6f7b65b8613afbcb2616bff8ed0283d0629b6572.1920x1080.jpg?t=1777395376"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6ce2d50261a94284c72164e2d6d3721fe2f00013.600x338.jpg?t=1777395376",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6ce2d50261a94284c72164e2d6d3721fe2f00013.1920x1080.jpg?t=1777395376"
+    }
+  ],
+  "movies": [
+    {
+      "id": 256827093,
+      "name": "Official Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256827093/movie.293x165.jpg?t=1616514535",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1426210/356092/0165ad2494097e40af29c015e8948175c3fb97a8/1750688156/dash_av1.mpd?t=1616514535",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1426210/356092/0165ad2494097e40af29c015e8948175c3fb97a8/1750688156/dash_h264.mpd?t=1616514535",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1426210/356092/0165ad2494097e40af29c015e8948175c3fb97a8/1750688156/hls_264_master.m3u8?t=1616514535",
+      "highlight": true
+    },
+    {
+      "id": 256825938,
+      "name": "#5",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825938/movie.293x165.jpg?t=1615809022",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1426210/354187/6ff654f630353840eb67702884d2d7827c676457/1750686862/dash_av1.mpd?t=1615809022",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1426210/354187/6ff654f630353840eb67702884d2d7827c676457/1750686862/dash_h264.mpd?t=1615809022",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1426210/354187/6ff654f630353840eb67702884d2d7827c676457/1750686862/hls_264_master.m3u8?t=1615809022",
+      "highlight": true
+    },
+    {
+      "id": 256813190,
+      "name": "Friends Pass",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256813190/movie.293x165.jpg?t=1607655633",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1426210/332824/ea5dc1a28710c18ca33602ef0a6b2dfe06693142/1750686858/dash_av1.mpd?t=1607655633",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1426210/332824/ea5dc1a28710c18ca33602ef0a6b2dfe06693142/1750686858/dash_h264.mpd?t=1607655633",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1426210/332824/ea5dc1a28710c18ca33602ef0a6b2dfe06693142/1750686858/hls_264_master.m3u8?t=1607655633",
+      "highlight": true
+    },
+    {
+      "id": 256813189,
+      "name": "Reveal",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256813189/movie.293x165.jpg?t=1607655625",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1426210/332823/5130787ad6a22c30c84b2f33f4b990878dfa2b33/1750686827/dash_av1.mpd?t=1607655625",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1426210/332823/5130787ad6a22c30c84b2f33f4b990878dfa2b33/1750686827/dash_h264.mpd?t=1607655625",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1426210/332823/5130787ad6a22c30c84b2f33f4b990878dfa2b33/1750686827/hls_264_master.m3u8?t=1607655625",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 221867
+  },
+  "achievements": {
+    "total": 20,
+    "highlighted": [
+      {
+        "icon": "785537e13a8c7231a63e8d8fa8bd64a060a06b49.jpg",
+        "localized_name": "二人同心",
+        "archived": 0,
+        "hidden": 0,
+        "name": "二人同心",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/785537e13a8c7231a63e8d8fa8bd64a060a06b49.jpg"
+      },
+      {
+        "icon": "5d2d27c5682f61c5809da7675a6090853ed64778.jpg",
+        "localized_name": "小游戏大亨",
+        "archived": 0,
+        "hidden": 0,
+        "name": "小游戏大亨",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/5d2d27c5682f61c5809da7675a6090853ed64778.jpg"
+      },
+      {
+        "icon": "3f57e101c13e1fd9bcfbaf8da2c847248577a8c6.jpg",
+        "localized_name": "塑料友情",
+        "archived": 0,
+        "hidden": 0,
+        "name": "塑料友情",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/3f57e101c13e1fd9bcfbaf8da2c847248577a8c6.jpg"
+      },
+      {
+        "icon": "0e2c267a7f73173534e0a56756d7ae2e166f8050.jpg",
+        "localized_name": "凹个造型",
+        "archived": 0,
+        "hidden": 0,
+        "name": "凹个造型",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/0e2c267a7f73173534e0a56756d7ae2e166f8050.jpg"
+      },
+      {
+        "icon": "9ef1046ecc336e6e1e1bd56a61347f0a0fca42c6.jpg",
+        "localized_name": "破产版越狱者",
+        "archived": 0,
+        "hidden": 1,
+        "name": "破产版越狱者",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/9ef1046ecc336e6e1e1bd56a61347f0a0fca42c6.jpg"
+      },
+      {
+        "icon": "8be6a325eae714b47628701e4b526f7fcddd6788.jpg",
+        "localized_name": "遥远的频率",
+        "archived": 0,
+        "hidden": 0,
+        "name": "遥远的频率",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/8be6a325eae714b47628701e4b526f7fcddd6788.jpg"
+      },
+      {
+        "icon": "602ee8c20ef1d17c7e4428a85b3cbcbc78843df4.jpg",
+        "localized_name": "飞天科迪",
+        "archived": 0,
+        "hidden": 0,
+        "name": "飞天科迪",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/602ee8c20ef1d17c7e4428a85b3cbcbc78843df4.jpg"
+      },
+      {
+        "icon": "73615a803a982b0d2d4d6ade80a710a69c97ae5d.jpg",
+        "localized_name": "倾家荡产",
+        "archived": 0,
+        "hidden": 0,
+        "name": "倾家荡产",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/73615a803a982b0d2d4d6ade80a710a69c97ae5d.jpg"
+      },
+      {
+        "icon": "c0a8abfe121396d38573aa7f1dff601585a6faad.jpg",
+        "localized_name": "果敢的恶魔",
+        "archived": 0,
+        "hidden": 0,
+        "name": "果敢的恶魔",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/c0a8abfe121396d38573aa7f1dff601585a6faad.jpg"
+      },
+      {
+        "icon": "d245f453b4704b1a97691ad3ae962bba7ba24dba.jpg",
+        "localized_name": "贪吃龙",
+        "archived": 0,
+        "hidden": 0,
+        "name": "贪吃龙",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/d245f453b4704b1a97691ad3ae962bba7ba24dba.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2021 年 3 月 25 日"
+  },
+  "support_info": {
+    "url": "https://help.ea.com/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1426210?t=1777395376",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/page_bg_raw.jpg?t=1777395376",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "dejus": {
+      "rating": "12",
+      "descriptors": "Inappropriate language \r\nViolence"
+    },
+    "esrb": {
+      "rating": "t",
+      "descriptors": "Animated Blood\r\nComic Mischief \r\nFantasy Violence\r\nLanguage",
+      "display_online_notice": "true",
+      "interactive_elements": "Users Interact"
+    },
+    "pegi": {
+      "rating": "12",
+      "descriptors": "Violence\r\nBad Language"
+    },
+    "usk": {
+      "rating": "12"
+    },
+    "oflc": {
+      "rating": "pg",
+      "descriptors": "Mild themes, violence and coarse language, online interactivity"
+    },
+    "nzoflc": {
+      "rating": "pg",
+      "descriptors": "Mild themes, violence and coarse language, online interactivity"
+    },
+    "kgrb": {
+      "rating": "12",
+      "descriptors": "Violence\r\nBad Language"
+    },
+    "fpb": {
+      "rating": "13"
+    },
+    "csrr": {
+      "rating": "C12",
+      "descriptors": "Contains or justifies violence"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "0",
+      "required_age": "0",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    },
+    "steam_australia": {
+      "rating_generated": "1",
+      "rating": "0",
+      "required_age": "0",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    }
+  }
+}

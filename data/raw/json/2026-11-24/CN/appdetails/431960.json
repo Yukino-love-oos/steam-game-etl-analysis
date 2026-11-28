@@ -1,0 +1,324 @@
+{
+  "type": "game",
+  "name": "Wallpaper Engine：壁纸引擎",
+  "steam_appid": 431960,
+  "required_age": 0,
+  "is_free": false,
+  "dlc": [
+    1790230
+  ],
+  "detailed_description": "Wallpaper Engine 使您可在 Windows 桌面上使用动态壁纸。它支持各种类型的动画壁纸，包括 3D 和 2D 动画、网站、视频、乃至某些应用程序。选择现有壁纸，或创建自己的壁纸并在 Steam 创意工坊上分享！此外，您还可以使用适用于 Android 的 Wallpaper Engine 免费伴侣应用程序，将您最喜爱的壁纸传输到 Android 移动设备，并随身携带动态壁纸。<br><br><strong>新功能：</strong>使用免费的 Android 伴侣应用程序，将您最喜爱的壁纸传输到 Android 移动设备。<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/extras/77154d0b748644adfcdfdad048fcd1e1.avif?t=1779452230\" width=500 height=64 /></span><br><br><ul class=\"bb_ul\"><li>通过实时图形、视频、应用程序或网站让您的桌面充满活力。<br></li><li>在您离开计算机时使用动画屏幕保护程序。<br></li><li>用您最喜欢的颜色个性化动画壁纸。<br></li><li>使用可通过鼠标控制的交互式壁纸。<br></li><li>支持多种宽高比和原始分辨率，包括 16:9、21:9、16:10、4:3。<br></li><li>支持多显示器环境。<br></li><li>壁纸将在玩游戏时暂停，以节省性能。<br></li><li>在 Wallpaper Engine 编辑器中创建自己的动画壁纸。<br></li><li>通过基本图片制作新的动态壁纸动画，或为壁纸导入 HTML 或视频文件。<br></li><li>使用 Steam 创意工坊免费分享和下载壁纸。<br></li><li>Wallpaper Engine 可与任何其他 Steam 游戏或应用程序同时使用。<br></li><li>支持的视频格式：mp4、WebM、avi、m4v、mov、wmv（对于本地文件，创意工坊仅支持 mp4）。<br></li><li>使用免费的 Android 伴侣应用程序，随身携带您最喜爱的场景和视频壁纸。<br></li><li>支持 Razer Chroma 和 Corsair iCUE。</li></ul><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/extras/03b14fb2acf91d9bf17adc2d18778cc4.avif?t=1779452230\" width=550 height=192 /></span><br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/extras/f9c0282a9f4c800f72beda69cf51f4c9.avif?t=1779452230\" width=500 height=64 /></span><h2 class=\"bb_tag\" ></h2>Wallpaper Engine 旨在提供有趣的体验，同时尽可能少占用系统资源。您可以选择在使用其他应用程序或全屏播放（包括无边框窗口模式）时自动暂停或完全停止壁纸，以免在玩游戏或工作时分散注意力或受到妨碍。许多微调质量和性能的选项可使 Wallpaper Engine 完美地适合您的计算机。根据一般经验，3D、2D 和基于视频的壁纸表现最佳，而网站和应用程序需要占用您系统中更多的资源。强烈建议您使用专用 GPU，但这不是必要要求。<h2 class=\"bb_tag\" ></h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/extras/4a6dd14923f81be2d9a27238a476e831.avif?t=1779452230\" width=500 height=64 /></span><h2 class=\"bb_tag\" ></h2>Steam 创意工坊中提供超过一百万张免费壁纸，而且每天都会上传新壁纸！找不到适合您心情的壁纸？通过使用 Wallpaper Engine 编辑器从图片、视频、网站或应用程序创建自己的动画壁纸，尽情发挥您的想象力。大量的预设和效果可让您为自己的图片制作动画，并在 Steam 创意工坊上分享或仅为己用。",
+  "about_the_game": "Wallpaper Engine 使您可在 Windows 桌面上使用动态壁纸。它支持各种类型的动画壁纸，包括 3D 和 2D 动画、网站、视频、乃至某些应用程序。选择现有壁纸，或创建自己的壁纸并在 Steam 创意工坊上分享！此外，您还可以使用适用于 Android 的 Wallpaper Engine 免费伴侣应用程序，将您最喜爱的壁纸传输到 Android 移动设备，并随身携带动态壁纸。<br><br><strong>新功能：</strong>使用免费的 Android 伴侣应用程序，将您最喜爱的壁纸传输到 Android 移动设备。<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/extras/77154d0b748644adfcdfdad048fcd1e1.avif?t=1779452230\" width=500 height=64 /></span><br><br><ul class=\"bb_ul\"><li>通过实时图形、视频、应用程序或网站让您的桌面充满活力。<br></li><li>在您离开计算机时使用动画屏幕保护程序。<br></li><li>用您最喜欢的颜色个性化动画壁纸。<br></li><li>使用可通过鼠标控制的交互式壁纸。<br></li><li>支持多种宽高比和原始分辨率，包括 16:9、21:9、16:10、4:3。<br></li><li>支持多显示器环境。<br></li><li>壁纸将在玩游戏时暂停，以节省性能。<br></li><li>在 Wallpaper Engine 编辑器中创建自己的动画壁纸。<br></li><li>通过基本图片制作新的动态壁纸动画，或为壁纸导入 HTML 或视频文件。<br></li><li>使用 Steam 创意工坊免费分享和下载壁纸。<br></li><li>Wallpaper Engine 可与任何其他 Steam 游戏或应用程序同时使用。<br></li><li>支持的视频格式：mp4、WebM、avi、m4v、mov、wmv（对于本地文件，创意工坊仅支持 mp4）。<br></li><li>使用免费的 Android 伴侣应用程序，随身携带您最喜爱的场景和视频壁纸。<br></li><li>支持 Razer Chroma 和 Corsair iCUE。</li></ul><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/extras/03b14fb2acf91d9bf17adc2d18778cc4.avif?t=1779452230\" width=550 height=192 /></span><br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/extras/f9c0282a9f4c800f72beda69cf51f4c9.avif?t=1779452230\" width=500 height=64 /></span><h2 class=\"bb_tag\" ></h2>Wallpaper Engine 旨在提供有趣的体验，同时尽可能少占用系统资源。您可以选择在使用其他应用程序或全屏播放（包括无边框窗口模式）时自动暂停或完全停止壁纸，以免在玩游戏或工作时分散注意力或受到妨碍。许多微调质量和性能的选项可使 Wallpaper Engine 完美地适合您的计算机。根据一般经验，3D、2D 和基于视频的壁纸表现最佳，而网站和应用程序需要占用您系统中更多的资源。强烈建议您使用专用 GPU，但这不是必要要求。<h2 class=\"bb_tag\" ></h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/extras/4a6dd14923f81be2d9a27238a476e831.avif?t=1779452230\" width=500 height=64 /></span><h2 class=\"bb_tag\" ></h2>Steam 创意工坊中提供超过一百万张免费壁纸，而且每天都会上传新壁纸！找不到适合您心情的壁纸？通过使用 Wallpaper Engine 编辑器从图片、视频、网站或应用程序创建自己的动画壁纸，尽情发挥您的想象力。大量的预设和效果可让您为自己的图片制作动画，并在 Steam 创意工坊上分享或仅为己用。",
+  "short_description": "您可以在桌面上使用惊艳的动态壁纸。可以将您自己的图片制成动画以创建新壁纸，或导入视频/网站并在 Steam 创意工坊上分享！",
+  "supported_languages": "英语, 德语, 简体中文, 波兰语, 葡萄牙语 - 巴西, 法语, 意大利语, 西班牙语 - 西班牙, 芬兰语, 日语, 韩语, 瑞典语, 泰语, 繁体中文, 土耳其语, 葡萄牙语 - 葡萄牙, 俄语, 丹麦语, 捷克语, 阿拉伯语, 乌克兰语, 印度尼西亚语, 波斯语",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header_schinese.jpg?t=1779452230",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/capsule_231x87_schinese.jpg?t=1779452230",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/capsule_184x69_schinese.jpg?t=1779452230",
+  "website": "https://www.wallpaperengine.io",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> Windows 10, Windows 11<br></li><li><strong>处理器:</strong> 1.66 GHz Intel i5 or equivalent<br></li><li><strong>内存:</strong> 1024 MB RAM<br></li><li><strong>显卡:</strong> HD Graphics 4000 or above<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 512 MB 可用空间<br></li><li><strong>附注事项:</strong> Windows N 版本需要 Microsoft 提供的“Media Feature Pack”。</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> Windows 10, Windows 11<br></li><li><strong>处理器:</strong> 2.0 GHz Intel i7 or equivalent<br></li><li><strong>内存:</strong> 2048 MB RAM<br></li><li><strong>显卡:</strong> NVIDIA GeForce GTX 660, AMD HD7870, 2 GB VRAM or above<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 1024 MB 可用空间<br></li><li><strong>附注事项:</strong> 移动应用程序需要 Android 10 或更高版本</li></ul>"
+  },
+  "mac_requirements": [],
+  "linux_requirements": [],
+  "legal_notice": "Copyright © 2016-2026 Skutta Software GmbH",
+  "developers": [
+    "Wallpaper Engine Team"
+  ],
+  "publishers": [
+    "Wallpaper Engine Team"
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 2290,
+    "final": 2290,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "¥ 22.90"
+  },
+  "packages": [
+    89783
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 Wallpaper Engine：壁纸引擎",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 89783,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "Wallpaper Engine - ¥ 22.90",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 2290
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 29,
+      "description": "Steam 集换式卡牌"
+    },
+    {
+      "id": 51,
+      "description": "Steam 创意工坊"
+    },
+    {
+      "id": 30,
+      "description": "Steam 创意工坊"
+    },
+    {
+      "id": 17,
+      "description": "包含关卡编辑器"
+    }
+  ],
+  "genres": [
+    {
+      "id": "4",
+      "description": "休闲"
+    },
+    {
+      "id": "23",
+      "description": "独立"
+    },
+    {
+      "id": "51",
+      "description": "动画制作和建模"
+    },
+    {
+      "id": "53",
+      "description": "设计和插画"
+    },
+    {
+      "id": "55",
+      "description": "照片编辑"
+    },
+    {
+      "id": "57",
+      "description": "实用工具"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_a1334fb37ac1de24953dcc8cc499a9e056fbad65.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_a1334fb37ac1de24953dcc8cc499a9e056fbad65.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_39ed0a9730b67a930acb8ceed221cc968bee7731.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_39ed0a9730b67a930acb8ceed221cc968bee7731.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_572ad47666c599730be5ce5698ae91a34bcc91f3.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_572ad47666c599730be5ce5698ae91a34bcc91f3.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_c63a5b855bf66be02b7d1c167987f7cf2a38870a.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_c63a5b855bf66be02b7d1c167987f7cf2a38870a.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_e75ba06239fc682913539e1bdd6db394b40cfa74.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_e75ba06239fc682913539e1bdd6db394b40cfa74.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_4de8564700e99ba7ecac2794127cc85ceba63778.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_4de8564700e99ba7ecac2794127cc85ceba63778.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_edd69797ccb92f809304640b50133a3291d883ed.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_edd69797ccb92f809304640b50133a3291d883ed.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_a57cba85acf4d5b27f9db75e5303b9b07e6e5daa.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_a57cba85acf4d5b27f9db75e5303b9b07e6e5daa.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_0dea553fbc5664ab2e2fc842cd6d75101460fb30.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_0dea553fbc5664ab2e2fc842cd6d75101460fb30.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_03355afd883aa905003bc11f6ad9427cf9f33297.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_03355afd883aa905003bc11f6ad9427cf9f33297.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_32c0207442363a23468f03e0d296223b8fe0d0ee.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_32c0207442363a23468f03e0d296223b8fe0d0ee.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 11,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_dcc02834621a8871ba951ff56ee3e76aa9280e2f.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_dcc02834621a8871ba951ff56ee3e76aa9280e2f.1920x1080.jpg?t=1779452230"
+    },
+    {
+      "id": 12,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_6fb1c2f1bfcb140dc506d017ef0c6f9ba1853d34.600x338.jpg?t=1779452230",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_6fb1c2f1bfcb140dc506d017ef0c6f9ba1853d34.1920x1080.jpg?t=1779452230"
+    }
+  ],
+  "movies": [
+    {
+      "id": 256818080,
+      "name": "Wallpaper Engine Release schinese",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818080/movie.293x165.jpg?t=1637933029",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/431960/340292/f1972df1c5fa4d55bc45e3705bb191821ae39426/1750530231/dash_av1.mpd?t=1637933029",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/431960/340292/f1972df1c5fa4d55bc45e3705bb191821ae39426/1750530231/dash_h264.mpd?t=1637933029",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/431960/340292/f1972df1c5fa4d55bc45e3705bb191821ae39426/1750530231/hls_264_master.m3u8?t=1637933029",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 957719
+  },
+  "achievements": {
+    "total": 17,
+    "highlighted": [
+      {
+        "icon": "7aaf59fd3b8eaecdaea8077b57fbabc07bbec1fe.jpg",
+        "localized_name": "雄心壮志",
+        "archived": 0,
+        "hidden": 0,
+        "name": "雄心壮志",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/7aaf59fd3b8eaecdaea8077b57fbabc07bbec1fe.jpg"
+      },
+      {
+        "icon": "8dcf7978482f1f876e10df9eea85cc6065157118.jpg",
+        "localized_name": "视频作者",
+        "archived": 0,
+        "hidden": 0,
+        "name": "视频作者",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/8dcf7978482f1f876e10df9eea85cc6065157118.jpg"
+      },
+      {
+        "icon": "d59c9b544a728f228d5df90908af2f655d9acc67.jpg",
+        "localized_name": "一花一世界",
+        "archived": 0,
+        "hidden": 0,
+        "name": "一花一世界",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/d59c9b544a728f228d5df90908af2f655d9acc67.jpg"
+      },
+      {
+        "icon": "72d89124d705f27fb7c4dca0cc7e534f1cc6396c.jpg",
+        "localized_name": "按任意键以继续",
+        "archived": 0,
+        "hidden": 0,
+        "name": "按任意键以继续",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/72d89124d705f27fb7c4dca0cc7e534f1cc6396c.jpg"
+      },
+      {
+        "icon": "67fa04833f1c94ee1a1d967cec39c67a9b0f4cee.jpg",
+        "localized_name": "命题作文",
+        "archived": 0,
+        "hidden": 0,
+        "name": "命题作文",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/67fa04833f1c94ee1a1d967cec39c67a9b0f4cee.jpg"
+      },
+      {
+        "icon": "e26fc45fc1f5959bdf1cd91e386881b6eb3b8009.jpg",
+        "localized_name": "3D建模",
+        "archived": 0,
+        "hidden": 0,
+        "name": "3D建模",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/e26fc45fc1f5959bdf1cd91e386881b6eb3b8009.jpg"
+      },
+      {
+        "icon": "96e1eabf52d8b57aa6276ccaed8d23ab97bff45b.jpg",
+        "localized_name": "好东西要分享",
+        "archived": 0,
+        "hidden": 0,
+        "name": "好东西要分享",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/96e1eabf52d8b57aa6276ccaed8d23ab97bff45b.jpg"
+      },
+      {
+        "icon": "1c2250cab3953159e542b9ff4bd5be9ec75c9f61.jpg",
+        "localized_name": "小试牛刀",
+        "archived": 0,
+        "hidden": 0,
+        "name": "小试牛刀",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/1c2250cab3953159e542b9ff4bd5be9ec75c9f61.jpg"
+      },
+      {
+        "icon": "dafacb580ba40cf8ef509ff9861f3ade9057397f.jpg",
+        "localized_name": "关注不迷路",
+        "archived": 0,
+        "hidden": 0,
+        "name": "关注不迷路",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/dafacb580ba40cf8ef509ff9861f3ade9057397f.jpg"
+      },
+      {
+        "icon": "1f519ad16689ebdd4860d548f0979ada9e739ef5.jpg",
+        "localized_name": "有毒吧",
+        "archived": 0,
+        "hidden": 0,
+        "name": "有毒吧",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/1f519ad16689ebdd4860d548f0979ada9e739ef5.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2018 年 11 月 16 日"
+  },
+  "support_info": {
+    "url": "https://help.wallpaperengine.io",
+    "email": "support@wallpaperengine.io"
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/431960?t=1779452230",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/page_bg_raw.jpg?t=1779452230",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "dejus": {
+      "rating_generated": "1",
+      "rating": "l",
+      "required_age": "0",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "0",
+      "required_age": "0",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    },
+    "steam_australia": {
+      "rating_generated": "1",
+      "rating": "0",
+      "required_age": "0",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    }
+  }
+}

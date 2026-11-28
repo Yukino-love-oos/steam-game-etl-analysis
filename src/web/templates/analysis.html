@@ -1,0 +1,247 @@
+{% extends "base.html" %}
+{% block title %}数据分析 · Steam 游戏市场分析系统{% endblock %}
+{% block content %}
+<section class="page-head">
+    <div class="container">
+        <span class="eyebrow light">VISUAL ANALYSIS LAB</span>
+        <h1>数据分析中心</h1>
+        <p>九张图表从静态 PNG 升级为 Chart.js 交互图表：滚动到卡片时入场，鼠标悬停显示具体游戏、价格、折扣与占比。</p>
+        <div class="head-meta">
+            <span class="head-chip"><strong>9</strong> 张交互图</span>
+            <span class="head-chip"><strong>{{ analysis_data.summary.games }}</strong> 款游戏</span>
+            <span class="head-chip"><strong>{{ analysis_data.summary.sales }}</strong> 条榜单</span>
+            <span class="head-chip"><strong>{{ analysis_data.summary.regions }}</strong> 个地区</span>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <div class="analysis-summary">
+        <div class="analysis-summary-card reveal">
+            <span>入库游戏</span>
+            <strong class="count-number" data-count="{{ analysis_data.summary.games }}">0</strong>
+        </div>
+        <div class="analysis-summary-card reveal delay-1">
+            <span>榜单事实</span>
+            <strong class="count-number" data-count="{{ analysis_data.summary.sales }}">0</strong>
+        </div>
+        <div class="analysis-summary-card reveal delay-2">
+            <span>品类 / 标签</span>
+            <strong>{{ analysis_data.summary.genres }} / {{ analysis_data.summary.tags }}</strong>
+        </div>
+        <div class="analysis-summary-card reveal delay-3">
+            <span>评论样本好评率</span>
+            <strong>{{ analysis_data.summary.positive_rate }}%</strong>
+        </div>
+    </div>
+
+    <div class="analysis-toolbar reveal">
+        <span class="muted">数据来自 steam_dw 分析视图；图表随窗口自动缩放，悬停或点击图例可查看明细。</span>
+        <button class="btn light tiny" type="button" id="replayCharts">重播图表动画</button>
+    </div>
+
+    <div class="chart-grid">
+        <article class="chart-card reveal" data-chart="genre">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">01</span><h3>品类分布</h3></div>
+                    <p class="chart-sub">按 bridge_game_genre 统计，取覆盖游戏最多的 12 个品类</p>
+                </div>
+                <span class="chart-badge">HOVER</span>
+            </div>
+            <div class="chart-canvas-wrap"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="genreChart"></canvas></div>
+            <p class="chart-note">动作、冒险、模拟是当前样本覆盖最广的三类；横条长度按游戏数缩放。</p>
+        </article>
+
+        <article class="chart-card reveal delay-1" data-chart="price">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">02</span><h3>中国区价格带</h3></div>
+                    <p class="chart-sub">v_price_bands · 仅 CNY 口径，免费单独成组</p>
+                </div>
+                <span class="chart-badge">CNY</span>
+            </div>
+            <div class="chart-canvas-wrap"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="priceChart"></canvas></div>
+            <p class="chart-note">柱体为游戏数，折线为占比；避免把 HKD / USD 价格混进人民币价格带。</p>
+        </article>
+
+        <article class="chart-card wide reveal" data-chart="tag">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">03</span><h3>热门标签 TOP 20</h3></div>
+                    <p class="chart-sub">按 bridge_game_tag 统计标签覆盖游戏数</p>
+                </div>
+                <span class="chart-badge">TOP 20</span>
+            </div>
+            <div class="chart-canvas-wrap tall"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="tagChart"></canvas></div>
+            <p class="chart-note">标签来自商店页；标签缺失时清洗阶段用 categories 兜底，因此“单人”“多人”等玩法标签覆盖较高。</p>
+        </article>
+
+        <article class="chart-card reveal delay-1" data-chart="discount">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">04</span><h3>折扣区间</h3></div>
+                    <p class="chart-sub">v_discount_analysis · 全地区入库游戏</p>
+                </div>
+                <span class="chart-badge">%</span>
+            </div>
+            <div class="chart-canvas-wrap"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="discountChart"></canvas></div>
+            <p class="chart-note">折扣按百分比统计，不受币种影响；最高一档为 75% 及以上。</p>
+        </article>
+
+        <article class="chart-card reveal delay-2" data-chart="region" id="regionBlock">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">05</span><h3>区域热销 TOP 10</h3></div>
+                    <p class="chart-sub">切换地区，比较同一套事实表里的榜单结构</p>
+                </div>
+                <select class="chart-select" id="regionSelect" aria-label="选择地区">
+                    {% for region in analysis_data.regions %}
+                    <option value="{{ region.code }}" {% if region.code == 'CN' %}selected{% endif %}>{{ region.name }} · {{ region.currency }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="chart-canvas-wrap"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="regionChart"></canvas></div>
+            <p class="chart-note">横条按排名倒序排列；悬停可看到游戏名、排名、当地货币价格与折扣。</p>
+        </article>
+
+        <article class="chart-card reveal" data-chart="sentiment">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">06</span><h3>评论情感</h3></div>
+                    <p class="chart-sub">200 条抽样评论 · 覆盖 2 款游戏</p>
+                </div>
+                <span class="chart-badge">SAMPLE</span>
+            </div>
+            <div class="chart-canvas-wrap short"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="sentimentChart"></canvas></div>
+            <p class="chart-note">好评 182 条、差评 18 条；这是低频样本口径，不能外推为全站口碑。</p>
+        </article>
+
+        <article class="chart-card wide reveal" data-chart="timeline">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">07</span><h3>评论时间线</h3></div>
+                    <p class="chart-sub">按 review_date 汇总每日好评与差评数量</p>
+                </div>
+                <span class="chart-badge">TIMELINE</span>
+            </div>
+            <div class="chart-canvas-wrap tall"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="timelineChart"></canvas></div>
+            <p class="chart-note">评论日期范围为 2026-10-25 至 2026-11-24；折线区域显示每日总量。</p>
+        </article>
+
+        <article class="chart-card reveal delay-1" data-chart="developer">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">08</span><h3>开发商产出</h3></div>
+                    <p class="chart-sub">v_developer_output · 按入库游戏数排序</p>
+                </div>
+                <span class="chart-badge">TOP 10</span>
+            </div>
+            <div class="chart-canvas-wrap"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="developerChart"></canvas></div>
+            <p class="chart-note">同一开发商可能因发行商不同被拆成多行；本图按游戏数聚合展示。</p>
+        </article>
+
+        <article class="chart-card reveal delay-2" data-chart="priceRank">
+            <div class="chart-card-head">
+                <div>
+                    <div class="chart-card-title"><span class="chart-index">09</span><h3>价格 × 排名</h3></div>
+                    <p class="chart-sub">中国区 50 款游戏 · 气泡大小代表折扣力度</p>
+                </div>
+                <span class="chart-badge">SCATTER</span>
+            </div>
+            <div class="chart-canvas-wrap"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="priceRankChart"></canvas></div>
+            <p class="chart-note">横轴为价格，纵轴为榜单排名（越靠上越热销）；悬停查看游戏名与具体数值。</p>
+        </article>
+
+        <aside class="chart-card insight-card reveal delay-2">
+            <div class="insight-head">
+                <span class="eyebrow light">SIGNAL SUMMARY</span>
+                <h3>三条可以直接讲的结论</h3>
+                <p>把图表里的数字翻译成答辩时能说出口的判断。</p>
+            </div>
+            <div class="insight-list">
+                <div class="insight-item">
+                    <span class="insight-num">01</span>
+                    <div>
+                        <strong>免费游戏 {{ analysis_data.insights.free }} 款，占中国区 {{ '%.0f'|format(analysis_data.insights.free / analysis_data.insights.cny_games * 100) }}%</strong>
+                        <p>免费是热销榜的入口，但并不是全部；付费档 100 元以上仍有 {{ analysis_data.insights.high_price }} 款进入榜单。</p>
+                    </div>
+                </div>
+                <div class="insight-item">
+                    <span class="insight-num">02</span>
+                    <div>
+                        <strong>全地区 50% 以上折扣 {{ analysis_data.insights.heavy_discount }} 款</strong>
+                        <p>高折扣集中在 50–74% 和 75%+ 两档，说明热销并不只靠原价，折扣是重要的排名变量。</p>
+                    </div>
+                </div>
+                <div class="insight-item">
+                    <span class="insight-num">03</span>
+                    <div>
+                        <strong>评论样本好评率 {{ '%.1f'|format(analysis_data.insights.positive_rate) }}%</strong>
+                        <p>200 条评论只覆盖 2 款游戏，适合作为口径演示，不能外推为 Steam 全站口碑。</p>
+                    </div>
+                </div>
+            </div>
+            <a class="insight-link" href="{{ url_for('recommend') }}">用这些信号做推荐 <span>→</span></a>
+        </aside>
+    </div>
+
+    <div class="analysis-table-grid">
+        <div class="panel reveal">
+            <div class="section-head compact"><h2>价格区间明细</h2><span class="muted">CNY 口径</span></div>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead><tr><th>价格区间（元）</th><th>游戏数</th><th>占比</th></tr></thead>
+                    <tbody>
+                    {% for row in price_bands %}
+                    <tr><td>{{ row.band }}</td><td>{{ row.value }}</td><td>{{ '%.1f'|format(row.share * 100) }}%</td></tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="panel reveal delay-1">
+            <div class="section-head compact"><h2>折扣区间明细</h2><span class="muted">全地区口径</span></div>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead><tr><th>折扣区间</th><th>游戏数</th><th>平均折扣</th></tr></thead>
+                    <tbody>
+                    {% for row in discount_bands %}
+                    <tr><td>{{ row.band }}</td><td>{{ row.value }}</td><td>{{ row.avg_discount }}%</td></tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <section class="panel quality-note reveal" style="margin-top: 18px;">
+        <div class="section-head compact"><h2>数据质量说明</h2><span class="muted">批次 {{ quality.batch_id or '—' }}</span></div>
+        <p>
+            三地区快照共 {{ quality.games.raw_game_rows or 0 }} 条游戏主数据与
+            {{ quality.regions.raw_region_rows or 0 }} 条榜单数据；按 app_id、app_id + 地区 + 日期、
+            recommendationid 去重，价格使用 IQR 标记异常但不删除，标签为空时以 categories 兜底。
+            评论模块采用低频抽样，仅覆盖 2 款游戏，因此情感图与时间线只代表样本。
+        </p>
+        <p class="muted">快照 {{ quality.snapshot or snapshot }} · 价格 IQR 上界 {{ quality.games.price_iqr_bounds[1] if quality.games.price_iqr_bounds else '—' }}</p>
+    </section>
+
+    <details class="static-export">
+        <summary>查看静态 PNG 导出图（报告与打印用）</summary>
+        <div class="static-grid">
+            {% for chart in charts %}
+            <figure class="static-item">
+                <img src="{{ url_for('chart_file', filename=chart.file) }}" alt="{{ chart.title }}" loading="lazy">
+                <figcaption>{{ chart.title }}</figcaption>
+            </figure>
+            {% endfor %}
+        </div>
+    </details>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/chart.umd.min.js') }}"></script>
+<script>window.ANALYSIS_DATA = {{ analysis_data|tojson }};</script>
+<script src="{{ url_for('static', filename='js/analysis.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,466 @@
+{
+  "type": "game",
+  "name": "Bodycam",
+  "steam_appid": 2406770,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "detailed_description": "<h1>刚刚更新</h1><p><h2 class=\"bb_tag\" > 新地图：战壕</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/55919aaf429675d17fa814a333c5f492.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/55919aaf429675d17fa814a333c5f492.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/55919aaf429675d17fa814a333c5f492.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" > 一张全新地图即将推出，<strong> 战壕</strong></p><p class=\"bb_paragraph\" >围绕战壕网络内激烈的近距离战斗和围绕其周围开放区域的远程交战而构建，战壕引入了更大的战场狭窄、混乱的战斗与暴露的远距离视线形成鲜明对比。<br> </p></p><br><h1>关于游戏</h1><h2 class=\"bb_tag\" ><strong><u> </u></strong></h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 通过镜头观察战斗</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Bodycam 是首款超真实多人第一人称射击游戏，旨在重现真实战斗的强度。通过随身摄像机的镜头体验战术交火，你所持的每个角度、你所做的每一个决定以及你发射的每一颗子弹都可以决定结果。错过一张支票，你就要付出代价。 <strong>没有十字准线。没有弹药计数器。没有平视显示器。</strong> 我们花费了无数的时间来研究真实的镜头、光学、摄像机运动、压缩、曝光、声音行为和战斗情况 <strong>以尽可能地提高真实感。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bae5489f6a5e4e8dbc62bbb7172cd434.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bae5489f6a5e4e8dbc62bbb7172cd434.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bae5489f6a5e4e8dbc62bbb7172cd434.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 真正的第一人称感觉</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> 与传统的 FPS 游戏</strong> 不同，在传统的 FPS 游戏中，摄像头驱动整个体验，而 <strong>浮动的手只是简单地连接到屏幕</strong> 上，Bodycam 采用了完全不同的方法。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >你的手臂、躯干、腿和武器都 <strong>物理连接。</strong> 在此之上，我们开发了 <strong>True Body</strong> 技术，使每个动作感觉更流畅、更本能、更自然。 <strong>一开始需要一点时间适应</strong>、<strong>但一旦发出咔嗒声，你的武器就变成了你身体的延伸，你和操作员之间的界限开始消失。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >一旦你以这种方式经历了战斗，<strong> 就没有回头路了。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/8e182027f31f9ac3dd98d73ec9bf8dd4.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/8e182027f31f9ac3dd98d73ec9bf8dd4.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/8e182027f31f9ac3dd98d73ec9bf8dd4.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 感觉真实的武器</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> 每次重新加载均由动态动画系统</strong> 驱动，具有独立的平静和压力状态。 <strong>在压力下，你的角色可能会犯现实错误</strong>，仓促动作并努力完成重新加载，就像真人一样。我们没有每次都播放相同的动画，而是创建了数十种独特的重新加载变化和错误，使每次重新加载的感觉都不同。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a0fd904062f7d1748a9cbb60d87bfafa.poster.avif?t=1794951323\" width=1170 height=656 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a0fd904062f7d1748a9cbb60d87bfafa.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a0fd904062f7d1748a9cbb60d87bfafa.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 高级武器定制</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >每个操作员的战斗方式都不同。 <strong>你的武器也应该如此。</strong><br>使用数百个附件和 <strong>数十亿种可能的组合</strong> 从头开始构建您的枪支。无论您优先考虑速度、稳定性还是精度，每个附件都会改变您的武器的感觉和性能，让您可以创建从紧凑型 CQB 步枪到远程精确平台的任何东西。 <strong>你定义你的武器。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/34010516aab013547885db3b00e7a40f.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/34010516aab013547885db3b00e7a40f.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/34010516aab013547885db3b00e7a40f.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 现代战斗工具 - FPV 无人机&amp;遥控车</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> FPV 无人机改变了现代战争。</strong> Bodycam 忠实地再现了 <strong>正宗 FPV 驾驶</strong>，具有真实的飞行物理特性、<strong> 稳定和全手动 (Acro) 飞行模式</strong> 以及高级调整选项，包括速率、油门曲线和飞行剖面。部署 FPV 无人机和遥控侦察车来侦察敌方阵地、收集情报、打击目标并支持您的小队。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/65666fd08d8fccf08e210d710e79e13d.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/65666fd08d8fccf08e210d710e79e13d.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/65666fd08d8fccf08e210d710e79e13d.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bbb19ac72655982f86fa2af8ab00f052.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bbb19ac72655982f86fa2af8ab00f052.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bbb19ac72655982f86fa2af8ab00f052.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 物理驱动的战斗</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >由先进的程序物理学提供支持，Bodycam 具有 <strong>布娃娃绊倒</strong> 系统，让操作员自然地失去平衡、绊倒、恢复并对环境做出反应。每个动作都是物理驱动的，让战斗感觉更加动态、扎实、不可预测。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/89bae5e232dd5540e953dae7396e5c7f.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/89bae5e232dd5540e953dae7396e5c7f.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/89bae5e232dd5540e953dae7396e5c7f.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 没有菜单的世界</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> 忘记全屏菜单。您的战术平板电脑是您的指挥中心。</strong> 在 Bodycam 射击场中心移动时立即访问您的装备、小工具、库存、设置和匹配。定制您的武器、测试新版本、练习射击、驾驶 FPV 无人机，或者只是与其他玩家共度时光，所有这些都在无缝的游戏环境中进行。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/939109191ac9bd3658a39d142e57e7f8.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/939109191ac9bd3658a39d142e57e7f8.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/939109191ac9bd3658a39d142e57e7f8.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 专为竞赛而打造 - 带上您的僚机</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> Wingman 是一种战术 2v2 搜索&amp;摧毁模式 </strong>，其中通信、定位和精度决定每一轮。没有英雄能力，没有连杀，也没有移动功绩。胜利来自团队合作、地图知识和单独的关键比赛。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/201de84c231c76ff383c58de6925e440.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/201de84c231c76ff383c58de6925e440.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/201de84c231c76ff383c58de6925e440.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 从团队合作到完全混乱 - 休闲游戏模式</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >无论您喜欢 <strong>竞技战术游戏还是快节奏的交火 </strong>，Bodycam 都能提供多种体验。在 2v2<strong><u> Wingman</u></strong> 和 5v5<strong><u> Body Bomb</u></strong> 的每一轮中战斗，跳入<strong><u> Team Deathmatch 的混乱中</u></strong>、<strong><u> 死亡竞赛</u></strong> 、<strong><u> 硬点</u></strong> 和<strong><u> 枪械游戏</u></strong> ，或者在合作社中从无情的<strong><u> 僵尸</u></strong> 群体中生存下来。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/81104f748a390ecbf8da1793ef54f750.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/81104f748a390ecbf8da1793ef54f750.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/81104f748a390ecbf8da1793ef54f750.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 生存僵尸</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在多个独特地图上的沉浸式 <strong>回合合作僵尸</strong> 模式中对抗无情的感染者群体。管理你的弹药，探索危险的环境，解锁新区域，恢复电力，并在感染蔓延时在 <strong>日益致命的浪潮中生存。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a422b20aa0011bd534df37b9f93766f8.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a422b20aa0011bd534df37b9f93766f8.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a422b20aa0011bd534df37b9f93766f8.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 接地真实感地图</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在高度详细的环境中战斗 <strong>灵感来自或复制自现实世界地点 </strong>，从 CQB 建筑物和森林到废弃的医院和战壕网络。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/fd707d1e8ea72da3e2ef583aba3cf638.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/fd707d1e8ea72da3e2ef583aba3cf638.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/fd707d1e8ea72da3e2ef583aba3cf638.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 下一代音频</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >围绕真实感和沉浸感构建的先进音频系统。实时声音传播、逼真混响、遮挡和空间音频让您听到战场真实展开的声音，将每种声音转化为战术优势。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/b0c5b0c7dfce170ef4b88de73dd46bd0.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/b0c5b0c7dfce170ef4b88de73dd46bd0.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/b0c5b0c7dfce170ef4b88de73dd46bd0.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 抢先体验，不断发展</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >主要更新继续通过社区反馈的新技术、地图、武器、系统和游戏改进来扩展 Bodycam。 </p>",
+  "about_the_game": "<h2 class=\"bb_tag\" ><strong><u> </u></strong></h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 通过镜头观察战斗</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Bodycam 是首款超真实多人第一人称射击游戏，旨在重现真实战斗的强度。通过随身摄像机的镜头体验战术交火，你所持的每个角度、你所做的每一个决定以及你发射的每一颗子弹都可以决定结果。错过一张支票，你就要付出代价。 <strong>没有十字准线。没有弹药计数器。没有平视显示器。</strong> 我们花费了无数的时间来研究真实的镜头、光学、摄像机运动、压缩、曝光、声音行为和战斗情况 <strong>以尽可能地提高真实感。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bae5489f6a5e4e8dbc62bbb7172cd434.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bae5489f6a5e4e8dbc62bbb7172cd434.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bae5489f6a5e4e8dbc62bbb7172cd434.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 真正的第一人称感觉</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> 与传统的 FPS 游戏</strong> 不同，在传统的 FPS 游戏中，摄像头驱动整个体验，而 <strong>浮动的手只是简单地连接到屏幕</strong> 上，Bodycam 采用了完全不同的方法。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >你的手臂、躯干、腿和武器都 <strong>物理连接。</strong> 在此之上，我们开发了 <strong>True Body</strong> 技术，使每个动作感觉更流畅、更本能、更自然。 <strong>一开始需要一点时间适应</strong>、<strong>但一旦发出咔嗒声，你的武器就变成了你身体的延伸，你和操作员之间的界限开始消失。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >一旦你以这种方式经历了战斗，<strong> 就没有回头路了。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/8e182027f31f9ac3dd98d73ec9bf8dd4.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/8e182027f31f9ac3dd98d73ec9bf8dd4.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/8e182027f31f9ac3dd98d73ec9bf8dd4.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 感觉真实的武器</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> 每次重新加载均由动态动画系统</strong> 驱动，具有独立的平静和压力状态。 <strong>在压力下，你的角色可能会犯现实错误</strong>，仓促动作并努力完成重新加载，就像真人一样。我们没有每次都播放相同的动画，而是创建了数十种独特的重新加载变化和错误，使每次重新加载的感觉都不同。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a0fd904062f7d1748a9cbb60d87bfafa.poster.avif?t=1794951323\" width=1170 height=656 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a0fd904062f7d1748a9cbb60d87bfafa.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a0fd904062f7d1748a9cbb60d87bfafa.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 高级武器定制</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >每个操作员的战斗方式都不同。 <strong>你的武器也应该如此。</strong><br>使用数百个附件和 <strong>数十亿种可能的组合</strong> 从头开始构建您的枪支。无论您优先考虑速度、稳定性还是精度，每个附件都会改变您的武器的感觉和性能，让您可以创建从紧凑型 CQB 步枪到远程精确平台的任何东西。 <strong>你定义你的武器。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/34010516aab013547885db3b00e7a40f.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/34010516aab013547885db3b00e7a40f.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/34010516aab013547885db3b00e7a40f.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 现代战斗工具 - FPV 无人机&amp;遥控车</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> FPV 无人机改变了现代战争。</strong> Bodycam 忠实地再现了 <strong>正宗 FPV 驾驶</strong>，具有真实的飞行物理特性、<strong> 稳定和全手动 (Acro) 飞行模式</strong> 以及高级调整选项，包括速率、油门曲线和飞行剖面。部署 FPV 无人机和遥控侦察车来侦察敌方阵地、收集情报、打击目标并支持您的小队。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/65666fd08d8fccf08e210d710e79e13d.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/65666fd08d8fccf08e210d710e79e13d.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/65666fd08d8fccf08e210d710e79e13d.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bbb19ac72655982f86fa2af8ab00f052.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bbb19ac72655982f86fa2af8ab00f052.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/bbb19ac72655982f86fa2af8ab00f052.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 物理驱动的战斗</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >由先进的程序物理学提供支持，Bodycam 具有 <strong>布娃娃绊倒</strong> 系统，让操作员自然地失去平衡、绊倒、恢复并对环境做出反应。每个动作都是物理驱动的，让战斗感觉更加动态、扎实、不可预测。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/89bae5e232dd5540e953dae7396e5c7f.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/89bae5e232dd5540e953dae7396e5c7f.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/89bae5e232dd5540e953dae7396e5c7f.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 没有菜单的世界</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> 忘记全屏菜单。您的战术平板电脑是您的指挥中心。</strong> 在 Bodycam 射击场中心移动时立即访问您的装备、小工具、库存、设置和匹配。定制您的武器、测试新版本、练习射击、驾驶 FPV 无人机，或者只是与其他玩家共度时光，所有这些都在无缝的游戏环境中进行。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/939109191ac9bd3658a39d142e57e7f8.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/939109191ac9bd3658a39d142e57e7f8.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/939109191ac9bd3658a39d142e57e7f8.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 专为竞赛而打造 - 带上您的僚机</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> Wingman 是一种战术 2v2 搜索&amp;摧毁模式 </strong>，其中通信、定位和精度决定每一轮。没有英雄能力，没有连杀，也没有移动功绩。胜利来自团队合作、地图知识和单独的关键比赛。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/201de84c231c76ff383c58de6925e440.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/201de84c231c76ff383c58de6925e440.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/201de84c231c76ff383c58de6925e440.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 从团队合作到完全混乱 - 休闲游戏模式</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >无论您喜欢 <strong>竞技战术游戏还是快节奏的交火 </strong>，Bodycam 都能提供多种体验。在 2v2<strong><u> Wingman</u></strong> 和 5v5<strong><u> Body Bomb</u></strong> 的每一轮中战斗，跳入<strong><u> Team Deathmatch 的混乱中</u></strong>、<strong><u> 死亡竞赛</u></strong> 、<strong><u> 硬点</u></strong> 和<strong><u> 枪械游戏</u></strong> ，或者在合作社中从无情的<strong><u> 僵尸</u></strong> 群体中生存下来。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/81104f748a390ecbf8da1793ef54f750.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/81104f748a390ecbf8da1793ef54f750.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/81104f748a390ecbf8da1793ef54f750.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 生存僵尸</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在多个独特地图上的沉浸式 <strong>回合合作僵尸</strong> 模式中对抗无情的感染者群体。管理你的弹药，探索危险的环境，解锁新区域，恢复电力，并在感染蔓延时在 <strong>日益致命的浪潮中生存。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a422b20aa0011bd534df37b9f93766f8.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a422b20aa0011bd534df37b9f93766f8.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/a422b20aa0011bd534df37b9f93766f8.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 接地真实感地图</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在高度详细的环境中战斗 <strong>灵感来自或复制自现实世界地点 </strong>，从 CQB 建筑物和森林到废弃的医院和战壕网络。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/fd707d1e8ea72da3e2ef583aba3cf638.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/fd707d1e8ea72da3e2ef583aba3cf638.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/fd707d1e8ea72da3e2ef583aba3cf638.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 下一代音频</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >围绕真实感和沉浸感构建的先进音频系统。实时声音传播、逼真混响、遮挡和空间音频让您听到战场真实展开的声音，将每种声音转化为战术优势。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/b0c5b0c7dfce170ef4b88de73dd46bd0.poster.avif?t=1794951323\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/b0c5b0c7dfce170ef4b88de73dd46bd0.webm?t=1794951323\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/extras/b0c5b0c7dfce170ef4b88de73dd46bd0.mp4?t=1794951323\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >─────────────────────────────────────────────────────────────────────────</h2><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong> 抢先体验，不断发展</strong></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >主要更新继续通过社区反馈的新技术、地图、武器、系统和游戏改进来扩展 Bodycam。 </p>",
+  "short_description": "Bodycam 是虚幻引擎 5 中第一款具有真实随身摄像机视图的战术多人 FPS。近距离战斗感觉原始而响亮。每个角度、标注和项目符号都很重要。在逼真的地图上玩死亡竞赛、团队死亡竞赛和僚机，其中团队合作、战术和关键技能是关键没有准星、弹药计数器或 HUD。团队协作与战术决策将决定胜负。每一次交火都要求你保持冷静、精准并迅速行动。沉浸在逼真的战场中，与队友配合完成任务。在瞬息万变的战局中，善用掩体、聆听声音并掌握每个关键时刻。",
+  "supported_languages": "英语<strong>*</strong>, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 阿拉伯语, 日语, 韩语, 俄语, 简体中文<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/677415ebaf02fc7ae5fe8960e6055e65e9fa21a4/header_alt_assets_4.jpg?t=1794951323",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/2704a0fc0fd6144bd8fd39218e22ea30e119d0e6/capsule_231x87_schinese.jpg?t=1794951323",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/2704a0fc0fd6144bd8fd39218e22ea30e119d0e6/capsule_184x69_schinese.jpg?t=1794951323",
+  "website": "https://www.reissad.com/",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10/11<br></li><li><strong>处理器:</strong> AMD Ryzen 7 3700X, Intel Core i7-9700K<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> AMD Radeon RX 5700 (8 GB), NVIDIA GeForce RTX 2070 (8 GB)<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 50 GB 可用空间<br></li><li><strong>附注事项:</strong> SSD推荐</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10/11<br></li><li><strong>处理器:</strong> AMD Ryzen 7 3800X, Intel Core i7-10700K<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> AMD Radeon RX 6600 XT (8 GB), NVIDIA GeForce RTX 3060 (12 GB)<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 50 GB 可用空间<br></li><li><strong>附注事项:</strong> SSD Recommended</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "瑞萨德工作室 / 瑞萨德",
+  "developers": [
+    "Reissad"
+  ],
+  "publishers": [
+    "Reissad"
+  ],
+  "price_overview": {
+    "currency": "USD",
+    "initial": 3332,
+    "final": 3332,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "$33.32"
+  },
+  "packages": [
+    866042
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 Bodycam",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 866042,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "Bodycam - $33.32",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 3332
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 35,
+      "description": "应用内购买"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 59,
+      "description": "Steam 输入 API 支持"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 15,
+      "description": "统计数据"
+    },
+    {
+      "id": 25,
+      "description": "Steam 排行榜"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "23",
+      "description": "独立"
+    },
+    {
+      "id": "29",
+      "description": "大型多人在线"
+    },
+    {
+      "id": "28",
+      "description": "模拟"
+    },
+    {
+      "id": "2",
+      "description": "策略"
+    },
+    {
+      "id": "70",
+      "description": "抢先体验"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ad5579da682b0f91c23a895b37089a24dda24258/ss_ad5579da682b0f91c23a895b37089a24dda24258.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ad5579da682b0f91c23a895b37089a24dda24258/ss_ad5579da682b0f91c23a895b37089a24dda24258.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2/ss_dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2/ss_dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/9ea48df963ebc872b59a03f31336705ee8fdc145/ss_9ea48df963ebc872b59a03f31336705ee8fdc145.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/9ea48df963ebc872b59a03f31336705ee8fdc145/ss_9ea48df963ebc872b59a03f31336705ee8fdc145.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/926c3c136c80c1aaafc97b68a6bad427b61e127e/ss_926c3c136c80c1aaafc97b68a6bad427b61e127e.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/926c3c136c80c1aaafc97b68a6bad427b61e127e/ss_926c3c136c80c1aaafc97b68a6bad427b61e127e.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ed5ec44dde87f40b2d47e21f0600a8f786db985e/ss_ed5ec44dde87f40b2d47e21f0600a8f786db985e.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ed5ec44dde87f40b2d47e21f0600a8f786db985e/ss_ed5ec44dde87f40b2d47e21f0600a8f786db985e.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/f5b1ed098468e6340b43b10ab26ceb9dfc009d5c/ss_f5b1ed098468e6340b43b10ab26ceb9dfc009d5c.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/f5b1ed098468e6340b43b10ab26ceb9dfc009d5c/ss_f5b1ed098468e6340b43b10ab26ceb9dfc009d5c.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ed5411095cc75aa0a833a5737106321afd8b4fed/ss_ed5411095cc75aa0a833a5737106321afd8b4fed.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ed5411095cc75aa0a833a5737106321afd8b4fed/ss_ed5411095cc75aa0a833a5737106321afd8b4fed.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/04d48d13f324c6f8c8be80b3cc5d1a39a5731087/ss_04d48d13f324c6f8c8be80b3cc5d1a39a5731087.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/04d48d13f324c6f8c8be80b3cc5d1a39a5731087/ss_04d48d13f324c6f8c8be80b3cc5d1a39a5731087.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/40888957656f82ba60759642e75724bf0a0b6a02/ss_40888957656f82ba60759642e75724bf0a0b6a02.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/40888957656f82ba60759642e75724bf0a0b6a02/ss_40888957656f82ba60759642e75724bf0a0b6a02.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/fcff487e3673f1b72800fcd5e908f533e9c8b2dc/ss_fcff487e3673f1b72800fcd5e908f533e9c8b2dc.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/fcff487e3673f1b72800fcd5e908f533e9c8b2dc/ss_fcff487e3673f1b72800fcd5e908f533e9c8b2dc.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 11,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/d27f150ddeb58f5e0ab4cbd1985eb9f8aa8895fe/ss_d27f150ddeb58f5e0ab4cbd1985eb9f8aa8895fe.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/d27f150ddeb58f5e0ab4cbd1985eb9f8aa8895fe/ss_d27f150ddeb58f5e0ab4cbd1985eb9f8aa8895fe.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 12,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/7c58dc654013e5e1dd296bd5580bbf9427a7762b/ss_7c58dc654013e5e1dd296bd5580bbf9427a7762b.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/7c58dc654013e5e1dd296bd5580bbf9427a7762b/ss_7c58dc654013e5e1dd296bd5580bbf9427a7762b.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 13,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/f7be47fedf22ab9f445a4211001e6b61a4486543/ss_f7be47fedf22ab9f445a4211001e6b61a4486543.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/f7be47fedf22ab9f445a4211001e6b61a4486543/ss_f7be47fedf22ab9f445a4211001e6b61a4486543.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 14,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/f0bc1c2f3804afe3287986d546850371ba9cd796/ss_f0bc1c2f3804afe3287986d546850371ba9cd796.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/f0bc1c2f3804afe3287986d546850371ba9cd796/ss_f0bc1c2f3804afe3287986d546850371ba9cd796.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 15,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/a96b75c32eeed8d6388c6b7749fbf0e69bb686ab/ss_a96b75c32eeed8d6388c6b7749fbf0e69bb686ab.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/a96b75c32eeed8d6388c6b7749fbf0e69bb686ab/ss_a96b75c32eeed8d6388c6b7749fbf0e69bb686ab.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 16,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ss_4756f3e34eeb667aebd3baad7a5a8d0b15c0db25.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ss_4756f3e34eeb667aebd3baad7a5a8d0b15c0db25.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 17,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/23a3b1a66d3e1b2bd9fb0b129b8a7535d4f87f0d/ss_23a3b1a66d3e1b2bd9fb0b129b8a7535d4f87f0d.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/23a3b1a66d3e1b2bd9fb0b129b8a7535d4f87f0d/ss_23a3b1a66d3e1b2bd9fb0b129b8a7535d4f87f0d.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 18,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/3c0feb016b3d5267354ab668674d4f1afee805d7/ss_3c0feb016b3d5267354ab668674d4f1afee805d7.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/3c0feb016b3d5267354ab668674d4f1afee805d7/ss_3c0feb016b3d5267354ab668674d4f1afee805d7.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 19,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ec56090a4d26eaddce6ba32fc6267d1558920260/ss_ec56090a4d26eaddce6ba32fc6267d1558920260.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ec56090a4d26eaddce6ba32fc6267d1558920260/ss_ec56090a4d26eaddce6ba32fc6267d1558920260.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 20,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ss_93f5d09f5a4c63ba272cd19f51e212bf6d465db9.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ss_93f5d09f5a4c63ba272cd19f51e212bf6d465db9.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 21,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/b5aa2eb9bbb2aadcd1b410b643778e7078002ddd/ss_b5aa2eb9bbb2aadcd1b410b643778e7078002ddd.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/b5aa2eb9bbb2aadcd1b410b643778e7078002ddd/ss_b5aa2eb9bbb2aadcd1b410b643778e7078002ddd.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 22,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/1c4a7b87535414bcc2c75a194710d48463a5fe09/ss_1c4a7b87535414bcc2c75a194710d48463a5fe09.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/1c4a7b87535414bcc2c75a194710d48463a5fe09/ss_1c4a7b87535414bcc2c75a194710d48463a5fe09.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 23,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/2a85a0461605f89e60f72a54279eb2c3e2dab809/ss_2a85a0461605f89e60f72a54279eb2c3e2dab809.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/2a85a0461605f89e60f72a54279eb2c3e2dab809/ss_2a85a0461605f89e60f72a54279eb2c3e2dab809.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 24,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/32e35a289d9c10c8d17005b02601ff48f3daf57d/ss_32e35a289d9c10c8d17005b02601ff48f3daf57d.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/32e35a289d9c10c8d17005b02601ff48f3daf57d/ss_32e35a289d9c10c8d17005b02601ff48f3daf57d.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 25,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/cc71ea0231537f5328c777933acfbc3572b67971/ss_cc71ea0231537f5328c777933acfbc3572b67971.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/cc71ea0231537f5328c777933acfbc3572b67971/ss_cc71ea0231537f5328c777933acfbc3572b67971.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 26,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/2777fac6f0d1eee67420f5fecb060a68688b7e6e/ss_2777fac6f0d1eee67420f5fecb060a68688b7e6e.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/2777fac6f0d1eee67420f5fecb060a68688b7e6e/ss_2777fac6f0d1eee67420f5fecb060a68688b7e6e.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 27,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/969ea052111483f44227fb59256a210e48e7578a/ss_969ea052111483f44227fb59256a210e48e7578a.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/969ea052111483f44227fb59256a210e48e7578a/ss_969ea052111483f44227fb59256a210e48e7578a.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 28,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ec56090a4d26eaddce6ba32fc6267d1558920260/ss_ec56090a4d26eaddce6ba32fc6267d1558920260.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ec56090a4d26eaddce6ba32fc6267d1558920260/ss_ec56090a4d26eaddce6ba32fc6267d1558920260.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 29,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/a086a2170b0ce5a969d49759ad9935882dd074eb/ss_a086a2170b0ce5a969d49759ad9935882dd074eb.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/a086a2170b0ce5a969d49759ad9935882dd074eb/ss_a086a2170b0ce5a969d49759ad9935882dd074eb.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 30,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/cd0c5976da9fcf87877b885e78c94b5ff724aa47/ss_cd0c5976da9fcf87877b885e78c94b5ff724aa47.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/cd0c5976da9fcf87877b885e78c94b5ff724aa47/ss_cd0c5976da9fcf87877b885e78c94b5ff724aa47.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 31,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ccfab4ddf54c8dfd04f29ca10b64cbff93243673/ss_ccfab4ddf54c8dfd04f29ca10b64cbff93243673.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ccfab4ddf54c8dfd04f29ca10b64cbff93243673/ss_ccfab4ddf54c8dfd04f29ca10b64cbff93243673.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 32,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/6f60170f066c58ae593e8c6702c05a6d8a434711/ss_6f60170f066c58ae593e8c6702c05a6d8a434711.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/6f60170f066c58ae593e8c6702c05a6d8a434711/ss_6f60170f066c58ae593e8c6702c05a6d8a434711.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 33,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/55516d5df046a3c7aa484ffa44d3bd248cd1dac6/ss_55516d5df046a3c7aa484ffa44d3bd248cd1dac6.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/55516d5df046a3c7aa484ffa44d3bd248cd1dac6/ss_55516d5df046a3c7aa484ffa44d3bd248cd1dac6.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 34,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/588bcbb1db728deee4c99280ad772f6a3c1bb4e1/ss_588bcbb1db728deee4c99280ad772f6a3c1bb4e1.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/588bcbb1db728deee4c99280ad772f6a3c1bb4e1/ss_588bcbb1db728deee4c99280ad772f6a3c1bb4e1.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 35,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/05787e6d1d2c81919aef8c98b08bb2b165eff1a1/ss_05787e6d1d2c81919aef8c98b08bb2b165eff1a1.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/05787e6d1d2c81919aef8c98b08bb2b165eff1a1/ss_05787e6d1d2c81919aef8c98b08bb2b165eff1a1.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 36,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/88cb0bbf652ab91892badbc189aede809b7e8b0b/ss_88cb0bbf652ab91892badbc189aede809b7e8b0b.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/88cb0bbf652ab91892badbc189aede809b7e8b0b/ss_88cb0bbf652ab91892badbc189aede809b7e8b0b.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 37,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/94009b9b58ba2046a92678e7bf7d70df4b92b4f8/ss_94009b9b58ba2046a92678e7bf7d70df4b92b4f8.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/94009b9b58ba2046a92678e7bf7d70df4b92b4f8/ss_94009b9b58ba2046a92678e7bf7d70df4b92b4f8.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 38,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/6bb7073adda77b3733f3814930e97fcc4f8ec5e6/ss_6bb7073adda77b3733f3814930e97fcc4f8ec5e6.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/6bb7073adda77b3733f3814930e97fcc4f8ec5e6/ss_6bb7073adda77b3733f3814930e97fcc4f8ec5e6.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 39,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/588bcbb1db728deee4c99280ad772f6a3c1bb4e1/ss_588bcbb1db728deee4c99280ad772f6a3c1bb4e1.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/588bcbb1db728deee4c99280ad772f6a3c1bb4e1/ss_588bcbb1db728deee4c99280ad772f6a3c1bb4e1.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 40,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/01e9453fadb722d17e8abdef507cff09730a8341/ss_01e9453fadb722d17e8abdef507cff09730a8341.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/01e9453fadb722d17e8abdef507cff09730a8341/ss_01e9453fadb722d17e8abdef507cff09730a8341.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 41,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ab74482b202639ea853e758b2196b9a23515d110/ss_ab74482b202639ea853e758b2196b9a23515d110.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ab74482b202639ea853e758b2196b9a23515d110/ss_ab74482b202639ea853e758b2196b9a23515d110.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 42,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/de088d7ca7c1564f14daf4ab6d59df4044aa3e8c/ss_de088d7ca7c1564f14daf4ab6d59df4044aa3e8c.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/de088d7ca7c1564f14daf4ab6d59df4044aa3e8c/ss_de088d7ca7c1564f14daf4ab6d59df4044aa3e8c.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 43,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/889a5cedd92e626442c1b0a4130a3e9d30743492/ss_889a5cedd92e626442c1b0a4130a3e9d30743492.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/889a5cedd92e626442c1b0a4130a3e9d30743492/ss_889a5cedd92e626442c1b0a4130a3e9d30743492.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 44,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/f3b7c93136867d7b346f4c7505dd9a8dfb81b525/ss_f3b7c93136867d7b346f4c7505dd9a8dfb81b525.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/f3b7c93136867d7b346f4c7505dd9a8dfb81b525/ss_f3b7c93136867d7b346f4c7505dd9a8dfb81b525.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 45,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/d18adad1c6d43d3802b42388cfd384fbf117614b/ss_d18adad1c6d43d3802b42388cfd384fbf117614b.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/d18adad1c6d43d3802b42388cfd384fbf117614b/ss_d18adad1c6d43d3802b42388cfd384fbf117614b.1920x1080.jpg?t=1794951323"
+    },
+    {
+      "id": 46,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/e5ce9fd480161a793d5a2f27b997af1e6784ed2b/ss_e5ce9fd480161a793d5a2f27b997af1e6784ed2b.600x338.jpg?t=1794951323",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/e5ce9fd480161a793d5a2f27b997af1e6784ed2b/ss_e5ce9fd480161a793d5a2f27b997af1e6784ed2b.1920x1080.jpg?t=1794951323"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257415832,
+      "name": "Bodycam Major Update Trailer !",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415832/ac35f83f0bf6cbd3263705679de57f0b8727ae30/movie_600x337.jpg?t=1788548793",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2406770/1566060279/e15f8f21d5068236c2099965d6d0648a90356226/1788364772/dash_av1.mpd?t=1788548793",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2406770/1566060279/e15f8f21d5068236c2099965d6d0648a90356226/1788364772/dash_h264.mpd?t=1788548793",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2406770/1566060279/e15f8f21d5068236c2099965d6d0648a90356226/1788364772/hls_264_master.m3u8?t=1788548793",
+      "highlight": true
+    },
+    {
+      "id": 257415794,
+      "name": "Bodycam Major Update Locked And Loaded Reactions",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415794/2b9d9ec5790b9800469d8133872aca4e54087ee2/movie_600x337.jpg?t=1788548794",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2406770/1897050401/8205b6a22bf98bef9b40ffa4878abc1a05a748de/1788360902/dash_av1.mpd?t=1788548794",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2406770/1897050401/8205b6a22bf98bef9b40ffa4878abc1a05a748de/1788360902/dash_h264.mpd?t=1788548794",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2406770/1897050401/8205b6a22bf98bef9b40ffa4878abc1a05a748de/1788360902/hls_264_master.m3u8?t=1788548794",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 74695
+  },
+  "achievements": {
+    "total": 2,
+    "highlighted": [
+      {
+        "icon": "d83f008d3877c904453ea66336bfbb8b1145a5dc.jpg",
+        "localized_name": "Bodycam Zombie",
+        "archived": 0,
+        "hidden": 0,
+        "name": "Bodycam Zombie",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2406770/d83f008d3877c904453ea66336bfbb8b1145a5dc.jpg"
+      },
+      {
+        "icon": "",
+        "localized_name": "First Deployment",
+        "archived": 0,
+        "hidden": 0,
+        "name": "First Deployment",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2406770/"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2024 年 6 月 7 日"
+  },
+  "support_info": {
+    "url": "https://www.reissad.com/",
+    "email": "contact@reissad.com"
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2406770?t=1794951323",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/dba61fbc3da9af203cc1c2bb2709c14bbb66a537/page_bg_raw.jpg?t=1794951323",
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Game contains shooting and killing events of other players as it involves gunfights in order to progress in the game."
+  },
+  "ratings": {
+    "dejus": {
+      "rating_generated": "1",
+      "rating": "18",
+      "required_age": "18",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Violência Extrema\nLinguagem imprópria\nAtos criminosos"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "18",
+      "required_age": "18",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Drastische Gewalt\nDerbe Sprache"
+    }
+  }
+}

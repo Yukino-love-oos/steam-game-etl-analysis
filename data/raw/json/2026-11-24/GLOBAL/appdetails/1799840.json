@@ -1,0 +1,328 @@
+{
+  "type": "game",
+  "name": "Queen's Domain",
+  "steam_appid": 1799840,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "dlc": [
+    5255650
+  ],
+  "detailed_description": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/extras/b88d133f8970d1b9f425d5e018cf9a69.poster.avif?t=1795428375\" width=1170 height=562 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/extras/b88d133f8970d1b9f425d5e018cf9a69.webm?t=1795428375\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/extras/b88d133f8970d1b9f425d5e018cf9a69.mp4?t=1795428375\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >《女王魔域》是一款复古奇幻动作RPG。你被冲上了尼亚希德岛的海岸，自此踏上寻找父王的旅程，同时也要揭示这座神秘岛屿的黑暗之心。 </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >借助传说中的圣剑恩杜在平台之间飞跃穿梭，探索如迷宫般相互连通的游戏世界，这里的每个角落都潜藏着秘密与危险。 </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >体验以动作为核心的战斗，包含经典的耐力条、强大的蓄力攻击、武器专属特技以及次要投掷武器。提升等级、佩戴饰品，在冒险途中从海量近战武器中选择，击败成群的怪物和强大的首领，在岛屿的至暗深幽中杀出一条血路。 </p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>游戏特色：</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >探索一座相互连通、充满隐藏秘密的岛屿</p></li><li><p class=\"bb_paragraph\" >精心打造的复古奇幻美学风格 </p></li><li><p class=\"bb_paragraph\" >动作战斗系统，包含耐力条、特殊攻击、投掷武器及更多内容</p></li><li><p class=\"bb_paragraph\" >凭借圣剑飞越沟壑——升级后还能飞得更远！</p></li><li><p class=\"bb_paragraph\" >数十小时的冒险与探索体验</p></li><li><p class=\"bb_paragraph\" >50多种近战武器等你发现、装备和升级</p></li><li><p class=\"bb_paragraph\" >花费经验值提升等级，享用美食可进一步提升你的属性</p></li><li><p class=\"bb_paragraph\" >20余种次要投掷武器，实现多样化的战斗策略</p></li><li><p class=\"bb_paragraph\" >超过100种敌人、小头目与大头目等你挑战</p></li></ul><p class=\"bb_paragraph\" ></p>",
+  "about_the_game": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/extras/b88d133f8970d1b9f425d5e018cf9a69.poster.avif?t=1795428375\" width=1170 height=562 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/extras/b88d133f8970d1b9f425d5e018cf9a69.webm?t=1795428375\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/extras/b88d133f8970d1b9f425d5e018cf9a69.mp4?t=1795428375\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >《女王魔域》是一款复古奇幻动作RPG。你被冲上了尼亚希德岛的海岸，自此踏上寻找父王的旅程，同时也要揭示这座神秘岛屿的黑暗之心。 </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >借助传说中的圣剑恩杜在平台之间飞跃穿梭，探索如迷宫般相互连通的游戏世界，这里的每个角落都潜藏着秘密与危险。 </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >体验以动作为核心的战斗，包含经典的耐力条、强大的蓄力攻击、武器专属特技以及次要投掷武器。提升等级、佩戴饰品，在冒险途中从海量近战武器中选择，击败成群的怪物和强大的首领，在岛屿的至暗深幽中杀出一条血路。 </p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>游戏特色：</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >探索一座相互连通、充满隐藏秘密的岛屿</p></li><li><p class=\"bb_paragraph\" >精心打造的复古奇幻美学风格 </p></li><li><p class=\"bb_paragraph\" >动作战斗系统，包含耐力条、特殊攻击、投掷武器及更多内容</p></li><li><p class=\"bb_paragraph\" >凭借圣剑飞越沟壑——升级后还能飞得更远！</p></li><li><p class=\"bb_paragraph\" >数十小时的冒险与探索体验</p></li><li><p class=\"bb_paragraph\" >50多种近战武器等你发现、装备和升级</p></li><li><p class=\"bb_paragraph\" >花费经验值提升等级，享用美食可进一步提升你的属性</p></li><li><p class=\"bb_paragraph\" >20余种次要投掷武器，实现多样化的战斗策略</p></li><li><p class=\"bb_paragraph\" >超过100种敌人、小头目与大头目等你挑战</p></li></ul><p class=\"bb_paragraph\" ></p>",
+  "short_description": "一款主打硬核战斗与穿行探索的复古奇幻动作RPG。踏上冒险旅程，前往神秘的尼亚希德岛，寻找你失踪的父王。此乃邪恶势力盘踞之地，处处藏有奥秘玄机，而沉睡的女王也已渐渐苏醒……",
+  "supported_languages": "英语, 法语, 德语, 西班牙语 - 西班牙, 日语, 葡萄牙语 - 巴西, 俄语, 简体中文",
+  "reviews": "“Indie game of the year contender”<br>Iron Pineapple<br><br>“This is gonna be a cult classic”<br>Gamespot<br><br>“A late contender for GOTY”<br>Giant Bomb<br>",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1795428375",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/a6f01f7863ee0be19fa710061f41799b84c1f371/capsule_231x87.jpg?t=1795428375",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/a6f01f7863ee0be19fa710061f41799b84c1f371/capsule_184x69.jpg?t=1795428375",
+  "website": null,
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10<br></li><li><strong>处理器:</strong> Intel Core i5 quad core, 2.5ghz<br></li><li><strong>内存:</strong> 4 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GTX 760 / AMD RX 560<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 1500 MB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10<br></li><li><strong>处理器:</strong> Intel Core i5 quad core, 3.5ghz<br></li><li><strong>内存:</strong> 6 GB RAM<br></li><li><strong>显卡:</strong> GTX 1060 / AMD RX 580<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>存储空间:</strong> 需要 1500 MB 可用空间</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "developers": [
+    "Freshly Baked Games LLC"
+  ],
+  "publishers": [
+    "Future Friends Games"
+  ],
+  "demos": [
+    {
+      "appid": 4081520,
+      "description": ""
+    }
+  ],
+  "price_overview": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 1999,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "$19.99"
+  },
+  "packages": [
+    646610
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 Queen's Domain",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 646610,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "Queen's Domain - $19.99",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 1999
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "metacritic": {
+    "score": 87,
+    "url": "https://www.metacritic.com/game/pc/queens-domain?ftag=MCD-06-10aaa1f"
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 55,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 56,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 58,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "25",
+      "description": "冒险"
+    },
+    {
+      "id": "23",
+      "description": "独立"
+    },
+    {
+      "id": "3",
+      "description": "角色扮演"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/d5d3eed2239ee8c3b218ee19e93d185d21ad17f0/ss_d5d3eed2239ee8c3b218ee19e93d185d21ad17f0.600x338.jpg?t=1795428375",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/d5d3eed2239ee8c3b218ee19e93d185d21ad17f0/ss_d5d3eed2239ee8c3b218ee19e93d185d21ad17f0.1920x1080.jpg?t=1795428375"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/80fc7a0150f0e223c15771c170e1785e177fdce0/ss_80fc7a0150f0e223c15771c170e1785e177fdce0.600x338.jpg?t=1795428375",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/80fc7a0150f0e223c15771c170e1785e177fdce0/ss_80fc7a0150f0e223c15771c170e1785e177fdce0.1920x1080.jpg?t=1795428375"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/d5a66c6f6124771268e892b624d81ba8d80e8d20/ss_d5a66c6f6124771268e892b624d81ba8d80e8d20.600x338.jpg?t=1795428375",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/d5a66c6f6124771268e892b624d81ba8d80e8d20/ss_d5a66c6f6124771268e892b624d81ba8d80e8d20.1920x1080.jpg?t=1795428375"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/cebd8ec0eead3f1f81591c1eae7d9b49169a6a07/ss_cebd8ec0eead3f1f81591c1eae7d9b49169a6a07.600x338.jpg?t=1795428375",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/cebd8ec0eead3f1f81591c1eae7d9b49169a6a07/ss_cebd8ec0eead3f1f81591c1eae7d9b49169a6a07.1920x1080.jpg?t=1795428375"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/00f613d2764e4f0f94a1a073793776066feef78a/ss_00f613d2764e4f0f94a1a073793776066feef78a.600x338.jpg?t=1795428375",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/00f613d2764e4f0f94a1a073793776066feef78a/ss_00f613d2764e4f0f94a1a073793776066feef78a.1920x1080.jpg?t=1795428375"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/6b1ab33574516746e03a89afe25226ddb36df16e/ss_6b1ab33574516746e03a89afe25226ddb36df16e.600x338.jpg?t=1795428375",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/6b1ab33574516746e03a89afe25226ddb36df16e/ss_6b1ab33574516746e03a89afe25226ddb36df16e.1920x1080.jpg?t=1795428375"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/b9b6f63d75e5a05c7d4663bb05118207c6055779/ss_b9b6f63d75e5a05c7d4663bb05118207c6055779.600x338.jpg?t=1795428375",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/b9b6f63d75e5a05c7d4663bb05118207c6055779/ss_b9b6f63d75e5a05c7d4663bb05118207c6055779.1920x1080.jpg?t=1795428375"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/a864ff0077dce9b2523175db58d956f5fa9de88f/ss_a864ff0077dce9b2523175db58d956f5fa9de88f.600x338.jpg?t=1795428375",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/a864ff0077dce9b2523175db58d956f5fa9de88f/ss_a864ff0077dce9b2523175db58d956f5fa9de88f.1920x1080.jpg?t=1795428375"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257484092,
+      "name": "Launch",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257484092/3a1e73ec37374349102ced8af321378d3946d04b/movie_600x337.jpg?t=1793379345",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1799840/1595505907/8f31c901c73ea2dc6084f8295815c5bca4024522/1793272639/dash_av1.mpd?t=1793379345",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1799840/1595505907/8f31c901c73ea2dc6084f8295815c5bca4024522/1793272639/dash_h264.mpd?t=1793379345",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1799840/1595505907/8f31c901c73ea2dc6084f8295815c5bca4024522/1793272639/hls_264_master.m3u8?t=1793379345",
+      "highlight": true
+    },
+    {
+      "id": 257438359,
+      "name": "RDA",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257438359/a4ca52324dff9cdf76eed9afbad66ba6eefbd24a/movie_600x337.jpg?t=1790773230",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1799840/944675660/86fe3a995bfc80adedd61c0c39e4340e6c281b9f/1790672388/dash_av1.mpd?t=1790773230",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1799840/944675660/86fe3a995bfc80adedd61c0c39e4340e6c281b9f/1790672388/dash_h264.mpd?t=1790773230",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1799840/944675660/86fe3a995bfc80adedd61c0c39e4340e6c281b9f/1790672388/hls_264_master.m3u8?t=1790773230",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 9909
+  },
+  "achievements": {
+    "total": 53,
+    "highlighted": [
+      {
+        "icon": "4adc61f82fb79fe740b7b33faf5374756be18d15.jpg",
+        "localized_name": "女王魔域",
+        "archived": 0,
+        "hidden": 0,
+        "name": "女王魔域",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/4adc61f82fb79fe740b7b33faf5374756be18d15.jpg"
+      },
+      {
+        "icon": "cc346c6502e52936ff24342c05fd54f6f7f8b5ee.jpg",
+        "localized_name": "海底漫步",
+        "archived": 0,
+        "hidden": 0,
+        "name": "海底漫步",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/cc346c6502e52936ff24342c05fd54f6f7f8b5ee.jpg"
+      },
+      {
+        "icon": "91c04e81b7310634d8bdeabfe86da765a302e7be.jpg",
+        "localized_name": "无尽书页",
+        "archived": 0,
+        "hidden": 0,
+        "name": "无尽书页",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/91c04e81b7310634d8bdeabfe86da765a302e7be.jpg"
+      },
+      {
+        "icon": "fd9819f22228fe5390e75f4c6d64db873abadbe1.jpg",
+        "localized_name": "解封古墓",
+        "archived": 0,
+        "hidden": 0,
+        "name": "解封古墓",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/fd9819f22228fe5390e75f4c6d64db873abadbe1.jpg"
+      },
+      {
+        "icon": "22ca053b49192e1c801e4aab71fc90c03bff59d3.jpg",
+        "localized_name": "起源",
+        "archived": 0,
+        "hidden": 0,
+        "name": "起源",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/22ca053b49192e1c801e4aab71fc90c03bff59d3.jpg"
+      },
+      {
+        "icon": "5085a02441f77dceb07f4893b2313a0fe2cedaf6.jpg",
+        "localized_name": "仇恨殿堂",
+        "archived": 0,
+        "hidden": 0,
+        "name": "仇恨殿堂",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/5085a02441f77dceb07f4893b2313a0fe2cedaf6.jpg"
+      },
+      {
+        "icon": "7929b5f847a7c1b0d12c393f1d665075d574e656.jpg",
+        "localized_name": "幽暗死寂",
+        "archived": 0,
+        "hidden": 0,
+        "name": "幽暗死寂",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/7929b5f847a7c1b0d12c393f1d665075d574e656.jpg"
+      },
+      {
+        "icon": "a043d255fc5ab393368df8ca89da057f8c93fc52.jpg",
+        "localized_name": "神圣林地",
+        "archived": 0,
+        "hidden": 0,
+        "name": "神圣林地",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/a043d255fc5ab393368df8ca89da057f8c93fc52.jpg"
+      },
+      {
+        "icon": "0ab4f146e71e77f1d43e8787db66ca688bd24ae7.jpg",
+        "localized_name": "深陷泥沼",
+        "archived": 0,
+        "hidden": 0,
+        "name": "深陷泥沼",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/0ab4f146e71e77f1d43e8787db66ca688bd24ae7.jpg"
+      },
+      {
+        "icon": "e4cb4e76d8a877538f791d14aba6ab71e8554e02.jpg",
+        "localized_name": "罪恶守护者",
+        "archived": 0,
+        "hidden": 0,
+        "name": "罪恶守护者",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1799840/e4cb4e76d8a877538f791d14aba6ab71e8554e02.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2026 年 10 月 30 日"
+  },
+  "support_info": {
+    "url": "",
+    "email": "support@freshlybaked.games"
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1799840?t=1795428375",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/page_bg_raw.jpg?t=1795428375",
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Contains depictions of blood and skeletons"
+  },
+  "ratings": {
+    "dejus": {
+      "rating_generated": "1",
+      "rating": "14",
+      "required_age": "14",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Linguagem imprópria\nViolência"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "16",
+      "required_age": "16",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Gewalt\nDerbe Sprache"
+    }
+  }
+}

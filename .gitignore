@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# 本机数据库配置（含密码）；仓库只保留 db.example.json
+config/db.json
+config/*.bak
+
+# 日志与临时文件
+*.log
+*.tmp
+*.pid
+logs/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

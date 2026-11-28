@@ -1,0 +1,265 @@
+{
+  "type": "game",
+  "name": "雀魂麻将",
+  "steam_appid": 1329410,
+  "required_age": 0,
+  "is_free": true,
+  "detailed_description": "<h2 class=\"bb_tag\" >【游戏特色】</h2>\t免费畅玩的二次元对战立直麻将<br>\t享受从初学者到高手的天梯模式<br>\t便捷的友人房系统，可以与世界各地的雀士进行对局<br>\t自建赛事，与牌友对战切磋<br>\t3D牌桌、卡通渲染、酷炫特效，还原动漫中的麻将体验<br>\t精美立绘、豪华声优，身临其境的麻将竞技<br>\t可爱的角色表情，增加对局乐趣<br>\t通过游戏对局，更可以解锁丰富的语音和装扮",
+  "about_the_game": "<h2 class=\"bb_tag\" >【游戏特色】</h2>\t免费畅玩的二次元对战立直麻将<br>\t享受从初学者到高手的天梯模式<br>\t便捷的友人房系统，可以与世界各地的雀士进行对局<br>\t自建赛事，与牌友对战切磋<br>\t3D牌桌、卡通渲染、酷炫特效，还原动漫中的麻将体验<br>\t精美立绘、豪华声优，身临其境的麻将竞技<br>\t可爱的角色表情，增加对局乐趣<br>\t通过游戏对局，更可以解锁丰富的语音和装扮",
+  "short_description": "随时随地，轻松麻将！ 精美和风立直麻将游戏——《雀魂麻将》国际中文服Steam版现已正式上线！",
+  "supported_languages": "繁体中文, 简体中文",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/ff5f98e5f40856697be302f433aa1f7ee788c17a/header_alt_assets_0_schinese.jpg?t=1794973576",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/2425b72d3aca88f253a164bb0fa86ce4ab3b1b2c/capsule_231x87_alt_assets_0_schinese.jpg?t=1794973576",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/2425b72d3aca88f253a164bb0fa86ce4ab3b1b2c/capsule_184x69_alt_assets_0_schinese.jpg?t=1794973576",
+  "website": "https://www.maj-soul.net/",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统 *:</strong> Windows 7 SP1以上<br></li><li><strong>处理器:</strong> Intel Pentium Dual CPU E2180 2.00GHz<br></li><li><strong>内存:</strong> 2 GB RAM<br></li><li><strong>显卡:</strong> GeForce GT 430 / ATI Radeon HD 2600XT<br></li><li><strong>DirectX 版本:</strong> 10<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 4 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> Windows 10<br></li><li><strong>处理器:</strong> Intel Core i5 – 2.4 GHz<br></li><li><strong>内存:</strong> 3 GB RAM<br></li><li><strong>显卡:</strong> GeForce GT 430 / ATI Radeon HD 2600XT<br></li><li><strong>DirectX 版本:</strong> 10<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 4 GB 可用空间</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> MacOSX 10.10 or higher<br></li><li><strong>处理器:</strong> Intel Core i5 – 2.4 GHz<br></li><li><strong>内存:</strong> 2 GB RAM<br></li><li><strong>显卡:</strong> AMD Radeon HD 6490M<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 4 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> MacOSX 10.10 or higher<br></li><li><strong>处理器:</strong> Intel Core i5-2400S, 2.6 GHz<br></li><li><strong>内存:</strong> 3 GB RAM<br></li><li><strong>显卡:</strong> AMD Radeon HD 6750M<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 4 GB 可用空间</li></ul>"
+  },
+  "linux_requirements": [],
+  "legal_notice": "© 2020 SOULCREATOR NETWORK TECHNOLOGY CO.,LTD",
+  "developers": [
+    "Catfood Studio"
+  ],
+  "publishers": [
+    "Catfood Studio"
+  ],
+  "package_groups": [],
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 27,
+      "description": "跨平台多人"
+    },
+    {
+      "id": 35,
+      "description": "应用内购买"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "4",
+      "description": "休闲"
+    },
+    {
+      "id": "2",
+      "description": "策略"
+    },
+    {
+      "id": "37",
+      "description": "免费开玩"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/a834b96571d91aaca094d81bb6cca02bb6b6e7a5/ss_a834b96571d91aaca094d81bb6cca02bb6b6e7a5.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/a834b96571d91aaca094d81bb6cca02bb6b6e7a5/ss_a834b96571d91aaca094d81bb6cca02bb6b6e7a5.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/d57f496702b78589b45f2aa961fa9cf0a8897fad/ss_d57f496702b78589b45f2aa961fa9cf0a8897fad.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/d57f496702b78589b45f2aa961fa9cf0a8897fad/ss_d57f496702b78589b45f2aa961fa9cf0a8897fad.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/92281e8352c6defb46546a74b0dd96877b100329/ss_92281e8352c6defb46546a74b0dd96877b100329.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/92281e8352c6defb46546a74b0dd96877b100329/ss_92281e8352c6defb46546a74b0dd96877b100329.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/2845e3a3118ca23a8ef5bafccd3f62904a311d0f/ss_2845e3a3118ca23a8ef5bafccd3f62904a311d0f.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/2845e3a3118ca23a8ef5bafccd3f62904a311d0f/ss_2845e3a3118ca23a8ef5bafccd3f62904a311d0f.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/3c2692e5648201e902fae7286b5120e78230e8c2/ss_3c2692e5648201e902fae7286b5120e78230e8c2.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/3c2692e5648201e902fae7286b5120e78230e8c2/ss_3c2692e5648201e902fae7286b5120e78230e8c2.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/ss_daf8934db8dacd51f2efcb1367bb39a93d5abe98.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/ss_daf8934db8dacd51f2efcb1367bb39a93d5abe98.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/ss_b9b9124e05b06f92ccfb36b5543fb91ad98d7e2a.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/ss_b9b9124e05b06f92ccfb36b5543fb91ad98d7e2a.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/5e46cdb6e8d6322fe155725b30491e2dafaf51d4/ss_5e46cdb6e8d6322fe155725b30491e2dafaf51d4.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/5e46cdb6e8d6322fe155725b30491e2dafaf51d4/ss_5e46cdb6e8d6322fe155725b30491e2dafaf51d4.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/15c1a02c1b9f374c44c0c461009dcc2319b23db7/ss_15c1a02c1b9f374c44c0c461009dcc2319b23db7.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/15c1a02c1b9f374c44c0c461009dcc2319b23db7/ss_15c1a02c1b9f374c44c0c461009dcc2319b23db7.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/bc22b202f65f785e8d5db328ccbba550a5ee5079/ss_bc22b202f65f785e8d5db328ccbba550a5ee5079.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/bc22b202f65f785e8d5db328ccbba550a5ee5079/ss_bc22b202f65f785e8d5db328ccbba550a5ee5079.1920x1080.jpg?t=1794973576"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/ss_ba66d3d0fea50e3a8f74cfef788a8d85698dc4fb.600x338.jpg?t=1794973576",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/ss_ba66d3d0fea50e3a8f74cfef788a8d85698dc4fb.1920x1080.jpg?t=1794973576"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257510089,
+      "name": "《雀魂》×《葬送的芙莉莲》联动",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257510089/541aa087634ba7ecac4cab1e85ec1965ebccffb0/movie_600x337.jpg?t=1794973575",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1329410/2090990201/6e30425982ba0c7fdc5585079df8206a96d20481/1794911695/dash_av1.mpd?t=1794973575",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1329410/2090990201/6e30425982ba0c7fdc5585079df8206a96d20481/1794911695/dash_h264.mpd?t=1794973575",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1329410/2090990201/6e30425982ba0c7fdc5585079df8206a96d20481/1794911695/hls_264_master.m3u8?t=1794973575",
+      "highlight": true
+    }
+  ],
+  "achievements": {
+    "total": 28,
+    "highlighted": [
+      {
+        "icon": "007114311e4d4364c02b7d571c52f480a0ba9543.jpg",
+        "localized_name": "故事的开端",
+        "archived": 0,
+        "hidden": 0,
+        "name": "故事的开端",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/007114311e4d4364c02b7d571c52f480a0ba9543.jpg"
+      },
+      {
+        "icon": "13d1289c841cfde2f4e3fd9a1b8a0c366a652343.jpg",
+        "localized_name": "邂逅",
+        "archived": 0,
+        "hidden": 0,
+        "name": "邂逅",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/13d1289c841cfde2f4e3fd9a1b8a0c366a652343.jpg"
+      },
+      {
+        "icon": "64a0afea11869e0628bafbe980c8c8e40a7ca606.jpg",
+        "localized_name": "坐山观虎斗",
+        "archived": 0,
+        "hidden": 0,
+        "name": "坐山观虎斗",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/64a0afea11869e0628bafbe980c8c8e40a7ca606.jpg"
+      },
+      {
+        "icon": "56ca069db9eec9cc09a783b8726da01606e06d16.jpg",
+        "localized_name": "藏经阁！",
+        "archived": 0,
+        "hidden": 0,
+        "name": "藏经阁！",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/56ca069db9eec9cc09a783b8726da01606e06d16.jpg"
+      },
+      {
+        "icon": "ebbaa75c7d4aa14b7ab509173af07d7e5b340de0.jpg",
+        "localized_name": "MAKA启动！！",
+        "archived": 0,
+        "hidden": 0,
+        "name": "MAKA启动！！",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/ebbaa75c7d4aa14b7ab509173af07d7e5b340de0.jpg"
+      },
+      {
+        "icon": "1be6ed0b5396d05036a27d773be35067f61bea3c.jpg",
+        "localized_name": "珍贵的心意",
+        "archived": 0,
+        "hidden": 0,
+        "name": "珍贵的心意",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/1be6ed0b5396d05036a27d773be35067f61bea3c.jpg"
+      },
+      {
+        "icon": "a38195ff1bce31e80554b0a508d0ed3621b80d42.jpg",
+        "localized_name": "可回收资源",
+        "archived": 0,
+        "hidden": 0,
+        "name": "可回收资源",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/a38195ff1bce31e80554b0a508d0ed3621b80d42.jpg"
+      },
+      {
+        "icon": "62f1367b64a015c927bd1bbde92411d43bdb0a7e.jpg",
+        "localized_name": "穿越樱花与竹林",
+        "archived": 0,
+        "hidden": 0,
+        "name": "穿越樱花与竹林",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/62f1367b64a015c927bd1bbde92411d43bdb0a7e.jpg"
+      },
+      {
+        "icon": "d1f8fb730dc6a46e8bdb7ae2ba79c768b5b40d9d.jpg",
+        "localized_name": "目标是成为魂天大师",
+        "archived": 0,
+        "hidden": 0,
+        "name": "目标是成为魂天大师",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/d1f8fb730dc6a46e8bdb7ae2ba79c768b5b40d9d.jpg"
+      },
+      {
+        "icon": "d262d3e3ccd16206577c9209cd77096d56863d2f.jpg",
+        "localized_name": "卧龙出山！",
+        "archived": 0,
+        "hidden": 0,
+        "name": "卧龙出山！",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1329410/d262d3e3ccd16206577c9209cd77096d56863d2f.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2020 年 7 月 14 日"
+  },
+  "support_info": {
+    "url": "",
+    "email": "cs@maj-soul.com"
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1329410?t=1794973576",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/page_bg_raw.jpg?t=1794973576",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "dejus": {
+      "rating": "l"
+    },
+    "esrb": {
+      "rating": "e",
+      "descriptors": "Entertainment Software \r\nAlcohol Reference\r\nRating Board (ESRB)"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "12",
+      "required_age": "12",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    }
+  }
+}

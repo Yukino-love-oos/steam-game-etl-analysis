@@ -1,0 +1,425 @@
+{
+  "type": "game",
+  "name": "Marvel's Spider-Man 2",
+  "steam_appid": 2651280,
+  "required_age": 0,
+  "is_free": false,
+  "controller_support": "full",
+  "detailed_description": "<h1>数字豪华版</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/extras/31b5831f89ab53c8fca9c27da1e3d8e5.avif?t=1763569811\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/extras_big/31b5831f89ab53c8fca9c27da1e3d8e5.avif?t=1763569811 width=800 height=800 /></span></p></p><br><h1>关于游戏</h1><p class=\"bb_paragraph\" >版本包含：</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><i>Marvel’s Spider-Man 2</i></p></li></ul><h2 class=\"bb_tag\" >蜘蛛感应响个不停…</h2><p class=\"bb_paragraph\" >带上面罩，随《Marvel’s Spider-Man 2》一起摆荡到PC平台，体验更多蛛丝交错的精彩英雄故事。</p><p class=\"bb_paragraph\" >本作由Insomniac Games与Marvel联合开发，Nixxes Software进行PC优化。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>城市遭到围困！</strong></p><p class=\"bb_paragraph\" >彼得·帕克与迈尔斯·墨拉莱斯这两名蜘蛛侠必须对抗残暴的毒液以及凶险的新共生体威胁，以拯救这座城市、拯救彼此和他们所爱的人，在此同时，他们的超级英雄身份和面具底下的真实自我也将面临终极考验。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>穿梭于漫威宇宙纽约市</strong></p><p class=\"bb_paragraph\" >探索有史以来最大的漫威宇宙纽约市，包括布鲁克林与皇后区这两个新的行政区，以及科尼岛等更多地点。</p><p class=\"bb_paragraph\" >摆荡、跳跃并利用全新的蛛网翼在市内穿梭，在探索开放世界的过程中快速于彼得·帕克和迈尔斯·墨拉莱斯两名蜘蛛侠之间切换，体验不同的故事和酷炫新能力。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>体验扮演两名蜘蛛侠</strong></p><p class=\"bb_paragraph\" >可使用彼得的新共生体技能和迈尔斯的生物电毒液轰炸能力，发现并收集可升级的高科技装备，提升战斗体验。带来深度游戏体验和多样性。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>与经典漫威超级反派作战</strong></p><p class=\"bb_paragraph\" >与大批新反派与经典反派战斗，包括原版的残暴毒液、残酷的猎人克雷文、暴躁凶残的蜥蜴人，以及更多漫威宇宙角色！</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>更便利的无障碍蜘蛛侠体验</strong></p><p class=\"bb_paragraph\" >支持一系列协助工具，追求更流畅的无障碍漫威蜘蛛侠体验，让更多的玩家在能力范围内享受游玩。</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >PC功能</h2><p class=\"bb_paragraph\" ><strong>PC优化图形显示</strong></p><p class=\"bb_paragraph\" >选用适合您的图形质量选项与解锁帧率施展超级英雄招式并拯救世界。支持使用NVIDIA DLSS 3、AMD FSR 3.1增强及帧生成等性能提升技术。同样支持英特尔XeSS增强技术。¹</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>光线追踪升级¹</strong></p><p class=\"bb_paragraph\" >采用光线追踪反射、阴影和环境光遮蔽技术，使漫威宇宙纽约真实呈现在你的周围。可选不同质量模式，登高望远，欣赏绝美风景。NVIDIA GeForce RTX显卡用户可用DLSS光线重建。此项技术调用NVIDIA超级计算机训练出的人工智能模型，使用样本光线生成更高质量像素，展现更加清晰准确的光线追踪图像。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>超宽屏幕支持²</strong></p><p class=\"bb_paragraph\" >支持多种屏幕分辨率配置，带您发现更清晰的图像清晰度，支持的分辨率包含16:9、16:10、21:9、32:9以及使用NVIDIA Surround或AMD Eyefinity三屏幕设置的48:9分辨率。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>PlayStation® 覆盖层功能及奖杯</strong></p><p class=\"bb_paragraph\" >PlayStation® 覆盖层功能可以使Windows系统PC用户获得PlayStation奖杯，访问好友列表、设置和玩家个人资料页面。</p><p class=\"bb_paragraph\" >按下Shift加F1快捷键，或跟随游戏内菜单指引开启覆盖层。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>控制项与自定义设置</strong></p><p class=\"bb_paragraph\" >感受蜘蛛侠真正的力量，支持使用有线USB连接PlayStation DualSense®控制器或全型号键鼠。</p><p class=\"bb_paragraph\" ><u>DualSense触觉反馈³</u></p><p class=\"bb_paragraph\" >DualSense控制器的震动反馈功能让彼得·帕克的共生体能力和迈尔斯·墨拉莱斯的生物电能力跃动在指尖。</p><p class=\"bb_paragraph\" ><u>DualSense自适应扳机³</u></p><p class=\"bb_paragraph\" >DualSense控制器自适应扳机让您掌握特技般的动作、完成令人血脉贲张的连击，利用蛛丝摆荡纵情自由穿梭，体验绝佳快感。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >¹ 需要兼容的PC。</p><p class=\"bb_paragraph\" >² 需要兼容的PC与显示设备。</p><p class=\"bb_paragraph\" >³ 需要有线连接才能体验游戏内控制器的全部功能。</p>",
+  "about_the_game": "<p class=\"bb_paragraph\" >版本包含：</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><i>Marvel’s Spider-Man 2</i></p></li></ul><h2 class=\"bb_tag\" >蜘蛛感应响个不停…</h2><p class=\"bb_paragraph\" >带上面罩，随《Marvel’s Spider-Man 2》一起摆荡到PC平台，体验更多蛛丝交错的精彩英雄故事。</p><p class=\"bb_paragraph\" >本作由Insomniac Games与Marvel联合开发，Nixxes Software进行PC优化。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>城市遭到围困！</strong></p><p class=\"bb_paragraph\" >彼得·帕克与迈尔斯·墨拉莱斯这两名蜘蛛侠必须对抗残暴的毒液以及凶险的新共生体威胁，以拯救这座城市、拯救彼此和他们所爱的人，在此同时，他们的超级英雄身份和面具底下的真实自我也将面临终极考验。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>穿梭于漫威宇宙纽约市</strong></p><p class=\"bb_paragraph\" >探索有史以来最大的漫威宇宙纽约市，包括布鲁克林与皇后区这两个新的行政区，以及科尼岛等更多地点。</p><p class=\"bb_paragraph\" >摆荡、跳跃并利用全新的蛛网翼在市内穿梭，在探索开放世界的过程中快速于彼得·帕克和迈尔斯·墨拉莱斯两名蜘蛛侠之间切换，体验不同的故事和酷炫新能力。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>体验扮演两名蜘蛛侠</strong></p><p class=\"bb_paragraph\" >可使用彼得的新共生体技能和迈尔斯的生物电毒液轰炸能力，发现并收集可升级的高科技装备，提升战斗体验。带来深度游戏体验和多样性。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>与经典漫威超级反派作战</strong></p><p class=\"bb_paragraph\" >与大批新反派与经典反派战斗，包括原版的残暴毒液、残酷的猎人克雷文、暴躁凶残的蜥蜴人，以及更多漫威宇宙角色！</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>更便利的无障碍蜘蛛侠体验</strong></p><p class=\"bb_paragraph\" >支持一系列协助工具，追求更流畅的无障碍漫威蜘蛛侠体验，让更多的玩家在能力范围内享受游玩。</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >PC功能</h2><p class=\"bb_paragraph\" ><strong>PC优化图形显示</strong></p><p class=\"bb_paragraph\" >选用适合您的图形质量选项与解锁帧率施展超级英雄招式并拯救世界。支持使用NVIDIA DLSS 3、AMD FSR 3.1增强及帧生成等性能提升技术。同样支持英特尔XeSS增强技术。¹</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>光线追踪升级¹</strong></p><p class=\"bb_paragraph\" >采用光线追踪反射、阴影和环境光遮蔽技术，使漫威宇宙纽约真实呈现在你的周围。可选不同质量模式，登高望远，欣赏绝美风景。NVIDIA GeForce RTX显卡用户可用DLSS光线重建。此项技术调用NVIDIA超级计算机训练出的人工智能模型，使用样本光线生成更高质量像素，展现更加清晰准确的光线追踪图像。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>超宽屏幕支持²</strong></p><p class=\"bb_paragraph\" >支持多种屏幕分辨率配置，带您发现更清晰的图像清晰度，支持的分辨率包含16:9、16:10、21:9、32:9以及使用NVIDIA Surround或AMD Eyefinity三屏幕设置的48:9分辨率。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>PlayStation® 覆盖层功能及奖杯</strong></p><p class=\"bb_paragraph\" >PlayStation® 覆盖层功能可以使Windows系统PC用户获得PlayStation奖杯，访问好友列表、设置和玩家个人资料页面。</p><p class=\"bb_paragraph\" >按下Shift加F1快捷键，或跟随游戏内菜单指引开启覆盖层。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>控制项与自定义设置</strong></p><p class=\"bb_paragraph\" >感受蜘蛛侠真正的力量，支持使用有线USB连接PlayStation DualSense®控制器或全型号键鼠。</p><p class=\"bb_paragraph\" ><u>DualSense触觉反馈³</u></p><p class=\"bb_paragraph\" >DualSense控制器的震动反馈功能让彼得·帕克的共生体能力和迈尔斯·墨拉莱斯的生物电能力跃动在指尖。</p><p class=\"bb_paragraph\" ><u>DualSense自适应扳机³</u></p><p class=\"bb_paragraph\" >DualSense控制器自适应扳机让您掌握特技般的动作、完成令人血脉贲张的连击，利用蛛丝摆荡纵情自由穿梭，体验绝佳快感。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >¹ 需要兼容的PC。</p><p class=\"bb_paragraph\" >² 需要兼容的PC与显示设备。</p><p class=\"bb_paragraph\" >³ 需要有线连接才能体验游戏内控制器的全部功能。</p>",
+  "short_description": "Be Greater. Together. 在广受好评的《Spider-Man》续作PC版的全新激动人心的篇章中，共生体的惊人力量迫使彼得·帕克和迈尔斯·墨拉莱斯身陷绝望的战斗之中，与此同时，他们也要在自己的生活、友谊和保护需要帮助的人的责任之间取得平衡。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语<strong>*</strong>, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 阿拉伯语<strong>*</strong>, 捷克语, 丹麦语, 荷兰语, 芬兰语, 希腊语, 匈牙利语, 印度尼西亚语, 日语<strong>*</strong>, 韩语, 挪威语, 波兰语<strong>*</strong>, 葡萄牙语 - 巴西<strong>*</strong>, 葡萄牙语 - 葡萄牙<strong>*</strong>, 俄语<strong>*</strong>, 简体中文, 西班牙语 - 拉丁美洲<strong>*</strong>, 瑞典语, 泰语, 繁体中文, 越南语<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/379bd114fe5c23850555d1eb67fa8ac996bf702b/capsule_231x87.jpg?t=1763569811",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/379bd114fe5c23850555d1eb67fa8ac996bf702b/capsule_184x69.jpg?t=1763569811",
+  "website": "https://www.playstation.com/games/marvels-spider-man-2/marvels-spider-man-2-pc/",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10/11 (version 1909 or higher)<br></li><li><strong>处理器:</strong> Intel Core i3-8100 or AMD Ryzen 3 3100<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GeForce GTX 1650 or AMD Radeon RX 5500 XT<br></li><li><strong>存储空间:</strong> 需要 140 GB 可用空间<br></li><li><strong>附注事项:</strong> SSD Required</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10/11 (version 1909 or higher)<br></li><li><strong>处理器:</strong> Intel Core i5-8400 or AMD Ryzen 5 3600<br></li><li><strong>内存:</strong> 16 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GeForce RTX 3060 or AMD Radeon RX 5700<br></li><li><strong>存储空间:</strong> 需要 140 GB 可用空间<br></li><li><strong>附注事项:</strong> SSD Required</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "© 2025 MARVEL.<br />\r\n© 2025 Sony Interactive Entertainment LLC. Developed by Insomniac Games, LLC.",
+  "developers": [
+    "Insomniac Games",
+    "Nixxes Software"
+  ],
+  "publishers": [
+    "PlayStation Publishing LLC"
+  ],
+  "price_overview": {
+    "currency": "CNY",
+    "initial": 39800,
+    "final": 26666,
+    "discount_percent": 33,
+    "initial_formatted": "¥ 398.00",
+    "final_formatted": "¥ 266.66"
+  },
+  "packages": [
+    1219797
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 Marvel's Spider-Man 2",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 1219797,
+          "percent_savings_text": "-33% ",
+          "percent_savings": 0,
+          "option_text": "Marvel's Spider-Man 2 - <span class=\"discount_original_price\">¥ 398.00</span> ¥ 266.66",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 26666
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 64,
+      "description": "可调整文字大小"
+    },
+    {
+      "id": 67,
+      "description": "视角舒适度"
+    },
+    {
+      "id": 66,
+      "description": "可选颜色"
+    },
+    {
+      "id": 68,
+      "description": "自定义音量控制"
+    },
+    {
+      "id": 78,
+      "description": "可调整难度"
+    },
+    {
+      "id": 71,
+      "description": "朗读游戏菜单"
+    },
+    {
+      "id": 74,
+      "description": "无需应对快速反应事件"
+    },
+    {
+      "id": 55,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 56,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 58,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 79,
+      "description": "随时保存"
+    },
+    {
+      "id": 59,
+      "description": "Steam 输入 API 支持"
+    },
+    {
+      "id": 69,
+      "description": "立体声"
+    },
+    {
+      "id": 65,
+      "description": "字幕选项"
+    },
+    {
+      "id": 70,
+      "description": "环绕声"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 61,
+      "description": "可用 HDR"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "25",
+      "description": "冒险"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_e4b67059ddedaeebd91fce113745f3eb99736f56.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_e4b67059ddedaeebd91fce113745f3eb99736f56.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b4be948946130b7e140be82f24f1f9ccefae9117.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b4be948946130b7e140be82f24f1f9ccefae9117.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_f4140ba12158b812d9c1adc86c484d8e84b92e92.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_f4140ba12158b812d9c1adc86c484d8e84b92e92.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_7ef8bc176702470fdc73f62f8e537c3912e70444.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_7ef8bc176702470fdc73f62f8e537c3912e70444.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_474a7ffe98998719c22025cc99da1f45dfca025e.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_474a7ffe98998719c22025cc99da1f45dfca025e.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_aa8346cf207a1e114c5f9e7f6c3086c5dc9c3050.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_aa8346cf207a1e114c5f9e7f6c3086c5dc9c3050.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b34716a6d4505bfe32f83530e46aac5a5728f441.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b34716a6d4505bfe32f83530e46aac5a5728f441.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_0fda7c96ee3f16038559fffa8c2cd7b3ac433c2b.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_0fda7c96ee3f16038559fffa8c2cd7b3ac433c2b.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_2fb76f7e76dbddf87715d18ae1bcb5cd1dda5747.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_2fb76f7e76dbddf87715d18ae1bcb5cd1dda5747.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_74e612eb0ae275bd6e7f69d407dda8b03d83629f.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_74e612eb0ae275bd6e7f69d407dda8b03d83629f.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_03d59d4e4a6638b1e0200bc3dde2a0b0d1a43ada.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_03d59d4e4a6638b1e0200bc3dde2a0b0d1a43ada.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 11,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_cde4862328227ea8cfb2981c92b6411b705ed0f4.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_cde4862328227ea8cfb2981c92b6411b705ed0f4.1920x1080.jpg?t=1763569811"
+    },
+    {
+      "id": 12,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_c6a0adf568d91d49a5c0f7f5e4df7e1cef71ee28.600x338.jpg?t=1763569811",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_c6a0adf568d91d49a5c0f7f5e4df7e1cef71ee28.1920x1080.jpg?t=1763569811"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257093509,
+      "name": "Launch Trailer (EN-US)",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257093509/58694dc4f1ac70bd9bf267ba8a16f57c3ed41b77/movie_600x337.jpg?t=1738262051",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2651280/820778/e9b06e98d15624caa4e550f4a6e54067e1dcc995/1746999933/dash_av1.mpd?t=1738262051",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2651280/820778/e9b06e98d15624caa4e550f4a6e54067e1dcc995/1746999933/dash_h264.mpd?t=1738262051",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2651280/820778/e9b06e98d15624caa4e550f4a6e54067e1dcc995/1746999933/hls_264_master.m3u8?t=1738262051",
+      "highlight": true
+    },
+    {
+      "id": 257092975,
+      "name": "PC Features Trailer (EN-US)",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257092975/656295b9e0b1c11fa64b1fb9054a79fd59220444/movie_600x337.jpg?t=1738188503",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2651280/819842/7fa017555ee6681394694c079a20f669611f8aa1/1746999889/dash_av1.mpd?t=1738188503",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2651280/819842/7fa017555ee6681394694c079a20f669611f8aa1/1746999889/dash_h264.mpd?t=1738188503",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2651280/819842/7fa017555ee6681394694c079a20f669611f8aa1/1746999889/hls_264_master.m3u8?t=1738188503",
+      "highlight": true
+    },
+    {
+      "id": 257066260,
+      "name": "Reveal Trailer (EN-US)",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257066260/88e5d9d63b9dd28b421887f1d2f845aff4460480/movie_600x337.jpg?t=1738188519",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2651280/773600/5b2a7087e9492ac39c684f278d76cf5d3b9dc594/1746999888/dash_av1.mpd?t=1738188519",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2651280/773600/5b2a7087e9492ac39c684f278d76cf5d3b9dc594/1746999888/dash_h264.mpd?t=1738188519",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2651280/773600/5b2a7087e9492ac39c684f278d76cf5d3b9dc594/1746999888/hls_264_master.m3u8?t=1738188519",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 35486
+  },
+  "achievements": {
+    "total": 43,
+    "highlighted": [
+      {
+        "icon": "fb77fa36f05d4368b4c866a3c26eacd851a123a9.jpg",
+        "localized_name": "应做之事",
+        "archived": 0,
+        "hidden": 0,
+        "name": "应做之事",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/fb77fa36f05d4368b4c866a3c26eacd851a123a9.jpg"
+      },
+      {
+        "icon": "da98779201c109f575eefad4f69048f0894b5521.jpg",
+        "localized_name": "担保",
+        "archived": 0,
+        "hidden": 0,
+        "name": "担保",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/da98779201c109f575eefad4f69048f0894b5521.jpg"
+      },
+      {
+        "icon": "c22bb246ce3fb83e4b5180ddd103cc6bd961cb8c.jpg",
+        "localized_name": "你需要帮助",
+        "archived": 0,
+        "hidden": 1,
+        "name": "你需要帮助",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/c22bb246ce3fb83e4b5180ddd103cc6bd961cb8c.jpg"
+      },
+      {
+        "icon": "7a6442e0f9283670c2c24163c13a2ca2479bc042.jpg",
+        "localized_name": "蛛联璧合",
+        "archived": 0,
+        "hidden": 0,
+        "name": "蛛联璧合",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/7a6442e0f9283670c2c24163c13a2ca2479bc042.jpg"
+      },
+      {
+        "icon": "d060303f09e6cfdace67af7121eebb4a9d4ed8ec.jpg",
+        "localized_name": "蛛丝纵横",
+        "archived": 0,
+        "hidden": 0,
+        "name": "蛛丝纵横",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/d060303f09e6cfdace67af7121eebb4a9d4ed8ec.jpg"
+      },
+      {
+        "icon": "37db88231d59730bdeb2ccdead65e46862797c56.jpg",
+        "localized_name": "治愈世界",
+        "archived": 0,
+        "hidden": 0,
+        "name": "治愈世界",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/37db88231d59730bdeb2ccdead65e46862797c56.jpg"
+      },
+      {
+        "icon": "a0656d7e2a468ad4d1c892af7e2b6431fe7fc567.jpg",
+        "localized_name": "精益求精",
+        "archived": 0,
+        "hidden": 0,
+        "name": "精益求精",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/a0656d7e2a468ad4d1c892af7e2b6431fe7fc567.jpg"
+      },
+      {
+        "icon": "569da2d52a02fe04fdcd37878736308dbb7b841f.jpg",
+        "localized_name": "配置齐全",
+        "archived": 0,
+        "hidden": 0,
+        "name": "配置齐全",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/569da2d52a02fe04fdcd37878736308dbb7b841f.jpg"
+      },
+      {
+        "icon": "944d202236d2f5e171a0518c89395c7300d0b39d.jpg",
+        "localized_name": "面具之下",
+        "archived": 0,
+        "hidden": 1,
+        "name": "面具之下",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/944d202236d2f5e171a0518c89395c7300d0b39d.jpg"
+      },
+      {
+        "icon": "68f6d68f6d725d56163427eb4cc6d56e496b22e4.jpg",
+        "localized_name": "蛛峰",
+        "archived": 0,
+        "hidden": 0,
+        "name": "蛛峰",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2651280/68f6d68f6d725d56163427eb4cc6d56e496b22e4.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2025 年 1 月 30 日"
+  },
+  "support_info": {
+    "url": "https://www.playstation.com/support/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2651280?t=1763569811",
+  "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2651280?t=1763569811",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "t",
+      "descriptors": "Blood\r\nViolence\r\nDrug Reference\r\nMild Language"
+    },
+    "oflc": {
+      "rating": "m",
+      "descriptors": "Violence, Supernatural themes"
+    },
+    "nzoflc": {
+      "rating": "m",
+      "descriptors": "Violence, Supernatural themes"
+    },
+    "cero": {
+      "rating": "c",
+      "descriptors": "Crime, Drugs, Violence"
+    },
+    "dejus": {
+      "rating": "12",
+      "descriptors": "Violência"
+    },
+    "csrr": {
+      "rating": "C15",
+      "descriptors": "Violence"
+    },
+    "usk": {
+      "rating": "16",
+      "rating_id": "56588/24",
+      "descriptors": "Gewalt"
+    },
+    "pegi": {
+      "rating": "16",
+      "descriptors": "Violence"
+    },
+    "crl": {
+      "rating": "18",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "kgrb": {
+      "rating": "15",
+      "descriptors": "Violence"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "16",
+      "required_age": "16",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Drastische Gewalt\nDrogen\nSchimpfwörte"
+    }
+  }
+}

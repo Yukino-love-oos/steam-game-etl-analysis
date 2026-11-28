@@ -1,0 +1,325 @@
+{
+  "type": "game",
+  "name": "使命召唤®：战争地带™",
+  "steam_appid": 1962663,
+  "required_age": "18",
+  "is_free": true,
+  "controller_support": "full",
+  "detailed_description": "<p class=\"bb_paragraph\" >欢迎来到《使命召唤®：战争地带™》，这是一个免费畅玩、规模庞大的竞技场。体验刺激的游戏模式和全新游戏功能，包括生存游戏和重生模式。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在《使命召唤®：战争地带™》的河津地图上展开激战。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >现在正是与小队成员重返战场的绝佳时机。第1赛季将为《使命召唤®：战争地带™》带来两张全新地图，为各模式注入全新体验。探索“双星城”地图中的铁路调场和货运通道，或深入河津动荡不安的隔离区展开战斗，发掘全新着陆点、制定全新战术，并探索新的轮换方案。</p>",
+  "about_the_game": "<p class=\"bb_paragraph\" >欢迎来到《使命召唤®：战争地带™》，这是一个免费畅玩、规模庞大的竞技场。体验刺激的游戏模式和全新游戏功能，包括生存游戏和重生模式。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在《使命召唤®：战争地带™》的河津地图上展开激战。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >现在正是与小队成员重返战场的绝佳时机。第1赛季将为《使命召唤®：战争地带™》带来两张全新地图，为各模式注入全新体验。探索“双星城”地图中的铁路调场和货运通道，或深入河津动荡不安的隔离区展开战斗，发掘全新着陆点、制定全新战术，并探索新的轮换方案。</p>",
+  "short_description": "欢迎来到《使命召唤®：战争地带™》，这是一个免费畅玩、规模庞大的竞技场。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语<strong>*</strong>, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 阿拉伯语, 日语<strong>*</strong>, 韩语<strong>*</strong>, 波兰语<strong>*</strong>, 葡萄牙语 - 巴西<strong>*</strong>, 俄语<strong>*</strong>, 简体中文, 西班牙语 - 拉丁美洲<strong>*</strong>, 繁体中文<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/c5be0e42beb9bc881855e5d8cbac003576c0ab4c/header.jpg?t=1794350475",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/f7453f06da0b6c13d866f70b72f258bac9628855/capsule_231x87.jpg?t=1794350475",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/f7453f06da0b6c13d866f70b72f258bac9628855/capsule_184x69.jpg?t=1794350475",
+  "website": "https://www.callofduty.com/warzone",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows® 10 64 位（最新版本）<br></li><li><strong>处理器:</strong> Intel® Core™ i3-6100 / Core™ i5-2500K 或 AMD Ryzen™ 3 1200<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA® GeForce® GTX 960 或 AMD Radeon™ RX 470 - DirectX 12.0 兼容系统<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 125 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows® 10 64 位（最新版本）或 Windows® 11 64 位（最新版本）<br></li><li><strong>处理器:</strong> Intel® Core™ i5-6600K / Core™ i7-4770 或 AMD Ryzen™ 5 1400<br></li><li><strong>内存:</strong> 12 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA® GeForce® GTX 1060 或 AMD Radeon RX 580 - DirectX 12.0 兼容系统<br></li><li><strong>DirectX 版本:</strong> 12<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 125 GB 可用空间</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "可能需要将手机号码和您的动视账号关联，才能进入《使命召唤®：战争地带™》。<br />\r\n<br />\r\n请前往www.callofduty.com了解详情。<br />\r\n<br />\r\n©/TM/® 2026 Activision Publishing, Inc. 本产品内有获得Id Software ('Id Technology')许可使用的软件技术。Id Technology © 1999-2026 Id Software, Inc.",
+  "ext_user_account_notice": "Activision Account ",
+  "developers": [
+    "Infinity Ward",
+    "Raven Software",
+    "Beenox",
+    "Treyarch",
+    "High Moon Studios",
+    "Sledgehammer Games",
+    "Activision Shanghai",
+    "Demonware",
+    "Toys for Bob"
+  ],
+  "publishers": [
+    "Activision"
+  ],
+  "packages": [
+    777136,
+    777139,
+    777142,
+    777145,
+    777148,
+    777151,
+    777154
+  ],
+  "package_groups": [
+    {
+      "name": "CODPoints",
+      "title": "Buy Call of Duty® Points",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": "1",
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 777136,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "200点使命召唤点数 - HK$ 15.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 1500
+        },
+        {
+          "packageid": 777139,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "500点使命召唤点数 - HK$ 41.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 4100
+        },
+        {
+          "packageid": 777142,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "1000点使命召唤点数（赠送100点） - HK$ 77.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 7700
+        },
+        {
+          "packageid": 777145,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "2000点使命召唤点数（赠送400点） - HK$ 155.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 15500
+        },
+        {
+          "packageid": 777148,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "4000点使命召唤点数（赠送1000点） - HK$ 310.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 31000
+        },
+        {
+          "packageid": 777151,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "7500点使命召唤点数（赠送2000点） - HK$ 581.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 58100
+        },
+        {
+          "packageid": 777154,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "10000点使命召唤点数（赠送3000点） - HK$ 775.00",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": false,
+          "price_in_cents_with_discount": 77500
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 27,
+      "description": "跨平台多人"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 28,
+      "description": "完全支持控制器"
+    },
+    {
+      "id": 13,
+      "description": "支持字幕"
+    },
+    {
+      "id": 35,
+      "description": "应用内购买"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "37",
+      "description": "免费开玩"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/aa7f18ce70bd8bd790e09efd11ef4ec63083ed6d/ss_aa7f18ce70bd8bd790e09efd11ef4ec63083ed6d.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/aa7f18ce70bd8bd790e09efd11ef4ec63083ed6d/ss_aa7f18ce70bd8bd790e09efd11ef4ec63083ed6d.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/bdc93fca0346e4a1a08bf07b1d0293eea8d61cf8/ss_bdc93fca0346e4a1a08bf07b1d0293eea8d61cf8.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/bdc93fca0346e4a1a08bf07b1d0293eea8d61cf8/ss_bdc93fca0346e4a1a08bf07b1d0293eea8d61cf8.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/ec387d77f5096659581ec3d18f75eb28308697a3/ss_ec387d77f5096659581ec3d18f75eb28308697a3.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/ec387d77f5096659581ec3d18f75eb28308697a3/ss_ec387d77f5096659581ec3d18f75eb28308697a3.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/6e8179e0aaee8a6d2ad1fd29e69d4ed190b33c37/ss_6e8179e0aaee8a6d2ad1fd29e69d4ed190b33c37.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/6e8179e0aaee8a6d2ad1fd29e69d4ed190b33c37/ss_6e8179e0aaee8a6d2ad1fd29e69d4ed190b33c37.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/7149985a4e6f07e163449ed3de8f21154fefe948/ss_7149985a4e6f07e163449ed3de8f21154fefe948.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/7149985a4e6f07e163449ed3de8f21154fefe948/ss_7149985a4e6f07e163449ed3de8f21154fefe948.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/66b4aeccdb36505c94f88ef24eb0c46970254296/ss_66b4aeccdb36505c94f88ef24eb0c46970254296.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/66b4aeccdb36505c94f88ef24eb0c46970254296/ss_66b4aeccdb36505c94f88ef24eb0c46970254296.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/2509be1ae4601b35c7e379f1be70ec2684e4bf7f/ss_2509be1ae4601b35c7e379f1be70ec2684e4bf7f.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/2509be1ae4601b35c7e379f1be70ec2684e4bf7f/ss_2509be1ae4601b35c7e379f1be70ec2684e4bf7f.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/c589c56af762492fd33c8106c57d7d5c34038b71/ss_c589c56af762492fd33c8106c57d7d5c34038b71.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/c589c56af762492fd33c8106c57d7d5c34038b71/ss_c589c56af762492fd33c8106c57d7d5c34038b71.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/3b2a78c9e2d0d4b60869b8e214abfb43f579bb8d/ss_3b2a78c9e2d0d4b60869b8e214abfb43f579bb8d.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/3b2a78c9e2d0d4b60869b8e214abfb43f579bb8d/ss_3b2a78c9e2d0d4b60869b8e214abfb43f579bb8d.1920x1080.jpg?t=1794350475"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/a4a5131a388819fa8c1be8b6ddc2c06c0b2955ba/ss_a4a5131a388819fa8c1be8b6ddc2c06c0b2955ba.600x338.jpg?t=1794350475",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/a4a5131a388819fa8c1be8b6ddc2c06c0b2955ba/ss_a4a5131a388819fa8c1be8b6ddc2c06c0b2955ba.1920x1080.jpg?t=1794350475"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257301555,
+      "name": "C8 S1 (zhCN)",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257301555/36e4cfe96697a986dbb9e2361706a2d1ce10e58d/movie_600x337.jpg?t=1793941337",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1962663/1964752905/11ab7a3c0fcd62d37a93eec896712988c5100f82/1793909281/dash_av1.mpd?t=1793941337",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1962663/1964752905/11ab7a3c0fcd62d37a93eec896712988c5100f82/1793909281/dash_h264.mpd?t=1793941337",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1962663/1964752905/11ab7a3c0fcd62d37a93eec896712988c5100f82/1793909281/hls_264_master.m3u8?t=1793941337",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 10464
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2022 年 11 月 16 日"
+  },
+  "support_info": {
+    "url": "https://support.activision.com/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1962663?t=1794350475",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962663/d4dcda7de23eb387b6a89b11662d20b256b5f431/page_bg_raw.jpg?t=1794350475",
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "m",
+      "required_age": "18",
+      "interactive_elements": "Users Interact\r\nIn-Game Purchases",
+      "descriptors": "Intense Violence\r\nBlood and Gore\r\nStrong Language\r\nUse of Drugs"
+    },
+    "pegi": {
+      "rating": "18",
+      "descriptors": "Violence\r\nBad Language\r\nIn-Game Purchases",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "usk": {
+      "rating": "18",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "dejus": {
+      "rating": "18",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "kgrb": {
+      "rating": "18",
+      "use_age_gate": "true",
+      "required_age": "18"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "12",
+      "required_age": "12",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    },
+    "igrs": {
+      "rating_generated": "1",
+      "rating": "3",
+      "required_age": "3",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Interaksi Daring"
+    }
+  }
+}

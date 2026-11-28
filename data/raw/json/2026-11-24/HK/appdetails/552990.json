@@ -1,0 +1,458 @@
+{
+  "type": "game",
+  "name": "World of Warships",
+  "steam_appid": 552990,
+  "required_age": 0,
+  "is_free": true,
+  "dlc": [
+    4261730,
+    5550050,
+    844890,
+    845000,
+    1953740,
+    1690140,
+    2283211,
+    1991000,
+    4261760,
+    1889260,
+    1954920,
+    934650,
+    934680,
+    3197530,
+    934660,
+    2569960,
+    2316650,
+    934640,
+    1880790,
+    1954810,
+    3016850,
+    934690,
+    1005550,
+    1739020,
+    2569970,
+    1224060
+  ],
+  "detailed_description": "<h1>特惠</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/8f4a49dc290fa9deb1317e031288c870.avif?t=1795091468\" width=1170 height=440 /></span></p></p><br><h1>关于游戏</h1><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/4326ced0245bcac14b9019519cbf1ae7.poster.avif?t=1795091468\" width=780 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/4326ced0245bcac14b9019519cbf1ae7.webm?t=1795091468\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" ><strong>海战从未如此震撼！</strong>免费下载《战舰世界》，在宏大的地图上指挥庞大舰队展开惊心动魄的激战——每一次机动、齐射或突进都可能决定最终是完胜还是惨败。</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/88420ba6ce37fbbb33db071fe6fed9f2.poster.avif?t=1795091468\" width=780 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/88420ba6ce37fbbb33db071fe6fed9f2.webm?t=1795091468\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/88420ba6ce37fbbb33db071fe6fed9f2.mp4?t=1795091468\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >从威猛无比的大和号到神出鬼没的U-190号，您将体验近乎无尽的玩法，在历史战列舰、驱逐舰、巡洋舰、潜艇与航空母舰上尽情探索——每一艘都以3D再现其风貌。</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/faac0ee7bba6ee090aa3af471120d7ee.poster.avif?t=1795091468\" width=780 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/faac0ee7bba6ee090aa3af471120d7ee.webm?t=1795091468\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >如果独狼式的战斗不适合您，那就邀请好友创建小队，一起挑战团队配合极限！若渴望更高难度的挑战，那就加入军团，在军团联盟段位中不断攀升，力争成为您所在服务器的最强者！</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/b918e083063fc8ec4c9aea0ae477a7de.poster.avif?t=1795091468\" width=780 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/b918e083063fc8ec4c9aea0ae477a7de.webm?t=1795091468\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >在13个国家的科技树中规划航线，通过安装模组、解锁指挥官技能、为舰队搭配涂装与其他外观要素，精心打造属于您的海战策略与风格。</p>",
+  "about_the_game": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/4326ced0245bcac14b9019519cbf1ae7.poster.avif?t=1795091468\" width=780 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/4326ced0245bcac14b9019519cbf1ae7.webm?t=1795091468\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" ><strong>海战从未如此震撼！</strong>免费下载《战舰世界》，在宏大的地图上指挥庞大舰队展开惊心动魄的激战——每一次机动、齐射或突进都可能决定最终是完胜还是惨败。</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/88420ba6ce37fbbb33db071fe6fed9f2.poster.avif?t=1795091468\" width=780 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/88420ba6ce37fbbb33db071fe6fed9f2.webm?t=1795091468\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/88420ba6ce37fbbb33db071fe6fed9f2.mp4?t=1795091468\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >从威猛无比的大和号到神出鬼没的U-190号，您将体验近乎无尽的玩法，在历史战列舰、驱逐舰、巡洋舰、潜艇与航空母舰上尽情探索——每一艘都以3D再现其风貌。</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/faac0ee7bba6ee090aa3af471120d7ee.poster.avif?t=1795091468\" width=780 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/faac0ee7bba6ee090aa3af471120d7ee.webm?t=1795091468\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >如果独狼式的战斗不适合您，那就邀请好友创建小队，一起挑战团队配合极限！若渴望更高难度的挑战，那就加入军团，在军团联盟段位中不断攀升，力争成为您所在服务器的最强者！</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/b918e083063fc8ec4c9aea0ae477a7de.poster.avif?t=1795091468\" width=780 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/extras/b918e083063fc8ec4c9aea0ae477a7de.webm?t=1795091468\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >在13个国家的科技树中规划航线，通过安装模组、解锁指挥官技能、为舰队搭配涂装与其他外观要素，精心打造属于您的海战策略与风格。</p>",
+  "short_description": "投身惊心动魄的海战，在超过800艘来自20世纪上半叶的战舰中组建您的舰队——从隐蔽的驱逐舰到巨型战列舰。变换您的战舰外观并选择适合您游戏风格的升级品，与其他玩家在战斗中并肩作战！",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 德语<strong>*</strong>, 捷克语, 日语<strong>*</strong>, 波兰语<strong>*</strong>, 俄语<strong>*</strong>, 泰语, 土耳其语, 西班牙语 - 西班牙<strong>*</strong>, 韩语<strong>*</strong>, 葡萄牙语 - 巴西<strong>*</strong>, 繁体中文<strong>*</strong>, 意大利语<strong>*</strong>, 简体中文<strong>*</strong>, 乌克兰语, 荷兰语<strong>*</strong>, 西班牙语 - 拉丁美洲<strong>*</strong><br><strong>*</strong>具有完全音频支持的语言",
+  "reviews": "“在World of Warships中，当两支强队展开较量时，其场面就好像回到了真实的二战中。”<br>8.3/10 – IGN<br><br>“庞大战舰和巨型火炮交织成的史诗画卷 — 这些巨炮宣泄出了人类的愤怒 — 它是如此美丽、闪耀并且好玩。”<br>80/100 – PCGamer<br><br>“无处不在的刺激，以及不断解锁高级战舰的兴奋，World of Warships是一款绝无仅有的免费游戏，将让你体验到令人难忘的水上探险。”<br>8/10 – Gamespot<br>",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/dfc3d15ad7b723a0b1e0a93ce197a8fa3b05311f/header_alt_assets_20.jpg?t=1795091468",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/3d2e5867c2bd2e1a0079447bf06cbf758467478a/capsule_231x87_alt_assets_20.jpg?t=1795091468",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/3d2e5867c2bd2e1a0079447bf06cbf758467478a/capsule_184x69_alt_assets_20.jpg?t=1795091468",
+  "website": "https://steam.worldofwarships.com/",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统 *:</strong> Windows 7 x64 SP1 / 8.1 / 10 / 11<br></li><li><strong>处理器:</strong> Intel® Core™ i3-3210 @ 3.2GHz, AMD Athlon™ II X2 245 @ 2.9 GHz<br></li><li><strong>内存:</strong> 6 GB RAM<br></li><li><strong>显卡:</strong> 1280×720; NVIDIA® GeForce® GT 640, AMD Radeon™ R7 240, Intel® HD 4000<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 67.2 GB 可用空间<br></li><li><strong>声卡:</strong> DirectX 11<br></li><li><strong>附注事项:</strong> 由于技术原因，只支持使用Steam版本创建的游戏账号。</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> Windows 10 / 11<br></li><li><strong>处理器:</strong> Intel® Core™ i5-4460 @ 3.2 GHz, AMD FX-8320 @ 3.5 GHz<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> 1920×1080; NVIDIA® GeForce® GTX 770, AMD Radeon™ R9 270X 4Gb<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 67.2 GB 可用空间<br></li><li><strong>声卡:</strong> DirectX 11.1<br></li><li><strong>附注事项:</strong> 由于技术原因，只支持使用Steam版本创建的游戏账号。</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> macOS 10.7.5<br></li><li><strong>处理器:</strong> Intel Core i5 4570R<br></li><li><strong>内存:</strong> 4 GB RAM<br></li><li><strong>显卡:</strong> 1280×720; Intel HD 5000, Intel Iris 5100<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 64 GB 可用空间<br></li><li><strong>附注事项:</strong> 由于技术原因，只支持使用Steam版本创建的游戏账号。</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li><strong>操作系统:</strong> macOS 10.10<br></li><li><strong>处理器:</strong> Intel Core i5<br></li><li><strong>内存:</strong> 4 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA GeForce GT 750M<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 65 GB 可用空间<br></li><li><strong>附注事项:</strong> 1920×1080</li></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "© 2012-2026 Wargaming.net. All rights reserved.",
+  "developers": [
+    "Wargaming Group Limited"
+  ],
+  "publishers": [
+    "Wargaming Group Limited"
+  ],
+  "packages": [
+    276364,
+    683517
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 World of Warships",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 276364,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "World of Warships - 免费",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": true,
+          "price_in_cents_with_discount": 0
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "metacritic": {
+    "score": 81,
+    "url": "https://www.metacritic.com/game/pc/world-of-warships?ftag=MCD-06-10aaa1f"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 20,
+      "description": "大型多人在线"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 29,
+      "description": "Steam 集换式卡牌"
+    },
+    {
+      "id": 35,
+      "description": "应用内购买"
+    },
+    {
+      "id": 64,
+      "description": "可调整文字大小"
+    },
+    {
+      "id": 67,
+      "description": "视角舒适度"
+    },
+    {
+      "id": 66,
+      "description": "可选颜色"
+    },
+    {
+      "id": 68,
+      "description": "自定义音量控制"
+    },
+    {
+      "id": 74,
+      "description": "无需应对快速反应事件"
+    },
+    {
+      "id": 23,
+      "description": "Steam 云"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "29",
+      "description": "大型多人在线"
+    },
+    {
+      "id": "28",
+      "description": "模拟"
+    },
+    {
+      "id": "2",
+      "description": "策略"
+    },
+    {
+      "id": "37",
+      "description": "免费开玩"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/9f38903d525fdce3bdb15691f0b8183eefd05b28/ss_9f38903d525fdce3bdb15691f0b8183eefd05b28.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/9f38903d525fdce3bdb15691f0b8183eefd05b28/ss_9f38903d525fdce3bdb15691f0b8183eefd05b28.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/dd539e8cf724c6f13aadc9d4cbb405746179605f/ss_dd539e8cf724c6f13aadc9d4cbb405746179605f.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/dd539e8cf724c6f13aadc9d4cbb405746179605f/ss_dd539e8cf724c6f13aadc9d4cbb405746179605f.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ce262a0056031b3ed05fecbceb3c1677d40a932f/ss_ce262a0056031b3ed05fecbceb3c1677d40a932f.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ce262a0056031b3ed05fecbceb3c1677d40a932f/ss_ce262a0056031b3ed05fecbceb3c1677d40a932f.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/0db97f96d1d92e0a13043d7ca9649c313c5383d2/ss_0db97f96d1d92e0a13043d7ca9649c313c5383d2.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/0db97f96d1d92e0a13043d7ca9649c313c5383d2/ss_0db97f96d1d92e0a13043d7ca9649c313c5383d2.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/f24c73fe1330f1156aebc9b1ee14eb7a0a4b87cd/ss_f24c73fe1330f1156aebc9b1ee14eb7a0a4b87cd.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/f24c73fe1330f1156aebc9b1ee14eb7a0a4b87cd/ss_f24c73fe1330f1156aebc9b1ee14eb7a0a4b87cd.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/59f4e76940fd6197cee3a8759dafe9efb18facdb/ss_59f4e76940fd6197cee3a8759dafe9efb18facdb.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/59f4e76940fd6197cee3a8759dafe9efb18facdb/ss_59f4e76940fd6197cee3a8759dafe9efb18facdb.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ss_8990d9fd30856d58173731ee116a5b2f6410332c.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ss_8990d9fd30856d58173731ee116a5b2f6410332c.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/4b16ec800eaeb1978e3c933e58b746b005ee00e4/ss_4b16ec800eaeb1978e3c933e58b746b005ee00e4.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/4b16ec800eaeb1978e3c933e58b746b005ee00e4/ss_4b16ec800eaeb1978e3c933e58b746b005ee00e4.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/094e53efba634928bdd1e34878c3e603e388b38b/ss_094e53efba634928bdd1e34878c3e603e388b38b.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/094e53efba634928bdd1e34878c3e603e388b38b/ss_094e53efba634928bdd1e34878c3e603e388b38b.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/9027304e83f6184e5b5433e5a5bf07c971a00221/ss_9027304e83f6184e5b5433e5a5bf07c971a00221.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/9027304e83f6184e5b5433e5a5bf07c971a00221/ss_9027304e83f6184e5b5433e5a5bf07c971a00221.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 10,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/3cbbcca4cde5bdc11e2146b3b3fde1301a03adb8/ss_3cbbcca4cde5bdc11e2146b3b3fde1301a03adb8.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/3cbbcca4cde5bdc11e2146b3b3fde1301a03adb8/ss_3cbbcca4cde5bdc11e2146b3b3fde1301a03adb8.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 11,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/d42d3814a74798a029a8dd2a55826167224c585a/ss_d42d3814a74798a029a8dd2a55826167224c585a.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/d42d3814a74798a029a8dd2a55826167224c585a/ss_d42d3814a74798a029a8dd2a55826167224c585a.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 12,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/51c44a6b79a5ed7f0ceb7ecec5e795a1ff7d9cfa/ss_51c44a6b79a5ed7f0ceb7ecec5e795a1ff7d9cfa.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/51c44a6b79a5ed7f0ceb7ecec5e795a1ff7d9cfa/ss_51c44a6b79a5ed7f0ceb7ecec5e795a1ff7d9cfa.1920x1080.jpg?t=1795091468"
+    },
+    {
+      "id": 13,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/9234141f8e544a2030cff5784b055174717fe8cf/ss_9234141f8e544a2030cff5784b055174717fe8cf.600x338.jpg?t=1795091468",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/9234141f8e544a2030cff5784b055174717fe8cf/ss_9234141f8e544a2030cff5784b055174717fe8cf.1920x1080.jpg?t=1795091468"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257492852,
+      "name": "Bermuda",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257492852/c4a36176f0d36e7e0966a12e5230e7bd082d4cff/movie_600x337.jpg?t=1793875644",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/552990/819537682/febc940002e10fce3cf963f12e87bc50b5a5ccc5/1793874390/dash_av1.mpd?t=1793875644",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/819537682/febc940002e10fce3cf963f12e87bc50b5a5ccc5/1793874390/dash_h264.mpd?t=1793875644",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/819537682/febc940002e10fce3cf963f12e87bc50b5a5ccc5/1793874390/hls_264_master.m3u8?t=1793875644",
+      "highlight": true
+    },
+    {
+      "id": 257452014,
+      "name": "Update 15.9: Blue Archive",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257452014/09a5bed5f1bcd26a9243d1bb2585afae5576ea8d/movie_600x337.jpg?t=1791451419",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/552990/207754182/8589214eda22cedb493c7bb771caf654f2274a08/1791450812/dash_av1.mpd?t=1791451419",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/207754182/8589214eda22cedb493c7bb771caf654f2274a08/1791450812/dash_h264.mpd?t=1791451419",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/207754182/8589214eda22cedb493c7bb771caf654f2274a08/1791450812/hls_264_master.m3u8?t=1791451419",
+      "highlight": true
+    },
+    {
+      "id": 257316807,
+      "name": "WoWS Gameplay Trailer №1",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257316807/78f265be7caa6a4ba34741ccc3a7d54be0a47597/movie_600x337.jpg?t=1775752558",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/552990/285120198/128b70755b799a6e888574c5b2f52a2b34d78f09/1775744694/dash_av1.mpd?t=1775752558",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/285120198/128b70755b799a6e888574c5b2f52a2b34d78f09/1775744694/dash_h264.mpd?t=1775752558",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/285120198/128b70755b799a6e888574c5b2f52a2b34d78f09/1775744694/hls_264_master.m3u8?t=1775752558",
+      "highlight": true
+    },
+    {
+      "id": 257136373,
+      "name": "WoWS Gameplay Trailer №2",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257136373/90072ae6a23b49367fe85e53487736722e929e54/movie_600x337.jpg?t=1775752565",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/552990/1598359736/d81275f1fbe53a68e429db4f9ebfd1d6011f7d77/1753365505/dash_av1.mpd?t=1775752565",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/1598359736/d81275f1fbe53a68e429db4f9ebfd1d6011f7d77/1753365505/dash_h264.mpd?t=1775752565",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/1598359736/d81275f1fbe53a68e429db4f9ebfd1d6011f7d77/1753365505/hls_264_master.m3u8?t=1775752565",
+      "highlight": true
+    },
+    {
+      "id": 257203933,
+      "name": "WoWS 10th Anniversary Trailer",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257203933/401e90eb5f740b8eb574a31c14c69ac8beb8c32d/movie_600x337.jpg?t=1763125614",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/552990/547112925/aa6cf1fb6908a9cd39aece3f05cd3f9c1ff1656c/1758543490/dash_av1.mpd?t=1763125614",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/547112925/aa6cf1fb6908a9cd39aece3f05cd3f9c1ff1656c/1758543490/dash_h264.mpd?t=1763125614",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/547112925/aa6cf1fb6908a9cd39aece3f05cd3f9c1ff1656c/1758543490/hls_264_master.m3u8?t=1763125614",
+      "highlight": false
+    },
+    {
+      "id": 257136899,
+      "name": "WoWS Gameplay Trailer №3",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257136899/76853b7b8033fa0a9fe7c8623af2afd3998bf4c5/movie_600x337.jpg?t=1775752581",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/552990/1906125870/88b8889f27ac91a33160b02b01d9059bdd4f095e/1750549909/dash_av1.mpd?t=1775752581",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/1906125870/88b8889f27ac91a33160b02b01d9059bdd4f095e/1750549909/dash_h264.mpd?t=1775752581",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/552990/1906125870/88b8889f27ac91a33160b02b01d9059bdd4f095e/1750549909/hls_264_master.m3u8?t=1775752581",
+      "highlight": false
+    }
+  ],
+  "recommendations": {
+    "total": 2039
+  },
+  "achievements": {
+    "total": 43,
+    "highlighted": [
+      {
+        "icon": "1b125fb11ac2b6b5cd73e6e8576158d6d5ab329d.jpg",
+        "localized_name": "战斗英雄",
+        "archived": 0,
+        "hidden": 0,
+        "name": "战斗英雄",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/1b125fb11ac2b6b5cd73e6e8576158d6d5ab329d.jpg"
+      },
+      {
+        "icon": "42e8be2767e201bcac6edb235ff19cd2cbdd9ca1.jpg",
+        "localized_name": "海洋传奇",
+        "archived": 0,
+        "hidden": 0,
+        "name": "海洋传奇",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/42e8be2767e201bcac6edb235ff19cd2cbdd9ca1.jpg"
+      },
+      {
+        "icon": "e594a0bb6b31ad6fa92e40be453fb4c6af88f418.jpg",
+        "localized_name": "海上克星",
+        "archived": 0,
+        "hidden": 0,
+        "name": "海上克星",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/e594a0bb6b31ad6fa92e40be453fb4c6af88f418.jpg"
+      },
+      {
+        "icon": "ab04425efda5d975baaa072b090453ceb6ae3f51.jpg",
+        "localized_name": "新兵",
+        "archived": 0,
+        "hidden": 0,
+        "name": "新兵",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/ab04425efda5d975baaa072b090453ceb6ae3f51.jpg"
+      },
+      {
+        "icon": "1a043f5cf1cb983fb46374294e676920de8fc386.jpg",
+        "localized_name": "战士",
+        "archived": 0,
+        "hidden": 0,
+        "name": "战士",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/1a043f5cf1cb983fb46374294e676920de8fc386.jpg"
+      },
+      {
+        "icon": "0a8a4b7d56c7bcc807b5fc6e47375f4c5794b6e2.jpg",
+        "localized_name": "老兵",
+        "archived": 0,
+        "hidden": 0,
+        "name": "老兵",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/0a8a4b7d56c7bcc807b5fc6e47375f4c5794b6e2.jpg"
+      },
+      {
+        "icon": "a6e14a123d7579b450904bd7dd9fc5a615a92189.jpg",
+        "localized_name": "初始资金",
+        "archived": 0,
+        "hidden": 0,
+        "name": "初始资金",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/a6e14a123d7579b450904bd7dd9fc5a615a92189.jpg"
+      },
+      {
+        "icon": "028d1c54513688d8d1abd6e8100680c29c2a99d4.jpg",
+        "localized_name": "中期盈利",
+        "archived": 0,
+        "hidden": 0,
+        "name": "中期盈利",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/028d1c54513688d8d1abd6e8100680c29c2a99d4.jpg"
+      },
+      {
+        "icon": "d9195e45aa26c036aa605f8d8de6839ee86abbc0.jpg",
+        "localized_name": "商业巨头",
+        "archived": 0,
+        "hidden": 0,
+        "name": "商业巨头",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/d9195e45aa26c036aa605f8d8de6839ee86abbc0.jpg"
+      },
+      {
+        "icon": "fc887aa4cf1e271abea8ab30aa4b1cc65fa9c9e9.jpg",
+        "localized_name": "海战：纵火",
+        "archived": 0,
+        "hidden": 0,
+        "name": "海战：纵火",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/552990/fc887aa4cf1e271abea8ab30aa4b1cc65fa9c9e9.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2017 年 11 月 15 日"
+  },
+  "support_info": {
+    "url": "https://wargaming.net/support/products/wows/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/552990?t=1795091468",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/8f8aecc425aa0033a4423c10c89ad0673b613212/page_bg_raw.jpg?t=1795091468",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "t",
+      "descriptors": "Violence\r\nSuggestive Themes",
+      "display_online_notice": "true",
+      "interactive_elements": "Users Interact, In-Game Purchases (Includes Random Items)"
+    },
+    "kgrb": {
+      "rating": "12",
+      "descriptors": "Sexy/Nudity",
+      "required_age": "12"
+    },
+    "usk": {
+      "rating": "12",
+      "rating_id": "40494/15"
+    },
+    "dejus": {
+      "rating": "10",
+      "descriptors": "Violência"
+    },
+    "pegi": {
+      "rating": "12",
+      "descriptors": "Sex\r\nIn-Game Purchases (Includes Random Items)"
+    },
+    "oflc": {
+      "rating": "m",
+      "descriptors": "Chance-based and in-game purchases, online interactivity and chat"
+    },
+    "csrr": {
+      "rating": "C15",
+      "descriptors": "Anti-Social Characteristics\r\nSex\r\n"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "12",
+      "required_age": "12",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Sexuelle Andeutungen\nGewalt"
+    }
+  }
+}

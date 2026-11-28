@@ -1,0 +1,33 @@
+{
+  "batch_id": "batch_20261124_regions",
+  "snapshot_date": "2026-11-24",
+  "regions": {
+    "HK": {
+      "source": "search",
+      "candidates": 50,
+      "region_sales_rows": 50
+    },
+    "GLOBAL": {
+      "source": "search",
+      "candidates": 50,
+      "region_sales_rows": 48
+    }
+  },
+  "failed_appdetails": [
+    {
+      "app_id": 4080220,
+      "region": "GLOBAL",
+      "error": "请求最终失败: https://store.steampowered.com/api/appdetails"
+    },
+    {
+      "app_id": 5185890,
+      "region": "GLOBAL",
+      "error": "请求最终失败: https://store.steampowered.com/api/appdetails"
+    }
+  ],
+  "failed_tags": [],
+  "failed_reviews": [],
+  "merge_existing": true,
+  "previous_game_rows": 50,
+  "previous_region_rows": 50
+}

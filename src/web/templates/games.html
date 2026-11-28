@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+{% block title %}游戏库 · Steam 游戏市场分析系统{% endblock %}
+{% block content %}
+<section class="page-head">
+    <div class="container">
+        <span class="eyebrow light">GAME LIBRARY</span>
+        <h1>游戏库</h1>
+        <p>按品类、关键词、币种和排序方式检索三地区入库游戏；卡片上的价格会标注 CNY、HKD 或 USD。</p>
+        <div class="head-meta">
+            <span class="head-chip"><strong>{{ total }}</strong> 款命中</span>
+            <span class="head-chip"><strong>{{ genre_options|length }}</strong> 个品类</span>
+            <span class="head-chip"><strong>{{ currency_options|length }}</strong> 种币种</span>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <form class="filter-bar reveal" method="get" action="{{ url_for('games') }}">
+        <div class="field grow">
+            <label for="q">游戏名称</label>
+            <input id="q" name="q" value="{{ keyword }}" placeholder="例如：极限竞速、双人成行、Steam Machine">
+        </div>
+        <div class="field">
+            <label for="genre">品类</label>
+            <select id="genre" name="genre">
+                <option value="">全部品类</option>
+                {% for item in genre_options %}
+                <option value="{{ item.genre_name }}" {% if item.genre_name == selected_genre %}selected{% endif %}>
+                    {{ item.genre_name }}（{{ item.game_count }}）
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="field">
+            <label for="currency">币种</label>
+            <select id="currency" name="currency">
+                <option value="">全部币种</option>
+                {% for item in currency_options %}
+                <option value="{{ item.currency }}" {% if item.currency == selected_currency %}selected{% endif %}>
+                    {{ item.currency }}（{{ item.game_count }}）
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="field">
+            <label for="sort">排序</label>
+            <select id="sort" name="sort">
+                <option value="rank" {% if sort_key == 'rank' %}selected{% endif %}>榜单排名</option>
+                <option value="price_asc" {% if sort_key == 'price_asc' %}selected{% endif %}>价格从低到高</option>
+                <option value="price_desc" {% if sort_key == 'price_desc' %}selected{% endif %}>价格从高到低</option>
+                <option value="discount" {% if sort_key == 'discount' %}selected{% endif %}>折扣力度</option>
+                <option value="popular" {% if sort_key == 'popular' %}selected{% endif %}>评论数量</option>
+                <option value="title" {% if sort_key == 'title' %}selected{% endif %}>名称</option>
+            </select>
+        </div>
+        <button class="btn primary" type="submit">筛选</button>
+        <a class="btn light" href="{{ url_for('games') }}">重置</a>
+    </form>
+
+    <div class="quick-chips">
+        <a class="quick-chip {% if not selected_genre %}active{% endif %}"
+           href="{{ url_for('games', q=keyword, currency=selected_currency, sort=sort_key) }}">全部品类</a>
+        {% for item in genre_options[:8] %}
+        <a class="quick-chip {% if item.genre_name == selected_genre %}active{% endif %}"
+           href="{{ url_for('games', genre=item.genre_name, currency=selected_currency, sort=sort_key) }}">
+            {{ item.genre_name }} <small>{{ item.game_count }}</small>
+        </a>
+        {% endfor %}
+    </div>
+
+    <div class="result-line">
+        <span>共 <strong>{{ total }}</strong> 款游戏 · 第 {{ page }} / {{ pages }} 页</span>
+        <span>{% if selected_currency %}币种 {{ selected_currency }}{% else %}价格按各自币种展示{% endif %}</span>
+    </div>
+
+    {% if games %}
+    <div class="game-grid">
+        {% for game in games %}
+        <a class="game-card reveal delay-{{ loop.index0 % 3 }}" href="{{ url_for('game_detail', game_id=game.game_id) }}"
+           style="--hue: {{ (190 + loop.index0 * 19) % 360 }};">
+            <div class="game-cover">
+                <span class="cover-rank">RANK {{ game.best_rank or '—' }}</span>
+                <span class="cover-initial">{{ game.title[:2]|upper }}</span>
+            </div>
+            <div class="game-card-body">
+                <div class="game-card-top">
+                    <span class="rank-chip {% if game.best_rank and game.best_rank <= 10 %}hot{% endif %}">
+                        #{{ game.best_rank if game.best_rank else '—' }}
+                    </span>
+                    <span class="discount-chip {% if not game.discount %}muted{% endif %}">
+                        {% if game.discount %}-{{ game.discount }}%{% else %}无折扣{% endif %}
+                    </span>
+                </div>
+                <h3>{{ game.title }}</h3>
+                <p class="game-genres">{{ game.genres or '未分类' }}</p>
+                <div class="game-card-bottom">
+                    <strong class="price {% if game.price|float == 0 %}free{% endif %}">{{ game.price|money(game.currency) }}</strong>
+                    <span class="muted">{{ game.review_count }} 条评价</span>
+                </div>
+                <div class="game-card-foot">
+                    <span>{{ game.developer_name or '未知开发商' }}</span>
+                    <span>{{ game.release_date or '—' }} · {{ game.currency }}</span>
+                </div>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">
+        <h3>没有匹配的游戏</h3>
+        <p>换一个关键词、币种或清除品类筛选后再试。</p>
+        <a class="btn primary" href="{{ url_for('games') }}">查看全部</a>
+    </div>
+    {% endif %}
+
+    {% if pages > 1 %}
+    <div class="pagination">
+        {% if page > 1 %}
+        <a class="page-btn" href="{{ url_for('games', q=keyword, genre=selected_genre, currency=selected_currency, sort=sort_key, page=page-1) }}">上一页</a>
+        {% endif %}
+        {% for p in range(1, pages + 1) %}
+        <a class="page-btn {% if p == page %}active{% endif %}"
+           href="{{ url_for('games', q=keyword, genre=selected_genre, currency=selected_currency, sort=sort_key, page=p) }}">{{ p }}</a>
+        {% endfor %}
+        {% if page < pages %}
+        <a class="page-btn" href="{{ url_for('games', q=keyword, genre=selected_genre, currency=selected_currency, sort=sort_key, page=page+1) }}">下一页</a>
+        {% endif %}
+    </div>
+    {% endif %}
+</section>
+{% endblock %}

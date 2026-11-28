@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+{% block title %}热销榜 · Steam 游戏市场分析系统{% endblock %}
+{% block content %}
+<section class="page-head ranking-hero">
+    <div class="container">
+        <span class="eyebrow light">REGIONAL RANKING</span>
+        <h1>区域热销榜</h1>
+        <p>同一套 fact_region_sales，三种币种口径。中国区、香港区与全球区各自按 rank_num 排序，价格不再混用人民币符号。</p>
+        <div class="head-meta">
+            <span class="head-chip">当前地区 <strong>{{ selected_region.region_name if selected_region else region_code }}</strong></span>
+            <span class="head-chip">币种 <strong>{{ selected_region.currency if selected_region else 'CNY' }}</strong></span>
+            <span class="head-chip">快照 <strong>{{ rows[0].stat_date if rows else '—' }}</strong></span>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <div class="region-switcher">
+        {% for region in region_options %}
+        <a class="region-tab {% if region.region_code == region_code %}active{% endif %}"
+           href="{{ url_for('rankings', region=region.region_code) }}">
+            <div class="region-tab-top">
+                <span class="region-code">{{ region.region_code }}</span>
+                <span class="region-currency">{{ region.currency }}</span>
+            </div>
+            <h2>{{ region.region_name }}</h2>
+            <small>{{ region.sale_count }} 条榜单事实</small>
+            <span class="region-arrow">→</span>
+        </a>
+        {% endfor %}
+    </div>
+
+    {% if rows %}
+    <div class="podium-grid">
+        {% for row in rows[:3] %}
+        <a class="podium-card rank-{{ loop.index }} reveal delay-{{ loop.index0 }}" href="{{ url_for('game_detail', game_id=row.game_id) }}">
+            <div class="podium-rank">#{{ row.rank_num }}</div>
+            <div class="podium-tag">
+                {% if loop.index == 1 %}CHAMPION{% elif loop.index == 2 %}RUNNER-UP{% else %}THIRD PLACE{% endif %}
+            </div>
+            <h2>{{ row.title }}</h2>
+            <div class="podium-meta">
+                <span>{{ row.price|money(row.currency) }}
+                    {% if row.discount %}<strong>-{{ row.discount }}%</strong>{% endif %}
+                </span>
+                <strong>{{ row.rank_change|default('—') }}</strong>
+            </div>
+            <span class="podium-arrow">↗</span>
+        </a>
+        {% endfor %}
+    </div>
+
+    <div class="ranking-layout">
+        <div class="panel ranking-panel reveal">
+            <div class="ranking-panel-head">
+                <h2>{{ selected_region.region_name }} TOP {{ rows|length }}</h2>
+                <span class="muted">价格单位：{{ selected_region.currency }} · 悬停行可查看明细</span>
+            </div>
+            <div class="table-wrap">
+                <table class="ranking-table">
+                    <thead>
+                    <tr>
+                        <th>排名</th>
+                        <th>游戏</th>
+                        <th>价格</th>
+                        <th>折扣</th>
+                        <th>榜位强度</th>
+                        <th>变化</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    {% for row in rows[3:] %}
+                    {% set heat = row.heat_value if row.heat_value else (100 - row.rank_num * 1.7) %}
+                    <tr>
+                        <td><span class="rank-index">{{ row.rank_num }}</span></td>
+                        <td><a class="table-link" href="{{ url_for('game_detail', game_id=row.game_id) }}">{{ row.title }}</a></td>
+                        <td><span class="money {% if row.price|float == 0 %}free{% endif %}">{{ row.price|money(row.currency) }}</span></td>
+                        <td>{% if row.discount %}<span class="discount-text">-{{ row.discount }}%</span>{% else %}<span class="muted">—</span>{% endif %}</td>
+                        <td>
+                            <div class="heat-cell">
+                                <div class="heat-track"><div class="heat-fill" style="width: {{ heat|round(0) }}%"></div></div>
+                                <span class="heat-num">{{ heat|round(0) }}</span>
+                            </div>
+                        </td>
+                        <td>
+                            {% if row.rank_change and row.rank_change > 0 %}
+                            <span class="rank-change up">▲ {{ row.rank_change }}</span>
+                            {% elif row.rank_change and row.rank_change < 0 %}
+                            <span class="rank-change down">▼ {{ row.rank_change|abs }}</span>
+                            {% else %}
+                            <span class="rank-change">—</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <aside class="panel insight-panel reveal delay-1">
+            <h2>地区洞察</h2>
+            <div class="insight-metrics">
+                <div class="insight-metric"><span>榜单记录</span><strong>{{ region_summary.total or 0 }}</strong></div>
+                <div class="insight-metric"><span>免费游戏</span><strong>{{ region_summary.free_count or 0 }}</strong></div>
+                <div class="insight-metric"><span>有折扣</span><strong>{{ region_summary.discounted_count or 0 }}</strong></div>
+                <div class="insight-metric"><span>平均折扣</span><strong>{{ region_summary.avg_discount or 0 }}%</strong></div>
+            </div>
+            <div class="insight-metric" style="margin-bottom: 14px;">
+                <span>平均榜单价格</span>
+                <strong>{{ region_summary.avg_price|money(selected_region.currency) }}</strong>
+            </div>
+
+            <div class="insight-sub">品类覆盖</div>
+            {% set genre_max = region_genres[0].game_count if region_genres else 1 %}
+            {% for genre in region_genres %}
+            <div class="insight-bar-row">
+                <div class="insight-bar-label"><span>{{ genre.genre_name }}</span><strong>{{ genre.game_count }}</strong></div>
+                <div class="insight-bar-track"><div class="insight-bar-fill" style="width: {{ (genre.game_count / genre_max * 100)|round(1) }}%"></div></div>
+            </div>
+            {% endfor %}
+
+            <div class="insight-sub">发行商集中度</div>
+            <div class="publisher-list">
+                {% for item in region_publishers %}
+                <div class="publisher-item"><span>{{ item.publisher_name }}</span><strong>{{ item.game_count }}</strong></div>
+                {% else %}
+                <p class="muted">暂无发行商数据。</p>
+                {% endfor %}
+            </div>
+
+            <div class="region-note">
+                <strong>{{ region_note[0] }}</strong><br>
+                {{ region_note[1] }}
+            </div>
+            <a class="btn light full" style="margin-top: 14px;" href="{{ url_for('analysis') }}#regionBlock">在图表中对比三地区</a>
+        </aside>
+    </div>
+    {% else %}
+    <div class="empty-state">
+        <h3>该地区暂无榜单数据</h3>
+        <p>可以切换到中国区查看已有快照，或先运行地区采集脚本。</p>
+        <a class="btn primary" href="{{ url_for('rankings', region='CN') }}">查看中国区</a>
+    </div>
+    {% endif %}
+</section>
+{% endblock %}

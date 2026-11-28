@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+{% block title %}{{ game.title }} · Steam 游戏市场分析系统{% endblock %}
+{% block content %}
+<section class="detail-hero">
+    <div class="container detail-grid">
+        <div>
+            <span class="eyebrow light">GAME DETAIL · {{ game.currency }}</span>
+            <h1>{{ game.title }}</h1>
+            <p class="detail-sub">
+                {{ game.developer_name or '未知开发商' }} · {{ game.publisher_name or '未知发行商' }} ·
+                发行日期 {{ game.release_date or '—' }} · App ID {{ game.app_id }}
+            </p>
+            <div class="detail-badges">
+                {% for genre in genres %}<span class="badge">{{ genre.genre_name }}</span>{% endfor %}
+                {% if game.type %}<span class="badge muted">{{ game.type }}</span>{% endif %}
+                <span class="badge muted">{{ game.platforms or '平台未知' }}</span>
+            </div>
+        </div>
+        <div class="detail-price-box">
+            <span class="price-label">当前入库价格 · {{ game.currency }}</span>
+            <strong class="detail-price">{{ game.price|money(game.currency) }}</strong>
+            {% if game.discount %}
+            <span class="discount-large">-{{ game.discount }}%</span>
+            {% else %}
+            <span class="muted">暂无折扣</span>
+            {% endif %}
+            <div class="detail-price-meta">
+                <span>评论总数 {{ game.review_count }}</span>
+                <span>Metascore {{ game.metascore or '—' }}</span>
+                <span>标签 {{ tags|length }} 个</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container section detail-main">
+    <div class="detail-content">
+        <div class="panel reveal">
+            <h2>游戏简介</h2>
+            <p class="description">{{ game.short_description or '暂无简介。' }}</p>
+            <div class="meta-grid">
+                <div><span>App ID</span><strong>{{ game.app_id }}</strong></div>
+                <div><span>平台</span><strong>{{ game.platforms or '—' }}</strong></div>
+                <div><span>品类数</span><strong>{{ genres|length }}</strong></div>
+                <div><span>标签数</span><strong>{{ tags|length }}</strong></div>
+            </div>
+        </div>
+
+        <div class="panel reveal delay-1">
+            <div class="section-head compact">
+                <h2>玩家标签</h2>
+                <span class="muted">来自商店页 / categories 兜底</span>
+            </div>
+            {% if tags %}
+            <div class="tag-cloud">
+                {% for tag in tags %}<span class="tag">{{ tag.tag_name }}</span>{% endfor %}
+            </div>
+            {% else %}
+            <p class="muted">暂无标签数据。</p>
+            {% endif %}
+        </div>
+
+        <div class="panel reveal delay-2">
+            <div class="section-head compact">
+                <h2>榜单表现</h2>
+                <span class="muted">按地区排名 · 价格按地区币种</span>
+            </div>
+            {% if sales %}
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead><tr><th>地区</th><th>排名</th><th>价格</th><th>折扣</th><th>热度值</th><th>排名变化</th><th>快照日期</th></tr></thead>
+                    <tbody>
+                    {% for row in sales %}
+                    <tr>
+                        <td>{{ row.region_name }} <span class="muted">{{ row.currency }}</span></td>
+                        <td><span class="rank-chip {% if row.rank_num <= 3 %}hot{% endif %}">#{{ row.rank_num }}</span></td>
+                        <td><span class="money {% if row.price|float == 0 %}free{% endif %}">{{ row.price|money(row.currency) }}</span></td>
+                        <td>{% if row.discount %}<span class="discount-text">-{{ row.discount }}%</span>{% else %}<span class="muted">—</span>{% endif %}</td>
+                        <td>{{ row.heat_value or '—' }}</td>
+                        <td>{% if row.rank_change %}{{ row.rank_change }}{% else %}<span class="muted">—</span>{% endif %}</td>
+                        <td>{{ row.stat_date }}</td>
+                    </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <p class="muted">暂无榜单记录。</p>
+            {% endif %}
+        </div>
+
+        <div class="panel reveal">
+            <div class="section-head compact">
+                <h2>抽样评论</h2>
+                {% if review_summary.total %}
+                <span class="muted">好评率 {{ '%.1f'|format(review_summary.positive_rate * 100) }}% · {{ review_summary.total }} 条</span>
+                {% endif %}
+            </div>
+            {% if review_summary.total %}
+            <div class="review-summary">
+                <div><span>好评</span><strong>{{ review_summary.positive }}</strong></div>
+                <div><span>差评</span><strong>{{ review_summary.total - review_summary.positive }}</strong></div>
+                <div><span>平均游戏时长</span><strong>{{ review_summary.avg_playtime or 0 }} 分钟</strong></div>
+                <div><span>评论时间</span><strong>{{ review_summary.first_date }} ~ {{ review_summary.last_date }}</strong></div>
+            </div>
+            <div class="review-list">
+                {% for review in reviews %}
+                <article class="review-item">
+                    <div class="review-head">
+                        <span class="sentiment {% if review.voted_up %}positive{% else %}negative{% endif %}">
+                            {% if review.voted_up %}推荐{% else %}不推荐{% endif %}
+                        </span>
+                        <span class="muted">{{ review.language }} · {{ review.playtime }} 分钟 · {{ review.review_date or '—' }}</span>
+                        <span class="muted">有用 {{ review.votes_up }}</span>
+                    </div>
+                    <p>{{ review.review_text or '（无正文）' }}</p>
+                </article>
+                {% endfor %}
+            </div>
+            {% else %}
+            <p class="muted">该游戏暂无抽样评论。评论模块仅对部分游戏做了低频采样，用于演示情感分析流程。</p>
+            {% endif %}
+        </div>
+    </div>
+
+    <aside class="detail-aside">
+        <div class="panel sticky-panel reveal delay-1">
+            <h2>快速操作</h2>
+            <a class="btn primary full" href="{{ url_for('recommend', genre=genres[0].genre_name if genres else '') }}">找相似游戏</a>
+            <a class="btn light full" href="{{ url_for('rankings', region=sales[0].region_code if sales else 'CN') }}">查看地区榜单</a>
+            <a class="btn light full" href="{{ game.source_url or '#' }}" target="_blank" rel="noopener">打开 Steam 商店</a>
+            <p class="muted" style="margin: 12px 0 0;">入库价格使用 {{ game.currency }}；不同地区榜单价格以事实表为准，不做汇率换算。</p>
+        </div>
+        <div class="panel reveal delay-2">
+            <h2>同品类推荐</h2>
+            {% if similar %}
+            <div class="mini-list">
+                {% for item in similar %}
+                <a class="mini-item" href="{{ url_for('game_detail', game_id=item.game_id) }}">
+                    <span class="mini-rank">#{{ item.best_rank or '—' }}</span>
+                    <span class="mini-title">{{ item.title }}</span>
+                    <span class="mini-price">{{ item.price|money(item.currency) }}</span>
+                </a>
+                {% endfor %}
+            </div>
+            {% else %}
+            <p class="muted">暂无同品类候选。</p>
+            {% endif %}
+        </div>
+    </aside>
+</section>
+{% endblock %}

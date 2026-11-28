@@ -1,0 +1,354 @@
+{
+  "type": "game",
+  "name": "The Sims™ 4",
+  "steam_appid": 1222670,
+  "required_age": 0,
+  "is_free": true,
+  "dlc": [
+    1458154,
+    4766050,
+    4766040,
+    4717310,
+    4429510,
+    4429520,
+    3548690,
+    3986850,
+    3765180,
+    1235721,
+    2815290,
+    3548850,
+    1235733,
+    1235734,
+    3765190,
+    3765200,
+    3985830,
+    3602410,
+    3602110,
+    3765160,
+    3765170,
+    3602420,
+    3702300,
+    3702310,
+    3199780,
+    3199990,
+    3200000,
+    3200010,
+    3415990,
+    3415980,
+    2815310,
+    3199820,
+    3199810,
+    3197120,
+    2815450,
+    2815440,
+    3197140,
+    3197130,
+    2815430,
+    2815420,
+    2815270,
+    2782870,
+    2782860,
+    2738340,
+    2738350,
+    2727400,
+    2727380,
+    2727370,
+    2140610,
+    2304400,
+    2397791,
+    2397790,
+    1990600,
+    2278351,
+    2278350,
+    2167331,
+    2167330,
+    1904392,
+    2061330,
+    2061331,
+    1932743,
+    1932742,
+    1932740,
+    1816550,
+    1235731,
+    1235743,
+    1458150,
+    1235746,
+    1235720,
+    1235722,
+    1235730,
+    1235732,
+    1458151,
+    1235766,
+    1368571,
+    1235745,
+    1621474,
+    1368572,
+    1621471,
+    1621470,
+    1301020,
+    1904391,
+    1776780,
+    1904390,
+    1621476,
+    1621475,
+    1621473,
+    1458152,
+    1561770,
+    1458155,
+    1458153,
+    1301021,
+    1235740,
+    1235741,
+    1235742,
+    1235744,
+    1235747,
+    1235750,
+    1235751,
+    1235752,
+    1235753,
+    1235754,
+    1235755,
+    1235756,
+    1235757,
+    1235758,
+    1235759,
+    1235760,
+    1235761,
+    1235762,
+    1235763,
+    1235765,
+    1235767,
+    1932741,
+    1990600
+  ],
+  "detailed_description": "<h1>《The Sims》现已加入 Discord！</h1><p></p><br><h1>关于游戏</h1>释放您的想象力，创造一个独特的模拟市民世界，秀出您的独特风格。免费下载游戏，并自定义模拟市民及其住家的每个细节，还有更多内容。选定模拟市民的外观、行为和衣着，并决定他们将如何度过每一天。为每个家庭设计和建造超棒的家，并用您最喜爱的家具和装饰进行装扮。前往不同社区，结识其他模拟市民，了解他们的生活。发掘环境独特的美丽地点，踏上随心的冒险之旅。管理模拟市民日常生活的起起落落，看看将您现实生活中的场景演绎出来会发生什么。在发展人际关系、追求职业目标和人生抱负过程中，用自己的方式讲述自己的故事，沉浸在这个非凡卓越的游戏里，体验其中的无尽可能。<br><br><strong>免费下载</strong> — 《The Sims™ 4》主游戏可免费下载。您有多到用不完的选项，可用于建造家园、打扮模拟市民和自定义他们的个性。创作他们的人生故事，探索充满活力的世界，发掘更多活出自我的方式。<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/5dc12edc46e061d1cd0711413a1a3ad5.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/5dc12edc46e061d1cd0711413a1a3ad5.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/5dc12edc46e061d1cd0711413a1a3ad5.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/0b59ec42f6f78f6edd77ca85c4d64463.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/0b59ec42f6f78f6edd77ca85c4d64463.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/0b59ec42f6f78f6edd77ca85c4d64463.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/f085b7e7088c0992e873acd16a6043aa.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/f085b7e7088c0992e873acd16a6043aa.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/f085b7e7088c0992e873acd16a6043aa.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/6cf507ce28bd2dd3e898edb494ea3279.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/6cf507ce28bd2dd3e898edb494ea3279.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/6cf507ce28bd2dd3e898edb494ea3279.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/c73dfbd300abfdbfd3b68ef33cbbd2dd.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/c73dfbd300abfdbfd3b68ef33cbbd2dd.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/c73dfbd300abfdbfd3b68ef33cbbd2dd.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><br><strong>通过 EA Play 获取更多内容</strong> — EA Play 会员可以通过《The Sims 4 来去上班》资料片拓展他们职业生涯可能性。",
+  "about_the_game": "释放您的想象力，创造一个独特的模拟市民世界，秀出您的独特风格。免费下载游戏，并自定义模拟市民及其住家的每个细节，还有更多内容。选定模拟市民的外观、行为和衣着，并决定他们将如何度过每一天。为每个家庭设计和建造超棒的家，并用您最喜爱的家具和装饰进行装扮。前往不同社区，结识其他模拟市民，了解他们的生活。发掘环境独特的美丽地点，踏上随心的冒险之旅。管理模拟市民日常生活的起起落落，看看将您现实生活中的场景演绎出来会发生什么。在发展人际关系、追求职业目标和人生抱负过程中，用自己的方式讲述自己的故事，沉浸在这个非凡卓越的游戏里，体验其中的无尽可能。<br><br><strong>免费下载</strong> — 《The Sims™ 4》主游戏可免费下载。您有多到用不完的选项，可用于建造家园、打扮模拟市民和自定义他们的个性。创作他们的人生故事，探索充满活力的世界，发掘更多活出自我的方式。<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/5dc12edc46e061d1cd0711413a1a3ad5.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/5dc12edc46e061d1cd0711413a1a3ad5.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/5dc12edc46e061d1cd0711413a1a3ad5.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/0b59ec42f6f78f6edd77ca85c4d64463.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/0b59ec42f6f78f6edd77ca85c4d64463.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/0b59ec42f6f78f6edd77ca85c4d64463.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/f085b7e7088c0992e873acd16a6043aa.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/f085b7e7088c0992e873acd16a6043aa.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/f085b7e7088c0992e873acd16a6043aa.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/6cf507ce28bd2dd3e898edb494ea3279.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/6cf507ce28bd2dd3e898edb494ea3279.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/6cf507ce28bd2dd3e898edb494ea3279.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/c73dfbd300abfdbfd3b68ef33cbbd2dd.poster.avif?t=1793293287\" width=610 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/c73dfbd300abfdbfd3b68ef33cbbd2dd.webm?t=1793293287\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/extras/c73dfbd300abfdbfd3b68ef33cbbd2dd.mp4?t=1793293287\" type=\"video/mp4\"></video></span><br><br><strong>通过 EA Play 获取更多内容</strong> — EA Play 会员可以通过《The Sims 4 来去上班》资料片拓展他们职业生涯可能性。",
+  "short_description": "在一个无拘无束的虚拟世界中，享受创造和控制人生的奇妙力量。 得到力量和自由，享受快乐，游戏人生！",
+  "supported_languages": "英语, 法语, 意大利语, 德语, 西班牙语 - 西班牙, 捷克语, 丹麦语, 荷兰语, 日语, 挪威语, 波兰语, 葡萄牙语 - 巴西, 俄语, 瑞典语, 芬兰语, 繁体中文, 简体中文, 韩语",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1793293287",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_231x87.jpg?t=1793293287",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_184x69.jpg?t=1793293287",
+  "website": "https://www.ea.com/games/the-sims/the-sims-4",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> 需要 64 位。Windows 10<br></li><li><strong>处理器:</strong> 3.3 GHz Intel Core i3-3220（2 核、4 线程）、AMD Ryzen 3 1200 3.1 GHz （4 核）或更高版本<br></li><li><strong>内存:</strong> 4 GB RAM<br></li><li><strong>显卡:</strong> 128 MB 显存且支持 Pixel Shader 3.0。支持的显卡：NVIDIA GeForce 6600 或更高版本，ATI Radeon X1300 或更高版本，Intel GMA X4500 或更高版本<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 26 GB 可用空间</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统:</strong> 64 位 Windows 10<br></li><li><strong>处理器:</strong> Intel core i5（4 核），AMD Ryzen 5 或更高版本<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> 1 GB 显存、NVIDIA GTX 650、AMD Radeon HD 7750 或更高版本<br></li><li><strong>DirectX 版本:</strong> 11<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 51 GB 可用空间</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "需要拥有互联网连接、EA账户、Steam 账户、接受 EA用户协议 (terms.ea.com/sc)、下载并安装 EA客户端软件 (origin.com/download) 或 EA app (ea.com/ea-app)，才能进行游戏。使用 EA 的服务须遵守 EA保密和Cookie协议。您同意将在您使用 EA 服务时收集到的个人数据传输至美国，如保密和Cookie协议中进行的深入阐述。您必须将 EA账户与 Steam 账户绑定，才能进行游戏；EA 将与 Steam 共享您的账户 ID 和个人游戏记录，以验证您的购买和/或退款申请。仅限使用一个 EA账户和一个 Steam 账户访问软件内容，购买后不可转让。您可能需要年满 13 或 16 周岁，才能注册 EA账户（年龄限制可能会有所不同，详情请参见 o.ea.com/ea/child-access）。某些内容可能需要进行游戏才能解锁。可能会自动下载内容更新，这需要额外储存空间并会产生宽带使用费用。EA可能会适时免费提供特定增量内容和/或更新。EA可在于www.ea.com/service-updates 发布通知30日后停止在线功能。<br />\r\n<br />\r\nEA用户协议：德国居民请访问 terms.ea.com/de；所有其他地区居民请访问 terms.ea.com/sc。<br />\r\nEA保密和Cookie协议：德国居民请访问 privacy.ea.com/de；所有其他地区居民请访问 privacy.ea.com/sc。<br />\r\n<br />\r\n这款游戏包括自愿的游戏内虚拟货币购买，虚拟货币可用于获取虚拟游戏内物品。",
+  "drm_notice": "EA online activation and EA app software installation and background use required.",
+  "ext_user_account_notice": "EA Account （支持与 Steam 帐户关联）",
+  "developers": [
+    "Maxis"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "packages": [
+    759410
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 The Sims™ 4",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 759410,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "The Sims 4 + Get To Work - EA Play - 免费",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": true,
+          "price_in_cents_with_discount": 0
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 29,
+      "description": "Steam 集换式卡牌"
+    },
+    {
+      "id": 35,
+      "description": "应用内购买"
+    },
+    {
+      "id": 76,
+      "description": "可以仅用鼠标"
+    },
+    {
+      "id": 74,
+      "description": "无需应对快速反应事件"
+    },
+    {
+      "id": 79,
+      "description": "随时保存"
+    },
+    {
+      "id": 69,
+      "description": "立体声"
+    },
+    {
+      "id": 70,
+      "description": "环绕声"
+    },
+    {
+      "id": 42,
+      "description": "在平板上远程畅玩"
+    }
+  ],
+  "genres": [
+    {
+      "id": "25",
+      "description": "冒险"
+    },
+    {
+      "id": "4",
+      "description": "休闲"
+    },
+    {
+      "id": "28",
+      "description": "模拟"
+    },
+    {
+      "id": "37",
+      "description": "免费开玩"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_537683e5e29c2d6d02c64aa7321dcb26166f7d82.600x338.jpg?t=1793293287",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_537683e5e29c2d6d02c64aa7321dcb26166f7d82.1920x1080.jpg?t=1793293287"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_2fc938d99a1e87893852cb2d2113478190607941.600x338.jpg?t=1793293287",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_2fc938d99a1e87893852cb2d2113478190607941.1920x1080.jpg?t=1793293287"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_b447d6436d2d00cd5e7c170e509b2246dfc879e8.600x338.jpg?t=1793293287",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_b447d6436d2d00cd5e7c170e509b2246dfc879e8.1920x1080.jpg?t=1793293287"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_e1f0ce3ca2c9a538e382cc8b040944fe05af4bb2.600x338.jpg?t=1793293287",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_e1f0ce3ca2c9a538e382cc8b040944fe05af4bb2.1920x1080.jpg?t=1793293287"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_7d9baea1aedeeb41cb197a9e45a30f0b91b4baf9.600x338.jpg?t=1793293287",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_7d9baea1aedeeb41cb197a9e45a30f0b91b4baf9.1920x1080.jpg?t=1793293287"
+    }
+  ],
+  "movies": [
+    {
+      "id": 256911304,
+      "name": "Trailer refresh",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256911304/movie.293x165.jpg?t=1666105085",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1222670/505594/b1b46cf5154636489657aa8e6323e4524b55a510/1750644574/dash_av1.mpd?t=1666105085",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1222670/505594/b1b46cf5154636489657aa8e6323e4524b55a510/1750644574/dash_h264.mpd?t=1666105085",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1222670/505594/b1b46cf5154636489657aa8e6323e4524b55a510/1750644574/hls_264_master.m3u8?t=1666105085",
+      "highlight": true
+    },
+    {
+      "id": 256790450,
+      "name": "Sims 4 Trailer 1",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256790450/movie.293x165.jpg?t=1659687437",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1222670/294289/a8ece42472daa4173fcc366390e5d04fbe34179e/1750644503/dash_av1.mpd?t=1659687437",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1222670/294289/a8ece42472daa4173fcc366390e5d04fbe34179e/1750644503/dash_h264.mpd?t=1659687437",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1222670/294289/a8ece42472daa4173fcc366390e5d04fbe34179e/1750644503/hls_264_master.m3u8?t=1659687437",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 83437
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2020 年 6 月 18 日"
+  },
+  "support_info": {
+    "url": "https://help.ea.com/",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1222670?t=1793293287",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/page_bg_raw.jpg?t=1793293287",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "t",
+      "descriptors": "Violence\r\nSexual Themes\r\nCrude Humor",
+      "interactive_elements": "Users Interact\r\nIn-Game Purchases"
+    },
+    "pegi": {
+      "rating": "12",
+      "descriptors": "Sex\r\nViolence"
+    },
+    "usk": {
+      "rating": "6"
+    },
+    "oflc": {
+      "rating": "m",
+      "descriptors": "Violence and sexual references"
+    },
+    "nzoflc": {
+      "rating": "m",
+      "descriptors": "Violence and sexual references"
+    },
+    "dejus": {
+      "rating": "12",
+      "descriptors": "Conteúdo Sexual"
+    },
+    "fpb": {
+      "rating": "13",
+      "descriptors": "H N S V"
+    },
+    "csrr": {
+      "rating": "C15"
+    },
+    "crl": {
+      "rating": "18"
+    },
+    "kgrb": {
+      "rating": "15"
+    },
+    "mda": {
+      "rating": "AA16"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "16",
+      "required_age": "16",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": "Sexuelle Inhalte\nFantasy-Gewalt"
+    }
+  }
+}

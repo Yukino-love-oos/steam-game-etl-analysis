@@ -1,0 +1,383 @@
+{
+  "type": "game",
+  "name": "命运2",
+  "steam_appid": 1085660,
+  "required_age": 0,
+  "is_free": true,
+  "dlc": [
+    3186540,
+    3186490,
+    2336880,
+    1945340,
+    1656330,
+    1656370,
+    1314563,
+    1090200,
+    1090150,
+    1745440,
+    1569630,
+    4562000
+  ],
+  "detailed_description": "<p class=\"bb_paragraph\" >在《命运2》中探索太阳系的奥秘，体验精彩刺激的第一人称射击战斗。解锁强大的元素技能并收集独特的装备来个性化你的外观和游戏风格。独自或与其他朋友一起深入命运2的影片故事，挑战任务，体验各类PvP模式。今天免费下载，在星空中书写你的传奇。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>引人入胜的故事</strong></p><p class=\"bb_paragraph\" >你是一名在太阳系中保护人类圣城的守护者。守望星空与暗影正面相抗。你的传说现在开始。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>守护者职业</strong></p><p class=\"bb_paragraph\" >从重装的泰坦、神秘的术士和灵动的猎人中选择。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>泰坦</strong></p><p class=\"bb_paragraph\" >训练有素，傲然群立，泰坦既能激进攻击，又可坚守阵地。点燃你巨锤上的火焰，若闪电划过天空，正面冲击你的敌人。你的队伍将在你的坚强屏障后傲然挺立。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>术士</strong></p><p class=\"bb_paragraph\" >术士将宇宙奥秘化作自己的武器，保护自己，毁灭敌人。让战场上降下毁灭之雨，眨眼间清除成群敌人。你的同伴将会知道光能真正的力量。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>猎人</strong></p><p class=\"bb_paragraph\" >灵活且勇猛，猎人行动敏捷，枪法如神。舞动你的金枪，在敌人中如旋风闪过，或是在阴影中给予敌人致命一击。找到敌人，瞄准，然后在战斗开始之前就结束一切。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>合作或竞技类多人游戏</strong></p><p class=\"bb_paragraph\" >在多样的PvE和PvP游戏模式中和你的朋友与其他守护者一起合作或竞争</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>合作类多人游戏</strong></p><p class=\"bb_paragraph\" >充满稀有强力奖励的合作探险。利用任务、分支任务和巡逻来体验故事情节。集结一支小型火力战队，在打击的最后获取宝箱中的奖励。或是在数小时的突袭推进中检验你的火力战队的技术——这对于任何火力战队都是终极的考验。你的传奇如何发展，由你决定。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>竞技类多人游戏</strong></p><p class=\"bb_paragraph\" >在无限制交战、团队竞技场和PvE/PvP混合竞赛中与其他玩家正面相抗。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>异域武器和护甲</strong></p><p class=\"bb_paragraph\" >上千种武器，百万种选择。发掘全新的装备搭配并决定你自己的个人风格。完美军械库的狩猎现在开始。</p>",
+  "about_the_game": "<p class=\"bb_paragraph\" >在《命运2》中探索太阳系的奥秘，体验精彩刺激的第一人称射击战斗。解锁强大的元素技能并收集独特的装备来个性化你的外观和游戏风格。独自或与其他朋友一起深入命运2的影片故事，挑战任务，体验各类PvP模式。今天免费下载，在星空中书写你的传奇。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>引人入胜的故事</strong></p><p class=\"bb_paragraph\" >你是一名在太阳系中保护人类圣城的守护者。守望星空与暗影正面相抗。你的传说现在开始。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>守护者职业</strong></p><p class=\"bb_paragraph\" >从重装的泰坦、神秘的术士和灵动的猎人中选择。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>泰坦</strong></p><p class=\"bb_paragraph\" >训练有素，傲然群立，泰坦既能激进攻击，又可坚守阵地。点燃你巨锤上的火焰，若闪电划过天空，正面冲击你的敌人。你的队伍将在你的坚强屏障后傲然挺立。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>术士</strong></p><p class=\"bb_paragraph\" >术士将宇宙奥秘化作自己的武器，保护自己，毁灭敌人。让战场上降下毁灭之雨，眨眼间清除成群敌人。你的同伴将会知道光能真正的力量。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>猎人</strong></p><p class=\"bb_paragraph\" >灵活且勇猛，猎人行动敏捷，枪法如神。舞动你的金枪，在敌人中如旋风闪过，或是在阴影中给予敌人致命一击。找到敌人，瞄准，然后在战斗开始之前就结束一切。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>合作或竞技类多人游戏</strong></p><p class=\"bb_paragraph\" >在多样的PvE和PvP游戏模式中和你的朋友与其他守护者一起合作或竞争</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>合作类多人游戏</strong></p><p class=\"bb_paragraph\" >充满稀有强力奖励的合作探险。利用任务、分支任务和巡逻来体验故事情节。集结一支小型火力战队，在打击的最后获取宝箱中的奖励。或是在数小时的突袭推进中检验你的火力战队的技术——这对于任何火力战队都是终极的考验。你的传奇如何发展，由你决定。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>竞技类多人游戏</strong></p><p class=\"bb_paragraph\" >在无限制交战、团队竞技场和PvE/PvP混合竞赛中与其他玩家正面相抗。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>异域武器和护甲</strong></p><p class=\"bb_paragraph\" >上千种武器，百万种选择。发掘全新的装备搭配并决定你自己的个人风格。完美军械库的狩猎现在开始。</p>",
+  "short_description": "在《命运2》中探索太阳系的奥秘，体验精彩刺激的第一人称射击战斗。在剧情任务、合作和PvP模式中解锁强大能力并收集独特装备。",
+  "supported_languages": "英语<strong>*</strong>, 法语<strong>*</strong>, 意大利语<strong>*</strong>, 德语<strong>*</strong>, 西班牙语 - 西班牙<strong>*</strong>, 日语<strong>*</strong>, 韩语<strong>*</strong>, 波兰语<strong>*</strong>, 葡萄牙语 - 巴西<strong>*</strong>, 俄语<strong>*</strong>, 简体中文<strong>*</strong>, 西班牙语 - 拉丁美洲<strong>*</strong>, 繁体中文<br><strong>*</strong>具有完全音频支持的语言",
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889",
+  "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/953a00adc58cc0758102a5026dda6f2a76a5a6a1/capsule_231x87.jpg?t=1781815889",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/953a00adc58cc0758102a5026dda6f2a76a5a6a1/capsule_184x69.jpg?t=1781815889",
+  "website": "https://www.bungie.net/",
+  "pc_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统 *:</strong> Windows® 7 / Windows® 8.1 / Windows® 10 64-bit (latest Service Pack)<br></li><li><strong>处理器:</strong> Intel® Core™ i3 3250 3.5 GHz or Intel Pentium G4560 3.5 GHz / AMD FX-4350 4.2 GHz<br></li><li><strong>内存:</strong> 6 GB RAM<br></li><li><strong>显卡:</strong> NVIDIA® GeForce® GTX 660 2GB or GTX 1050 2GB / AMD Radeon HD 7850 2GB<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 105 GB 可用空间<br></li><li><strong>附注事项:</strong> 在特定区域使用网络加速器或许能带来更好的游戏体验</li></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"><li>需要 64 位处理器和操作系统<br></li><li><strong>操作系统 *:</strong> System Windows® 7 / Windows® 8.1 / Windows® 10 64-bit (latest Service Pack)<br></li><li><strong>处理器:</strong> Processor Intel® Core™ i5 2400 3.4 GHz or i5 7400 3.5 GHz / AMD Ryzen R5 1600X 3.6 GHz<br></li><li><strong>内存:</strong> 8 GB RAM<br></li><li><strong>显卡:</strong> Video NVIDIA® GeForce® GTX 970 4GB or GTX 1060 6GB / AMD R9 390 8GB Memory 8 GB RAM<br></li><li><strong>网络:</strong> 宽带互联网连接<br></li><li><strong>存储空间:</strong> 需要 105 GB 可用空间<br></li><li><strong>附注事项:</strong> 在特定区域使用网络加速器或许能带来更好的游戏体验</li></ul>"
+  },
+  "mac_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "linux_requirements": {
+    "minimum": "<strong>最低配置:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>推荐配置:</strong><br><ul class=\"bb_ul\"></ul>"
+  },
+  "legal_notice": "预计需至少占用105GB的硬盘存储空间（截至2020年11月11日）。储存空间需求可能会有所增加。2020年11月11日后，请在购买前查看当前最新需求：www.destinythegame.com/size-requirements。相关设置、功能和更新都可能需要额外空间，包括下载继续进行游戏所需的更新等。游戏需要连接宽带网络，相应费用需由用户自行承担。在线内容和功能可能需要额外收费。<br />\r\n<br />\r\n命运2可能包含闪光效果和图片，导致小部分对此敏感的人产生不良反应。<br />\r\n <br />\r\n使用本软件即表示您接受《命运》软件许可协议，详情参见：www.bungie.net/sla。Bungie有权随时修改或终止在线服务，而不另行通知。<br />\r\n <br />\r\n© 2026 Bungie, Inc.。版权所有。《命运》、《命运》标志、Bungie和Bungie标志均属Bungie, Inc.商标。",
+  "developers": [
+    "Bungie"
+  ],
+  "publishers": [
+    "Bungie"
+  ],
+  "packages": [
+    400554
+  ],
+  "package_groups": [
+    {
+      "name": "default",
+      "title": "购买 命运2",
+      "description": "",
+      "selection_text": "选择一个购买选项",
+      "save_text": "",
+      "display_type": 0,
+      "is_recurring_subscription": "false",
+      "subs": [
+        {
+          "packageid": 400554,
+          "percent_savings_text": " ",
+          "percent_savings": 0,
+          "option_text": "Destiny 2 - Commercial License (Free) - 免费",
+          "option_description": "",
+          "can_get_free_license": "0",
+          "is_free_license": true,
+          "price_in_cents_with_discount": 0
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "metacritic": {
+    "score": 83,
+    "url": "https://www.metacritic.com/game/pc/destiny-2?ftag=MCD-06-10aaa1f"
+  },
+  "categories": [
+    {
+      "id": 2,
+      "description": "单人"
+    },
+    {
+      "id": 1,
+      "description": "多人"
+    },
+    {
+      "id": 49,
+      "description": "玩家对战"
+    },
+    {
+      "id": 36,
+      "description": "线上玩家对战"
+    },
+    {
+      "id": 9,
+      "description": "合作"
+    },
+    {
+      "id": 38,
+      "description": "在线合作"
+    },
+    {
+      "id": 22,
+      "description": "Steam 成就"
+    },
+    {
+      "id": 35,
+      "description": "应用内购买"
+    },
+    {
+      "id": 66,
+      "description": "可选颜色"
+    },
+    {
+      "id": 68,
+      "description": "自定义音量控制"
+    },
+    {
+      "id": 55,
+      "description": "DUALSHOCK 控制器支持"
+    },
+    {
+      "id": 57,
+      "description": "DualSense 控制器支持"
+    },
+    {
+      "id": 65,
+      "description": "字幕选项"
+    },
+    {
+      "id": 18,
+      "description": "部分支持控制器"
+    },
+    {
+      "id": 62,
+      "description": "家庭共享"
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "description": "动作"
+    },
+    {
+      "id": "25",
+      "description": "冒险"
+    },
+    {
+      "id": "37",
+      "description": "免费开玩"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": 0,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d7038cee22b9de60003e7bbc07d65069ad6044ab/ss_d7038cee22b9de60003e7bbc07d65069ad6044ab.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d7038cee22b9de60003e7bbc07d65069ad6044ab/ss_d7038cee22b9de60003e7bbc07d65069ad6044ab.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 1,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/766aedcb8d2eb8fcb08002919ee10f5ac6c02d79/ss_766aedcb8d2eb8fcb08002919ee10f5ac6c02d79.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/766aedcb8d2eb8fcb08002919ee10f5ac6c02d79/ss_766aedcb8d2eb8fcb08002919ee10f5ac6c02d79.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 2,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d3a51ac12ac9b30af96b7e7a5bcef8f56abf5ca4/ss_d3a51ac12ac9b30af96b7e7a5bcef8f56abf5ca4.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d3a51ac12ac9b30af96b7e7a5bcef8f56abf5ca4/ss_d3a51ac12ac9b30af96b7e7a5bcef8f56abf5ca4.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 3,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/2349f3a573a24b1b655c6572cac875dc5b2a614b/ss_2349f3a573a24b1b655c6572cac875dc5b2a614b.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/2349f3a573a24b1b655c6572cac875dc5b2a614b/ss_2349f3a573a24b1b655c6572cac875dc5b2a614b.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 4,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/ee7a094acba3af1870aee7c8ed51aeaf64093450/ss_ee7a094acba3af1870aee7c8ed51aeaf64093450.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/ee7a094acba3af1870aee7c8ed51aeaf64093450/ss_ee7a094acba3af1870aee7c8ed51aeaf64093450.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 5,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d01f2b8da7c45f28011349fe023ffad3cedfa7a1/ss_d01f2b8da7c45f28011349fe023ffad3cedfa7a1.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d01f2b8da7c45f28011349fe023ffad3cedfa7a1/ss_d01f2b8da7c45f28011349fe023ffad3cedfa7a1.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 6,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/9ae9e66d390ec9f2fd1996b62b8459b44071c8e5/ss_9ae9e66d390ec9f2fd1996b62b8459b44071c8e5.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/9ae9e66d390ec9f2fd1996b62b8459b44071c8e5/ss_9ae9e66d390ec9f2fd1996b62b8459b44071c8e5.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 7,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/514d9e7e54a361d66877d0af31a6c3a8e2c95382/ss_514d9e7e54a361d66877d0af31a6c3a8e2c95382.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/514d9e7e54a361d66877d0af31a6c3a8e2c95382/ss_514d9e7e54a361d66877d0af31a6c3a8e2c95382.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 8,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/adbbe5f916e2539a02062f6740b5c3d4bf1e1bd2/ss_adbbe5f916e2539a02062f6740b5c3d4bf1e1bd2.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/adbbe5f916e2539a02062f6740b5c3d4bf1e1bd2/ss_adbbe5f916e2539a02062f6740b5c3d4bf1e1bd2.1920x1080.jpg?t=1781815889"
+    },
+    {
+      "id": 9,
+      "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/84ee7a1c0e73745436c4a7ad9a809894b2679bc6/ss_84ee7a1c0e73745436c4a7ad9a809894b2679bc6.600x338.jpg?t=1781815889",
+      "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/84ee7a1c0e73745436c4a7ad9a809894b2679bc6/ss_84ee7a1c0e73745436c4a7ad9a809894b2679bc6.1920x1080.jpg?t=1781815889"
+    }
+  ],
+  "movies": [
+    {
+      "id": 257354713,
+      "name": "D2Collection - CN",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257354713/67f3add5bf331cc2b95c7b8d72eb37ee329aca05/movie_600x337.jpg?t=1781045586",
+      "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1085660/1282667791/e0dc0181a7f3b5fa7c6f0d4c4f65f40f0a208184/1781044110/dash_av1.mpd?t=1781045586",
+      "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1085660/1282667791/e0dc0181a7f3b5fa7c6f0d4c4f65f40f0a208184/1781044110/dash_h264.mpd?t=1781045586",
+      "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1085660/1282667791/e0dc0181a7f3b5fa7c6f0d4c4f65f40f0a208184/1781044110/hls_264_master.m3u8?t=1781045586",
+      "highlight": true
+    }
+  ],
+  "recommendations": {
+    "total": 139943
+  },
+  "achievements": {
+    "total": 23,
+    "highlighted": [
+      {
+        "icon": "18c2c6e05659aed26cd374da8a75b722121b37f0.jpg",
+        "localized_name": "漫漫风雨路",
+        "archived": 0,
+        "hidden": 0,
+        "name": "漫漫风雨路",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/18c2c6e05659aed26cd374da8a75b722121b37f0.jpg"
+      },
+      {
+        "icon": "c4b32b8cc89ee429acd52cada5520af99fd253e9.jpg",
+        "localized_name": "萨瓦拉的副手",
+        "archived": 0,
+        "hidden": 0,
+        "name": "萨瓦拉的副手",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/c4b32b8cc89ee429acd52cada5520af99fd253e9.jpg"
+      },
+      {
+        "icon": "8f23007de716cd93b5abc02560dbef7a8d2f053c.jpg",
+        "localized_name": "凯德的开拓者",
+        "archived": 0,
+        "hidden": 0,
+        "name": "凯德的开拓者",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/8f23007de716cd93b5abc02560dbef7a8d2f053c.jpg"
+      },
+      {
+        "icon": "a00b8c7394b8af482a2d3fea70e152310d6d8a2f.jpg",
+        "localized_name": "艾可拉的门徒",
+        "archived": 0,
+        "hidden": 0,
+        "name": "艾可拉的门徒",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/a00b8c7394b8af482a2d3fea70e152310d6d8a2f.jpg"
+      },
+      {
+        "icon": "d79a37583b5bef753e6d17e420e558c277e391c3.jpg",
+        "localized_name": "证明你的实力",
+        "archived": 0,
+        "hidden": 0,
+        "name": "证明你的实力",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/d79a37583b5bef753e6d17e420e558c277e391c3.jpg"
+      },
+      {
+        "icon": "d5d441bce37d3997c314de2dde4155da58a45ea9.jpg",
+        "localized_name": "位于闪点中",
+        "archived": 0,
+        "hidden": 0,
+        "name": "位于闪点中",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/d5d441bce37d3997c314de2dde4155da58a45ea9.jpg"
+      },
+      {
+        "icon": "4f1d1d43b60c087bf99bba3061b375fe0f327be7.jpg",
+        "localized_name": "人民的英雄",
+        "archived": 0,
+        "hidden": 0,
+        "name": "人民的英雄",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/4f1d1d43b60c087bf99bba3061b375fe0f327be7.jpg"
+      },
+      {
+        "icon": "feacf3708386388730de45cf538e96cd90e5ec5e.jpg",
+        "localized_name": "暗黑之心",
+        "archived": 0,
+        "hidden": 0,
+        "name": "暗黑之心",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/feacf3708386388730de45cf538e96cd90e5ec5e.jpg"
+      },
+      {
+        "icon": "bc3b74c2422e55faae5a2fceb5c5218afd06afe5.jpg",
+        "localized_name": "异域一生",
+        "archived": 0,
+        "hidden": 0,
+        "name": "异域一生",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/bc3b74c2422e55faae5a2fceb5c5218afd06afe5.jpg"
+      },
+      {
+        "icon": "08c8201a669107e6ebcccb50be6e7980e2d6a1d6.jpg",
+        "localized_name": "已接受挑战",
+        "archived": 0,
+        "hidden": 0,
+        "name": "已接受挑战",
+        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/08c8201a669107e6ebcccb50be6e7980e2d6a1d6.jpg"
+      }
+    ]
+  },
+  "release_date": {
+    "coming_soon": false,
+    "date": "2019 年 10 月 1 日"
+  },
+  "support_info": {
+    "url": "https://www.bungie.net/help",
+    "email": ""
+  },
+  "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1085660?t=1781815889",
+  "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/37709fbb60c675484fff3a7a768338d4540b25d0/page_bg_raw.jpg?t=1781815889",
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "ratings": {
+    "esrb": {
+      "rating": "t",
+      "descriptors": "Blood \r\nLanguage \r\nViolence",
+      "display_online_notice": "true",
+      "interactive_elements": "Online Interactions Not Rated by the ESRB"
+    },
+    "pegi": {
+      "rating": "16",
+      "descriptors": "Violence\r\nIn game purchases"
+    },
+    "usk": {
+      "rating": "16"
+    },
+    "oflc": {
+      "rating": "m",
+      "descriptors": "Science Fiction Themes\r\nScience Fiction Violence\r\nOnline Interactivity"
+    },
+    "nzoflc": {
+      "rating": "m",
+      "descriptors": "Science Fiction Themes\r\nScience Fiction Violence\r\nOnline Interactivity"
+    },
+    "dejus": {
+      "rating": "14",
+      "descriptors": "Violence"
+    },
+    "crl": {
+      "rating": "16"
+    },
+    "bbfc": {
+      "descriptors": "Blood \r\nLanguage \r\nViolence"
+    },
+    "kgrb": {
+      "rating": "15",
+      "descriptors": "Violence"
+    },
+    "mda": {
+      "rating": "AA16"
+    },
+    "fpb": {
+      "rating": "16"
+    },
+    "csrr": {
+      "rating": "C15",
+      "descriptors": "Violence\r\nTerror\r\nInappropriate Language"
+    },
+    "cero": {
+      "rating": "d",
+      "descriptors": "Violence"
+    },
+    "steam_germany": {
+      "rating_generated": "1",
+      "rating": "0",
+      "required_age": "0",
+      "banned": "0",
+      "use_age_gate": "0",
+      "descriptors": ""
+    }
+  }
+}
