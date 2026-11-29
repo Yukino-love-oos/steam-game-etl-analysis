@@ -153,10 +153,12 @@ CREATE TABLE IF NOT EXISTS fact_review (
     review_text TEXT NULL,
     source_url VARCHAR(500) NULL,
     batch_id VARCHAR(64) NULL,
+    data_origin VARCHAR(20) NOT NULL DEFAULT 'crawled',
     created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (review_id),
     KEY idx_fact_review_game_date (game_id, date_id),
     KEY idx_fact_review_language (language),
+    KEY idx_fact_review_origin (data_origin),
     CONSTRAINT fk_fact_review_game FOREIGN KEY (game_id)
         REFERENCES dim_game (game_id) ON DELETE CASCADE ON UPDATE CASCADE,
     CONSTRAINT fk_fact_review_region FOREIGN KEY (region_id)
