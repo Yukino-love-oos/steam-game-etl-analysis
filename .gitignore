@@ -20,3 +20,15 @@ logs/
 .idea/
 .vscode/
 .DS_Store
+
+# Java / Maven
+backend/target/
+*.class
+*.jar
+
+# 恢复演练临时备份
+backup/
+
+# Redis 持久化文件
+*.rdb
+dump.rdb

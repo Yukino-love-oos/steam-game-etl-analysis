@@ -9,28 +9,39 @@ Set-Location $root
 $python = if ($env:PYTHON) { $env:PYTHON } else { 'python' }
 
 if (-not $SkipInstall) {
-    Write-Host '[1/7] 安装依赖'
+    Write-Host '[1/8] 安装依赖'
     & $python -m pip install -r requirements.txt
 }
 
-Write-Host '[2/7] 建库建表'
+Write-Host '[2/8] 建库建表'
 & $python 'src\db\init_db.py'
 
-Write-Host '[3/7] 清洗原始数据'
+Write-Host '[3/8] 清洗原始数据'
 & $python 'src\clean\build_dataset.py'
 
-Write-Host '[4/7] 导出 Excel'
+Write-Host '[4/8] 导出 Excel'
 & $python 'src\clean\export_excel.py'
 
-Write-Host '[5/7] 写入数据仓库'
+Write-Host '[5/8] 写入数据仓库'
 & $python 'src\db\load_dw.py'
 
-Write-Host '[6/7] 生成图表'
+$rows = if ($env:REVIEW_ROWS) { [int]$env:REVIEW_ROWS } else { 1000000 }
+if ($env:REVIEW_EXPAND -eq '0') {
+    Write-Host '[6/8] 跳过评论扩样（REVIEW_EXPAND=0）'
+} else {
+    Write-Host "[6/8] 评论扩样到 $rows 条"
+    & $python 'etl\expand_reviews.py' --rows $rows --batch-id batch_20261129_expand
+}
+
+Write-Host '[7/8] 生成图表'
 & $python 'src\charts\make_charts.py'
 & $python 'src\charts\make_charts_plus.py'
 
-Write-Host '[7/7] 文件增量登记'
+Write-Host '[8/8] 文件增量登记'
 & $python 'src\db\file_monitor.py' --apply
 
 Write-Host ''
-Write-Host '初始化完成。启动 Web：.\run\start_web.ps1'
+Write-Host '初始化完成。'
+Write-Host '启动 Flask 展示端：.\run\start_web.ps1'
+Write-Host '启动 Spring Boot 控制台：.\run\start_backend.ps1'
+Write-Host '启用主从读写分离：.\scripts\setup_replica.ps1'
