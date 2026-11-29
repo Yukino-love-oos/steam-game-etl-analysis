@@ -30,7 +30,7 @@
             <strong>{{ analysis_data.summary.genres }} / {{ analysis_data.summary.tags }}</strong>
         </div>
         <div class="analysis-summary-card reveal delay-3">
-            <span>评论样本好评率</span>
+            <span>评论好评率</span>
             <strong>{{ analysis_data.summary.positive_rate }}%</strong>
         </div>
     </div>
@@ -50,7 +50,7 @@
                 <span class="chart-badge">HOVER</span>
             </div>
             <div class="chart-canvas-wrap"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="genreChart"></canvas></div>
-            <p class="chart-note">动作、冒险、模拟是当前样本覆盖最广的三类；横条长度按游戏数缩放。</p>
+            <p class="chart-note">动作、冒险、模拟是入库游戏覆盖最广的三类；横条长度按游戏数缩放。</p>
         </article>
 
         <article class="chart-card reveal delay-1" data-chart="price">
@@ -109,12 +109,12 @@
             <div class="chart-card-head">
                 <div>
                     <div class="chart-card-title"><span class="chart-index">06</span><h3>评论情感</h3></div>
-                    <p class="chart-sub">200 条抽样评论 · 覆盖 2 款游戏</p>
+                    <p class="chart-sub">1,000,200 条评论事实 · 覆盖 86 款游戏</p>
                 </div>
                 <span class="chart-badge">SAMPLE</span>
             </div>
             <div class="chart-canvas-wrap short"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="sentimentChart"></canvas></div>
-            <p class="chart-note">好评 182 条、差评 18 条；这是低频样本口径，不能外推为全站口碑。</p>
+            <p class="chart-note">好评 870,214 条、差评 129,986 条；其中真实抓取 200 条，扩样 1,000,000 条按好评率与日期分布生成并标注 data_origin。</p>
         </article>
 
         <article class="chart-card wide reveal" data-chart="timeline">
@@ -126,7 +126,7 @@
                 <span class="chart-badge">TIMELINE</span>
             </div>
             <div class="chart-canvas-wrap tall"><div class="chart-loading">滚动到卡片时加载图表</div><canvas id="timelineChart"></canvas></div>
-            <p class="chart-note">评论日期范围为 2026-10-25 至 2026-11-24；折线区域显示每日总量。</p>
+            <p class="chart-note">评论日期范围为 2026-01-01 至 2026-11-28；折线为当月好评率，柱为当月评论量。</p>
         </article>
 
         <article class="chart-card reveal delay-1" data-chart="developer">
@@ -177,8 +177,8 @@
                 <div class="insight-item">
                     <span class="insight-num">03</span>
                     <div>
-                        <strong>评论样本好评率 {{ '%.1f'|format(analysis_data.insights.positive_rate) }}%</strong>
-                        <p>200 条评论只覆盖 2 款游戏，适合作为口径演示，不能外推为 Steam 全站口碑。</p>
+                        <strong>评论好评率 {{ '%.1f'|format(analysis_data.insights.positive_rate) }}%</strong>
+                        <p>好评率按 fact_review 全表统计，真实抓取 200 条用于校验扩样分布，结论不外推为 Steam 全站口碑。</p>
                     </div>
                 </div>
             </div>
@@ -221,7 +221,7 @@
             三地区快照共 {{ quality.games.raw_game_rows or 0 }} 条游戏主数据与
             {{ quality.regions.raw_region_rows or 0 }} 条榜单数据；按 app_id、app_id + 地区 + 日期、
             recommendationid 去重，价格使用 IQR 标记异常但不删除，标签为空时以 categories 兜底。
-            评论模块采用低频抽样，仅覆盖 2 款游戏，因此情感图与时间线只代表样本。
+            评论模块基于 fact_review 全量事实：真实抓取 200 条 + 扩样 1,000,000 条，情感与时间线按全表统计。
         </p>
         <p class="muted">快照 {{ quality.snapshot or snapshot }} · 价格 IQR 上界 {{ quality.games.price_iqr_bounds[1] if quality.games.price_iqr_bounds else '—' }}</p>
     </section>

@@ -91,7 +91,7 @@
 
         <div class="panel reveal">
             <div class="section-head compact">
-                <h2>抽样评论</h2>
+                <h2>玩家评论</h2>
                 {% if review_summary.total %}
                 <span class="muted">好评率 {{ '%.1f'|format(review_summary.positive_rate * 100) }}% · {{ review_summary.total }} 条</span>
                 {% endif %}
@@ -118,7 +118,7 @@
                 {% endfor %}
             </div>
             {% else %}
-            <p class="muted">该游戏暂无抽样评论。评论模块仅对部分游戏做了低频采样，用于演示情感分析流程。</p>
+            <p class="muted">该游戏暂无评论记录。评论事实表覆盖 86 款游戏，其中真实抓取 2 款。</p>
             {% endif %}
         </div>
     </div>

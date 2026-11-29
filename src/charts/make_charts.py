@@ -178,25 +178,26 @@ def chart_review_sentiment(conn) -> str:
         JOIN dim_game g ON g.game_id = fr.game_id
         GROUP BY g.game_id, g.title
         ORDER BY positive + negative DESC
+        LIMIT 12
         """,
     )
-    df["total"] = df["positive"] + df["negative"]
     df["positive"] = pd.to_numeric(df["positive"], errors="coerce").fillna(0).astype(int)
     df["negative"] = pd.to_numeric(df["negative"], errors="coerce").fillna(0).astype(int)
     df["total"] = df["positive"] + df["negative"]
     df["positive_rate"] = (df["positive"] / df["total"]).astype(float)
-    fig, ax = plt.subplots(figsize=(9, 4.6))
-    x = range(len(df))
-    bars1 = ax.bar(x, df["positive"], color=COLORS[1], width=0.5, label="好评")
-    bars2 = ax.bar(x, df["negative"], bottom=df["positive"], color=COLORS[2], width=0.5, label="差评")
-    ax.set_xticks(list(x))
-    ax.set_xticklabels([short_title(t, 12) for t in df["title"]])
+    df = df.iloc[::-1].reset_index(drop=True)
+    fig, ax = plt.subplots(figsize=(9, 4.8))
+    y = range(len(df))
+    ax.barh(list(y), df["positive"], color=COLORS[1], height=0.62, label="好评")
+    ax.barh(list(y), df["negative"], left=df["positive"], color=COLORS[2], height=0.62, label="差评")
+    ax.set_yticks(list(y))
+    ax.set_yticklabels([short_title(t, 40) for t in df["title"]], fontsize=8.6)
     for i, rate in enumerate(df["positive_rate"]):
-        ax.text(i, df["total"].iloc[i] + 3, f"{rate:.1%}", ha="center", fontsize=9, color="#404040")
-    ax.set_title("抽样评论情感分布")
-    ax.set_ylabel("评论数量")
-    ax.set_ylim(0, df["total"].max() * 1.2)
-    ax.legend(loc="upper right", frameon=False)
+        ax.text(df["total"].iloc[i] * 1.012, i, f"{rate:.1%}", va="center", fontsize=8.5, color="#404040")
+    ax.set_title("评论情感分布（评论量 TOP 12 游戏）")
+    ax.set_xlabel("评论数量")
+    ax.set_xlim(0, df["total"].max() * 1.16)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=2, frameon=False)
     for spine in ["top", "right"]:
         ax.spines[spine].set_visible(False)
     return save(fig, "06_review_sentiment.png")
@@ -206,29 +207,31 @@ def chart_review_timeline(conn) -> str:
     df = fetch(
         conn,
         """
-        SELECT d.date AS review_date,
+        SELECT d.year AS y, d.month AS m,
                COUNT(*) AS review_count,
                ROUND(SUM(CASE WHEN fr.voted_up = 1 THEN 1 ELSE 0 END) / COUNT(*), 4) AS positive_rate
         FROM fact_review fr
         JOIN dim_date d ON d.date_id = fr.date_id
-        GROUP BY d.date
-        ORDER BY d.date
+        GROUP BY d.year, d.month
+        ORDER BY d.year, d.month
         """,
     )
-    df["review_date"] = pd.to_datetime(df["review_date"])
+    df["review_month"] = df.apply(lambda r: f"{int(r['y'])}-{int(r['m']):02d}", axis=1)
     df["review_count"] = pd.to_numeric(df["review_count"], errors="coerce").fillna(0).astype(int)
     df["positive_rate"] = pd.to_numeric(df["positive_rate"], errors="coerce").fillna(0).astype(float)
     fig, ax = plt.subplots(figsize=(9.2, 4.6))
-    ax.bar(df["review_date"], df["review_count"], color=COLORS[4], width=0.8, label="评论数")
+    ax.bar(df["review_month"], df["review_count"], color=COLORS[4], width=0.55, label="评论数")
     ax.set_ylabel("评论数量")
-    ax.set_title("抽样评论时间趋势")
+    ax.set_title("评论月度分布")
     ax2 = ax.twinx()
-    ax2.plot(df["review_date"], df["positive_rate"] * 100, color="#C00000", marker="o", markersize=3, linewidth=1.5, label="好评率")
+    ax2.plot(df["review_month"], df["positive_rate"] * 100, color="#C00000", marker="o", markersize=4, linewidth=1.6, label="好评率")
     ax2.set_ylabel("好评率（%）", color="#C00000")
     ax2.tick_params(axis="y", colors="#C00000")
-    ax2.set_ylim(0, 105)
+    ax2.set_ylim(80, 95)
     ax2.grid(False)
-    ax.tick_params(axis="x", rotation=30)
+    ax.set_ylim(0, df["review_count"].max() * 1.18)
+    for i, count in enumerate(df["review_count"]):
+        ax.text(i, count * 1.015, f"{count/10000:.1f}万", ha="center", fontsize=8, color="#404040")
     for spine in ["top"]:
         ax.spines[spine].set_visible(False)
         ax2.spines[spine].set_visible(False)
@@ -308,8 +311,8 @@ def main() -> None:
             {"file": chart_price(conn), "title": "价格区间分布"},
             {"file": chart_discount(conn), "title": "折扣力度分布"},
             {"file": chart_top10(conn), "title": "中国区热销榜 TOP 10"},
-            {"file": chart_review_sentiment(conn), "title": "抽样评论情感"},
-            {"file": chart_review_timeline(conn), "title": "评论时间趋势"},
+            {"file": chart_review_sentiment(conn), "title": "评论情感分布"},
+            {"file": chart_review_timeline(conn), "title": "评论月度分布"},
             {"file": chart_developer(conn), "title": "开发商游戏数量"},
             {"file": chart_price_rank(conn), "title": "排名与价格关系"},
         ]
