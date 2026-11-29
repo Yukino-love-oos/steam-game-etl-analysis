@@ -97,6 +97,8 @@ $env:REVIEW_EXPAND = "0"
 
 ### 5. 启动 Spring Boot 控制台（8080）
 
+![Spring Boot 控制台](docs/screenshots/spring_login.png)
+
 ```powershell
 $env:JAVA_HOME = "C:\path\to\jdk-17"
 $env:MAVEN_HOME = "C:\path\to\apache-maven-3.9.9"

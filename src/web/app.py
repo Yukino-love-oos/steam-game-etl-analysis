@@ -6,6 +6,7 @@ import json
 import math
 import os
 import sys
+import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -59,7 +60,22 @@ def load_quality() -> dict[str, Any]:
     return load_json(CLEAN_DIR / "data_quality_report.json")
 
 
+_ANALYSIS_CACHE: dict[str, Any] = {"at": 0.0, "data": None}
+_ANALYSIS_TTL = 120
+
+
 def build_analysis_payload() -> dict[str, Any]:
+    """分析页数据缓存 120 秒，避免百万评论聚合被反复触发。"""
+    now = time.time()
+    if _ANALYSIS_CACHE["data"] is not None and now - _ANALYSIS_CACHE["at"] < _ANALYSIS_TTL:
+        return _ANALYSIS_CACHE["data"]
+    payload = _compute_analysis_payload()
+    _ANALYSIS_CACHE["data"] = payload
+    _ANALYSIS_CACHE["at"] = now
+    return payload
+
+
+def _compute_analysis_payload() -> dict[str, Any]:
     """把九张静态图背后的数据整理成 Chart.js 可直接消费的结构。"""
     genres = query(
         """

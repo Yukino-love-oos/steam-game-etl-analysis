@@ -165,7 +165,7 @@ async function openGame(gameId) {
                     <div>${esc(r.reviewText)}</div>
                 </div>`).join('') || '<div class="muted">暂无评论</div>'}
             <div style="margin-top:14px;display:flex;gap:8px">
-                <button class="btn" onclick="addCollection(${gameId})">加入收藏</button>
+                ${(state.me && (state.me.role === 'PLAYER' || state.me.role === 'ADMIN')) ? `<button class="btn" onclick="addCollection(${gameId})">加入收藏</button>` : ''}
                 <button class="btn ghost" onclick="closeModal()">关闭</button>
             </div>`;
         $('modalBg').classList.add('show');

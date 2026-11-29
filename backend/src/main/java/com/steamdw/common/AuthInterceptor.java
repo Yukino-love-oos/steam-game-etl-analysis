@@ -22,6 +22,8 @@ public class AuthInterceptor implements HandlerInterceptor {
         String required = null;
         if (path.startsWith("/api/admin/")) {
             required = "ADMIN";
+        } else if (path.startsWith("/api/system/")) {
+            required = "ADMIN";
         } else if (path.startsWith("/api/analysis/")) {
             required = "ANALYST";
         } else if (path.startsWith("/api/collection/")) {
