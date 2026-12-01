@@ -40,7 +40,7 @@
                 <span style="height: {{ 10 + ((i * 13) % 42) }}%; animation-delay: {{ i * 0.04 }}s"></span>
                 {% endfor %}
             </div>
-            <p class="panel-note">三地区榜单保留各自币种；评论含真实抓取 200 条与扩样 1,000,000 条，情感与时间线按全表统计。</p>
+            <p class="panel-note">三地区榜单保留各自币种；评论事实 {{ "{:,}".format(stats.reviews) }} 条，全部来自 Steam 官方接口真实抓取。</p>
         </aside>
     </div>
 </section>

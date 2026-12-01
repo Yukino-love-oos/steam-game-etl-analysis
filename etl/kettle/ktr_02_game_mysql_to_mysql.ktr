@@ -441,7 +441,7 @@
     <type>MYSQL</type>
     <access>Native</access>
     <database>steam_stage</database>
-    <port>3307</port>
+    <port>3306</port>
     <username>kettle</username>
     <password>123456</password>
     <servername />
@@ -462,7 +462,7 @@
       </attribute>
       <attribute>
         <code>PORT_NUMBER</code>
-        <attribute>3307</attribute>
+        <attribute>3306</attribute>
       </attribute>
       <attribute>
         <code>PRESERVE_RESERVED_WORD_CASE</code>

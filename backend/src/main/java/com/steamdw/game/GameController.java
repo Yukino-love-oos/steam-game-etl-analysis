@@ -46,12 +46,18 @@ public class GameController {
         List<Map<String, Object>> rows = jdbc.queryForList("""
                 SELECT g.game_id AS gameId, g.app_id AS appId, g.title, g.type,
                        g.release_date AS releaseDate, g.price, g.currency, g.discount,
-                       g.review_score AS reviewScore, g.review_count AS reviewCount,
+                       COALESCE(v.review_count, 0) AS reviewCount,
+                       COALESCE(v.positive_rate, 0) AS reviewScore,
                        g.metascore, g.short_description AS shortDescription,
                        d.developer_name AS developer
                 FROM dim_game g
                 LEFT JOIN dim_developer d ON d.developer_id = g.developer_id
-                """ + where + " ORDER BY g.review_count DESC, g.game_id LIMIT ? OFFSET ?", pageArgs.toArray());
+                LEFT JOIN (
+                    SELECT game_id, COUNT(*) AS review_count,
+                           ROUND(AVG(voted_up) * 100, 1) AS positive_rate
+                    FROM fact_review GROUP BY game_id
+                ) v ON v.game_id = g.game_id
+                """ + where + " ORDER BY COALESCE(v.review_count, 0) DESC, g.game_id LIMIT ? OFFSET ?", pageArgs.toArray());
 
         Map<String, Object> result = new LinkedHashMap<>();
         result.put("total", total);
@@ -66,13 +72,19 @@ public class GameController {
         List<Map<String, Object>> games = jdbc.queryForList("""
                 SELECT g.game_id AS gameId, g.app_id AS appId, g.title, g.type,
                        g.release_date AS releaseDate, g.price, g.currency, g.discount,
-                       g.review_score AS reviewScore, g.review_count AS reviewCount,
+                       COALESCE(v.review_score, g.review_score) AS reviewScore,
+                       COALESCE(v.review_count, g.review_count) AS reviewCount,
                        g.metascore, g.platforms, g.short_description AS shortDescription,
                        g.source_url AS sourceUrl, d.developer_name AS developer,
                        p.publisher_name AS publisher
                 FROM dim_game g
                 LEFT JOIN dim_developer d ON d.developer_id = g.developer_id
                 LEFT JOIN dim_publisher p ON p.publisher_id = g.publisher_id
+                LEFT JOIN (
+                    SELECT game_id, COUNT(*) AS review_count,
+                           ROUND(AVG(voted_up) * 100, 1) AS review_score
+                    FROM fact_review WHERE data_origin='crawled' GROUP BY game_id
+                ) v ON v.game_id = g.game_id
                 WHERE g.game_id=?
                 """, gameId);
         if (games.isEmpty()) {
@@ -93,7 +105,7 @@ public class GameController {
                 SELECT COUNT(*) AS reviewCount,
                        SUM(CASE WHEN voted_up=1 THEN 1 ELSE 0 END) AS positive,
                        ROUND(AVG(voted_up)*100, 1) AS positiveRate
-                FROM fact_review WHERE game_id=?
+                FROM fact_review WHERE game_id=? AND data_origin='crawled'
                 """, gameId));
         return ApiResponse.ok(game);
     }
@@ -102,12 +114,19 @@ public class GameController {
     public ApiResponse<List<Map<String, Object>>> rankings(@RequestParam(defaultValue = "CN") String region) {
         List<Map<String, Object>> rows = jdbc.queryForList("""
                 SELECT r.rank_num AS rankNum, g.game_id AS gameId, g.title,
-                       r.price, r.discount, r.heat_value AS heatValue,
-                       r.review_score AS reviewScore, r.date_id AS dateId,
+                       r.price, r.discount,
+                       COALESCE(v.review_count, 0) AS heatValue,
+                       COALESCE(v.positive_rate, 0) AS reviewScore,
+                       r.date_id AS dateId,
                        d.region_code AS regionCode, d.region_name AS regionName
                 FROM fact_region_sales r
                 JOIN dim_game g ON g.game_id = r.game_id
                 JOIN dim_region d ON d.region_id = r.region_id
+                LEFT JOIN (
+                    SELECT game_id, COUNT(*) AS review_count,
+                           ROUND(AVG(voted_up) * 100, 1) AS positive_rate
+                    FROM fact_review GROUP BY game_id
+                ) v ON v.game_id = g.game_id
                 WHERE d.region_code = ?
                 ORDER BY r.rank_num ASC
                 LIMIT 50

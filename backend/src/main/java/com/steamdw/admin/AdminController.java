@@ -47,19 +47,28 @@ public class AdminController {
                 "SELECT COUNT(*) FROM fact_review WHERE data_origin='crawled'", Long.class));
         result.put("reviewExpanded", jdbc.queryForObject(
                 "SELECT COUNT(*) FROM fact_review WHERE data_origin='expanded'", Long.class));
+        result.put("reviewGames", jdbc.queryForObject(
+                "SELECT COUNT(DISTINCT game_id) FROM fact_review WHERE data_origin='crawled'", Long.class));
         return ApiResponse.ok(result);
     }
 
     @GetMapping("/tables")
     public ApiResponse<List<Map<String, Object>>> tables() {
-        return ApiResponse.ok(jdbc.queryForList("""
-                SELECT table_name AS tableName, engine, table_rows AS approxRows,
+        List<Map<String, Object>> rows = jdbc.queryForList("""
+                SELECT table_name AS tableName, engine AS engine, table_rows AS approxRows,
                        ROUND(data_length/1024/1024, 1) AS dataMb,
                        ROUND(index_length/1024/1024, 1) AS indexMb
                 FROM information_schema.tables
-                WHERE table_schema='steam_dw'
+                WHERE table_schema='steam_dw' AND table_type='BASE TABLE'
                 ORDER BY table_rows DESC
-                """));
+                """);
+        for (Map<String, Object> row : rows) {
+            String name = String.valueOf(row.get("tableName"));
+            if (name.matches("[A-Za-z0-9_]+")) {
+                row.put("exactRows", jdbc.queryForObject("SELECT COUNT(*) FROM `" + name + "`", Long.class));
+            }
+        }
+        return ApiResponse.ok(rows);
     }
 
     @GetMapping("/users")

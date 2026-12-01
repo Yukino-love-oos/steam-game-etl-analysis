@@ -34,6 +34,18 @@ public class SystemController {
         result.put("games", master.queryForObject("SELECT COUNT(*) FROM dim_game", Long.class));
         result.put("reviews", master.queryForObject("SELECT COUNT(*) FROM fact_review", Long.class));
         result.put("redis", redis.ping() ? "up" : "down");
+        try {
+            List<Map<String, Object>> status = slave.queryForList("SHOW REPLICA STATUS");
+            if (!status.isEmpty()) {
+                Map<String, Object> rep = new LinkedHashMap<>();
+                rep.put("ioRunning", status.get(0).get("Replica_IO_Running"));
+                rep.put("sqlRunning", status.get(0).get("Replica_SQL_Running"));
+                rep.put("secondsBehind", status.get(0).get("Seconds_Behind_Source"));
+                result.put("replication", rep);
+            }
+        } catch (Exception e) {
+            result.put("replication", Map.of("error", String.valueOf(e.getMessage())));
+        }
         return ApiResponse.ok(result);
     }
 

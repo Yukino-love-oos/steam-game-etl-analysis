@@ -12,7 +12,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * 双数据源：master（3307，可写）/ slave（3308，只读副本）。
+ * 双数据源：master（3306，可写）/ slave（3308，只读副本）。
  * RoutingDataSource 根据 ReadWriteContext 选择当前线程应使用的库。
  */
 @Configuration

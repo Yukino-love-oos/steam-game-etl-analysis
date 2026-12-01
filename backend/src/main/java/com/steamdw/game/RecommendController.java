@@ -28,20 +28,33 @@ public class RecommendController {
                 : jdbc.queryForList("SELECT tag_id FROM bridge_game_tag WHERE game_id=?", Long.class, gameId);
         if (genres.isEmpty() && tags.isEmpty()) {
             return ApiResponse.ok(jdbc.queryForList("""
-                    SELECT game_id AS gameId, title, price, review_score AS reviewScore,
-                           review_count AS reviewCount, short_description AS shortDescription
-                    FROM dim_game
-                    ORDER BY review_score DESC, review_count DESC
+                    SELECT g.game_id AS gameId, g.title, g.price,
+                           COALESCE(v.positive_rate, g.review_score) AS reviewScore,
+                           COALESCE(v.review_count, g.review_count) AS reviewCount,
+                           g.short_description AS shortDescription
+                    FROM dim_game g
+                    LEFT JOIN (
+                        SELECT game_id, COUNT(*) AS review_count,
+                               ROUND(AVG(voted_up) * 100, 1) AS positive_rate
+                        FROM fact_review WHERE data_origin='crawled' GROUP BY game_id
+                    ) v ON v.game_id = g.game_id
+                    ORDER BY COALESCE(v.review_count, 0) DESC, g.review_score DESC
                     LIMIT ?
                     """, safeSize));
         }
 
         StringBuilder sql = new StringBuilder("""
                 SELECT g.game_id AS gameId, g.title, g.price,
-                       g.review_score AS reviewScore, g.review_count AS reviewCount,
+                       COALESCE(v.positive_rate, g.review_score) AS reviewScore,
+                       COALESCE(v.review_count, g.review_count) AS reviewCount,
                        g.short_description AS shortDescription,
                        (COALESCE(gg.shared_genres,0)*2 + COALESCE(tt.shared_tags,0)) AS matchScore
                 FROM dim_game g
+                LEFT JOIN (
+                    SELECT game_id, COUNT(*) AS review_count,
+                           ROUND(AVG(voted_up) * 100, 1) AS positive_rate
+                    FROM fact_review WHERE data_origin='crawled' GROUP BY game_id
+                ) v ON v.game_id = g.game_id
                 LEFT JOIN (
                     SELECT bg.game_id, COUNT(*) AS shared_genres
                     FROM bridge_game_genre bg WHERE bg.genre_id IN (%s)
@@ -54,7 +67,7 @@ public class RecommendController {
                 ) tt ON tt.game_id = g.game_id
                 WHERE g.game_id <> ?
                   AND (gg.shared_genres IS NOT NULL OR tt.shared_tags IS NOT NULL)
-                ORDER BY matchScore DESC, g.review_score DESC
+                ORDER BY matchScore DESC, COALESCE(v.review_count, 0) DESC
                 LIMIT ?
                 """);
         List<Object> args = new ArrayList<>();

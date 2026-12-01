@@ -722,7 +722,7 @@ button, input, select { font-family: inherit; }
 .chart-card .chart-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 11px; background: rgba(255,255,255,0.7); transition: opacity 0.3s ease; }
 .chart-card.loaded .chart-loading { opacity: 0; visibility: hidden; pointer-events: none; }
 
-.insight-card {
+.chart-card.insight-card {
     background:
         radial-gradient(circle at 100% 0%, rgba(43, 179, 192, 0.26), transparent 42%),
         linear-gradient(145deg, #071a2c 0%, #0c3042 58%, #0b4144 100%);
@@ -733,7 +733,7 @@ button, input, select { font-family: inherit; }
     justify-content: space-between;
     min-height: 382px;
 }
-.insight-card:hover { border-color: rgba(143, 224, 213, 0.5); box-shadow: 0 18px 46px rgba(7, 26, 44, 0.24); }
+.chart-card.insight-card:hover { border-color: rgba(143, 224, 213, 0.5); box-shadow: 0 18px 46px rgba(7, 26, 44, 0.24); }
 .insight-head .eyebrow.light { color: #8fe0d5; }
 .insight-head h3 { color: #fff; font-size: 22px; margin: 6px 0 0; letter-spacing: -0.02em; }
 .insight-head p { color: #9cbac4; font-size: 11px; margin: 6px 0 0; line-height: 1.65; }

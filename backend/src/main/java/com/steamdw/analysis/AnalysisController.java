@@ -64,11 +64,15 @@ public class AnalysisController {
         List<Map<String, Object>> rows = jdbc.queryForList("""
                 SELECT ge.genre_id AS genreId, ge.genre_name AS genreName,
                        COUNT(DISTINCT bg.game_id) AS gameCount,
-                       ROUND(AVG(g.review_score), 2) AS avgScore,
+                       ROUND(AVG(COALESCE(v.positive_rate, g.review_score)), 2) AS avgScore,
                        ROUND(AVG(g.price), 2) AS avgPrice
                 FROM dim_genre ge
                 JOIN bridge_game_genre bg ON bg.genre_id = ge.genre_id
                 JOIN dim_game g ON g.game_id = bg.game_id
+                LEFT JOIN (
+                    SELECT game_id, ROUND(AVG(voted_up) * 100, 1) AS positive_rate
+                    FROM fact_review GROUP BY game_id
+                ) v ON v.game_id = g.game_id
                 GROUP BY ge.genre_id, ge.genre_name
                 ORDER BY gameCount DESC, avgScore DESC
                 LIMIT 20
@@ -98,17 +102,21 @@ public class AnalysisController {
     public ApiResponse<List<Map<String, Object>>> priceBands() {
         return ApiResponse.ok(jdbc.queryForList("""
                 SELECT CASE
-                         WHEN price = 0 THEN '免费'
-                         WHEN price < 50 THEN '0-50'
-                         WHEN price < 100 THEN '50-100'
-                         WHEN price < 200 THEN '100-200'
+                         WHEN g.price = 0 THEN '免费'
+                         WHEN g.price < 50 THEN '0-50'
+                         WHEN g.price < 100 THEN '50-100'
+                         WHEN g.price < 200 THEN '100-200'
                          ELSE '200+'
                        END AS band,
                        COUNT(*) AS gameCount,
-                       ROUND(AVG(review_score), 2) AS avgScore
-                FROM dim_game
+                       ROUND(AVG(COALESCE(v.positive_rate, g.review_score)), 2) AS avgScore
+                FROM dim_game g
+                LEFT JOIN (
+                    SELECT game_id, ROUND(AVG(voted_up) * 100, 1) AS positive_rate
+                    FROM fact_review GROUP BY game_id
+                ) v ON v.game_id = g.game_id
                 GROUP BY band
-                ORDER BY MIN(price)
+                ORDER BY MIN(g.price)
                 """));
     }
 

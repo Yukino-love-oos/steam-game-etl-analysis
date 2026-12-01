@@ -667,17 +667,22 @@ def recommend():
 
     rows = query(
         f"""
-        SELECT g.game_id, g.title, g.price, g.currency, g.discount, g.review_count,
+        SELECT g.game_id, g.title, g.price, g.currency, g.discount,
+               COALESCE(v.crawled_count, g.review_count) AS review_count,
                GROUP_CONCAT(DISTINCT ge.genre_name ORDER BY ge.genre_name SEPARATOR ' / ') AS genres,
                GROUP_CONCAT(DISTINCT ta.tag_name ORDER BY ta.tag_name SEPARATOR ' / ') AS tags,
                (SELECT MIN(f.rank_num) FROM fact_region_sales f WHERE f.game_id = g.game_id) AS best_rank
         FROM dim_game g
+        LEFT JOIN (
+            SELECT game_id, COUNT(*) AS crawled_count
+            FROM fact_review WHERE data_origin='crawled' GROUP BY game_id
+        ) v ON v.game_id = g.game_id
         LEFT JOIN bridge_game_genre bg ON bg.game_id = g.game_id
         LEFT JOIN dim_genre ge ON ge.genre_id = bg.genre_id
         LEFT JOIN bridge_game_tag bt ON bt.game_id = g.game_id
         LEFT JOIN dim_tag ta ON ta.tag_id = bt.tag_id
         WHERE {' AND '.join(where)}
-        GROUP BY g.game_id, g.title, g.price, g.currency, g.discount, g.review_count
+        GROUP BY g.game_id, g.title, g.price, g.currency, g.discount, COALESCE(v.crawled_count, g.review_count)
         ORDER BY CASE WHEN best_rank IS NULL THEN 1 ELSE 0 END, best_rank ASC, g.discount DESC
         LIMIT 12
         """,
@@ -731,6 +736,8 @@ def recommend():
         selected_genre=genre,
         selected_tag=tag,
         max_price=max_price,
+        review_total=int(scalar("SELECT COUNT(*) AS n FROM fact_review WHERE data_origin='crawled'") or 0),
+        review_games=int(scalar("SELECT COUNT(DISTINCT game_id) AS n FROM fact_review WHERE data_origin='crawled'") or 0),
     )
 
 

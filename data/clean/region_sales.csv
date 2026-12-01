@@ -1,149 +1,149 @@
 ﻿app_id,title,region_code,rank_num,price,price_value,discount,rank_change,heat_value,snapshot_date,source_url,crawl_time,batch_id
-730,Counter-Strike 2,CN,1,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+730,Counter-Strike 2,CN,1,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 730,Counter-Strike 2,HK,1,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4165910,Steam Machine,GLOBAL,1,1049.0,1049.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 578080,PUBG: BATTLEGROUNDS,HK,2,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 730,Counter-Strike 2,GLOBAL,2,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1426210,双人成行,CN,2,39.6,198.0,80,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-1172470,Apex Legends™,CN,3,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1426210,双人成行,CN,2,39.6,198.0,80,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+1172470,Apex Legends™,CN,3,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 3240220,Grand Theft Auto V 增强版,HK,3,154.0,350.0,56,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4165890,Steam Frame,GLOBAL,3,1059.0,1059.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1174180,Red Dead Redemption 2,GLOBAL,4,14.99,59.99,75,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1172470,Apex Legends™,HK,4,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-4115450,影之刃零,CN,4,268.0,268.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-5175310,我带过的最差一届,CN,5,28.0,28.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+4115450,影之刃零,CN,4,268.0,268.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+5175310,我带过的最差一届,CN,5,28.0,28.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1665460,eFootball™,HK,5,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1675200,Steam Deck,GLOBAL,5,399.0,399.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1426210,双人成行,HK,6,55.8,279.0,80,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4435490,Call of Duty®: Modern Warfare® 4,GLOBAL,6,59.49,69.99,15,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-578080,PUBG: BATTLEGROUNDS,CN,6,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-2483190,极限竞速：地平线 6,CN,7,223.5,298.0,25,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+578080,PUBG: BATTLEGROUNDS,CN,6,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+2483190,极限竞速：地平线 6,CN,7,223.5,298.0,25,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 3240220,Grand Theft Auto V 增强版,GLOBAL,7,19.79,44.99,56,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4115450,影之刃零,HK,7,328.0,328.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 3768760,007 初露锋芒,GLOBAL,8,34.99,69.99,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 394360,Hearts of Iron IV,HK,8,95.4,318.0,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1551360,极限竞速：地平线 5,CN,8,79.2,198.0,60,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-3240220,Grand Theft Auto V 增强版,CN,9,98.56,224.0,56,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1551360,极限竞速：地平线 5,CN,8,79.2,198.0,60,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+3240220,Grand Theft Auto V 增强版,CN,9,98.56,224.0,56,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 4080220,EA SPORTS FC™ 27,HK,9,234.0,468.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2272360,"Warhammer 40,000: Dawn of War IV",GLOBAL,9,53.99,59.99,10,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 5175310,我带过的最差一届,HK,10,36.0,36.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4165870,Steam Controller,GLOBAL,10,99.0,99.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-641990,The Escapists 2,CN,10,9.0,90.0,90,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-2507950,三角洲行动,CN,11,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+641990,The Escapists 2,CN,10,9.0,90.0,90,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+2507950,三角洲行动,CN,11,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 230410,Warframe 星际战甲,HK,11,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 281990,Stellaris,GLOBAL,11,14.99,49.99,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1086940,博德之门3,GLOBAL,12,41.99,59.99,30,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 3564740,燕云十六声,HK,12,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-4080220,EA SPORTS FC™ 27,CN,12,124.0,248.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-1771300,天国：拯救2,CN,13,75.24,228.0,67,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+4080220,EA SPORTS FC™ 27,CN,12,124.0,248.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+1771300,天国：拯救2,CN,13,75.24,228.0,67,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1329410,雀魂麻将,HK,13,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 230410,Warframe 星际战甲,GLOBAL,13,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2767030,漫威争锋,GLOBAL,14,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 227300,Euro Truck Simulator 2,HK,14,34.24,136.99,75,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1329410,雀魂麻将,CN,14,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1329410,雀魂麻将,CN,14,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1172470,Apex Legends™,GLOBAL,15,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4356430,《NBA 2K27》,HK,15,383.6,548.0,30,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1086940,博德之门3,CN,15,187.6,268.0,30,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-230410,Warframe 星际战甲,CN,16,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1086940,博德之门3,CN,15,187.6,268.0,30,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+230410,Warframe 星际战甲,CN,16,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 570,Dota 2,HK,16,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 3321460,红色沙漠：增强版,GLOBAL,16,55.99,69.99,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2406770,Bodycam,GLOBAL,17,33.32,33.32,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2483190,极限竞速：地平线 6,HK,17,373.5,498.0,25,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-2001120,双影奇境,CN,17,118.8,198.0,40,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+2001120,双影奇境,CN,17,118.8,198.0,40,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 3751260,The Blood of Dawnwalker 黎明行者之血,GLOBAL,18,55.99,69.99,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4435490,Call of Duty®: Modern Warfare® 4,HK,18,482.8,568.0,15,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-4435490,Call of Duty®: Modern Warfare® 4,CN,18,253.3,298.0,15,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-2807960,战地风云™ 6,CN,19,65.34,198.0,67,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+4435490,Call of Duty®: Modern Warfare® 4,CN,18,253.3,298.0,15,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+2807960,战地风云™ 6,CN,19,65.34,198.0,67,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1174180,Red Dead Redemption 2,HK,19,117.0,468.0,75,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 381210,黎明杀机,GLOBAL,19,19.99,19.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1174180,Red Dead Redemption 2,CN,20,69.75,279.0,75,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1174180,Red Dead Redemption 2,CN,20,69.75,279.0,75,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1086940,博德之门3,HK,20,250.6,358.0,30,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-4459590,转运军团 - Slotbound,CN,21,37.8,42.0,10,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+4459590,转运军团 - Slotbound,CN,21,37.8,42.0,10,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 2272360,"Warhammer 40,000: Dawn of War IV",HK,21,404.1,449.0,10,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2868840,Slay the Spire 2,GLOBAL,22,19.99,24.99,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 431960,Wallpaper Engine：壁纸引擎,HK,22,35.0,35.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-570,Dota 2,CN,22,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+570,Dota 2,CN,22,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 3321460,红色沙漠：增强版,HK,23,446.4,558.0,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 5335510,Moon Sweepers,GLOBAL,23,8.99,8.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1238810,战地风云 5,CN,23,11.4,228.0,95,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-3321460,红色沙漠：增强版,CN,24,214.4,268.0,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1238810,战地风云 5,CN,23,11.4,228.0,95,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+3321460,红色沙漠：增强版,CN,24,214.4,268.0,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1222670,The Sims™ 4,GLOBAL,24,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4459590,转运军团 - Slotbound,HK,24,59.4,66.0,10,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1158310,Crusader Kings III,GLOBAL,25,14.99,49.99,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 3489700,剑星,HK,25,313.56,468.0,33,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-4356430,《NBA 2K27》,CN,25,208.6,298.0,30,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-2290180,极限国度,CN,26,16.8,168.0,90,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+4356430,《NBA 2K27》,CN,25,208.6,298.0,30,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+2290180,极限国度,CN,26,16.8,168.0,90,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 4348910,深空当铺：可能是偷的,HK,26,69.99,69.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1091500,赛博朋克 2077,GLOBAL,26,59.99,59.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1716740,Starfield,GLOBAL,27,24.99,49.99,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 641990,The Escapists 2,HK,27,13.9,139.0,90,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-2868840,Slay the Spire 2,CN,27,70.4,88.0,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+2868840,Slay the Spire 2,CN,27,70.4,88.0,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 3280350,死亡搁浅2,HK,28,380.56,568.0,33,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-4348910,深空当铺：可能是偷的,CN,28,55.0,55.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+4348910,深空当铺：可能是偷的,CN,28,55.0,55.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 4126040,伊莫,GLOBAL,28,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2215430,Ghost of Tsushima导演剪辑版,GLOBAL,29,29.99,59.99,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1238810,战地风云 5,HK,29,17.45,349.0,95,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-431960,Wallpaper Engine：壁纸引擎,CN,29,22.9,22.9,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-227300,Euro Truck Simulator 2,CN,30,23.24,92.99,75,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+431960,Wallpaper Engine：壁纸引擎,CN,29,22.9,22.9,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+227300,Euro Truck Simulator 2,CN,30,23.24,92.99,75,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1158310,Crusader Kings III,HK,30,95.4,318.0,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2483190,极限竞速：地平线 6,GLOBAL,30,52.49,69.99,25,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1462040,FINAL FANTASY VII REMAKE INTERGRADE,HK,31,55.44,308.0,82,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-457140,缺氧,CN,31,17.4,58.0,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+457140,缺氧,CN,31,17.4,58.0,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 632360,雨中冒险 2,GLOBAL,31,8.24,24.99,67,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-3489700,剑星,CN,32,179.56,268.0,33,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+3489700,剑星,CN,32,179.56,268.0,33,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 359550,彩虹六号：围攻,GLOBAL,32,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1551360,极限竞速：地平线 5,HK,32,167.6,419.0,60,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 3768760,007 初露锋芒,HK,33,234.0,468.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1462040,FINAL FANTASY VII REMAKE INTERGRADE,CN,33,35.64,198.0,82,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1462040,FINAL FANTASY VII REMAKE INTERGRADE,CN,33,35.64,198.0,82,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1401590,迪士尼梦幻星谷,GLOBAL,33,23.99,39.99,40,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1962663,使命召唤®：战争地带™,GLOBAL,34,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-962130,Grounded,CN,34,47.6,119.0,60,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+962130,Grounded,CN,34,47.6,119.0,60,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1962663,使命召唤®：战争地带™,HK,34,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2909400,FINAL FANTASY VII REBIRTH,HK,35,47.7,318.0,85,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1144200,Ready or Not,CN,35,79.5,159.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1144200,Ready or Not,CN,35,79.5,159.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 236390,战争雷霆,GLOBAL,35,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1962663,使命召唤®：战争地带™,CN,36,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1962663,使命召唤®：战争地带™,CN,36,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1085660,命运2,GLOBAL,36,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1449850,Yu-Gi-Oh! Master Duel,HK,36,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1144200,Ready or Not,HK,37,99.5,199.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4115450,影之刃零,GLOBAL,37,59.99,59.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-2909400,FINAL FANTASY VII REBIRTH,CN,37,37.2,248.0,85,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+2909400,FINAL FANTASY VII REBIRTH,CN,37,37.2,248.0,85,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1222140,底特律：化身为人,GLOBAL,38,3.99,39.99,90,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1888930,The Last of Us™ Part I,CN,38,207.0,414.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1888930,The Last of Us™ Part I,CN,38,207.0,414.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 552990,World of Warships,HK,38,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1091500,赛博朋克 2077,HK,39,399.0,399.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-381210,黎明杀机,CN,39,93.75,93.75,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+381210,黎明杀机,CN,39,93.75,93.75,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 311210,Call of Duty®: Black Ops III,GLOBAL,39,14.99,59.99,75,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-2215430,Ghost of Tsushima导演剪辑版,CN,40,199.0,398.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+2215430,Ghost of Tsushima导演剪辑版,CN,40,199.0,398.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1867240,WARDOGS,GLOBAL,40,39.99,39.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2001120,双影奇境,HK,40,239.4,399.0,40,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4530370,足球经理27,HK,41,438.0,438.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 4241440,Stellaris: Willpower,GLOBAL,41,24.99,24.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-3280350,死亡搁浅2,CN,41,199.66,298.0,33,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+3280350,死亡搁浅2,CN,41,199.66,298.0,33,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1144200,Ready or Not,GLOBAL,42,24.99,49.99,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-2661300,禁闭求生2 Grounded 2,CN,42,78.4,98.0,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+2661300,禁闭求生2 Grounded 2,CN,42,78.4,98.0,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 381210,黎明杀机,HK,42,139.99,139.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2215430,Ghost of Tsushima导演剪辑版,HK,43,234.0,468.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-3347910,Rat Game,CN,43,22.0,22.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+3347910,Rat Game,CN,43,22.0,22.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 2623190,The Elder Scrolls IV: Oblivion Remastered,GLOBAL,43,29.99,49.99,40,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1466860,Age of Empires IV: Anniversary Edition,CN,44,62.65,179.0,65,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1466860,Age of Empires IV: Anniversary Edition,CN,44,62.65,179.0,65,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1771300,天国：拯救2,HK,44,148.16,448.99,67,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1799840,Queen's Domain,GLOBAL,44,19.99,19.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-3932890,Escape from Tarkov,CN,45,199.99,199.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+3932890,Escape from Tarkov,CN,45,199.99,199.99,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 2680010,The First Berserker: Khazan,HK,45,196.8,328.0,40,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 553850,HELLDIVERS™ 绝地潜兵2,GLOBAL,45,29.99,39.99,25,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-2651280,Marvel's Spider-Man 2,CN,46,266.66,398.0,33,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+2651280,Marvel's Spider-Man 2,CN,46,266.66,398.0,33,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 1222140,底特律：化身为人,HK,46,24.8,248.0,90,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1151340,Fallout 76,GLOBAL,46,19.79,59.99,67,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 374320,DARK SOULS™ III,GLOBAL,47,29.99,59.99,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 2868840,Slay the Spire 2,HK,47,119.2,149.0,20,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-553850,HELLDIVERS™ 绝地潜兵2,CN,47,148.5,198.0,25,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+553850,HELLDIVERS™ 绝地潜兵2,CN,47,148.5,198.0,25,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 2909400,FINAL FANTASY VII REBIRTH,GLOBAL,48,7.49,49.99,85,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 1888930,The Last of Us™ Part I,HK,48,234.0,468.0,50,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-413150,Stardew Valley,CN,48,48.0,48.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
-1158310,Crusader Kings III,CN,49,59.4,198.0,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+413150,Stardew Valley,CN,48,48.0,48.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
+1158310,Crusader Kings III,CN,49,59.4,198.0,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 281990,Stellaris,HK,49,95.4,318.0,70,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 438100,VRChat,GLOBAL,49,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
-1203220,永劫无间,CN,50,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T09:41:07,batch_20261124_094107
+1203220,永劫无间,CN,50,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-12-01T13:34:34,batch_20261201_133434
 2807960,战地风云™ 6,HK,50,181.17,549.0,67,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions
 570,Dota 2,GLOBAL,50,0.0,0.0,0,0,0,2026-11-24,https://store.steampowered.com/api/featuredcategories,2026-11-24T11:28:41,batch_20261124_regions

@@ -1,6 +1,6 @@
 {
   "snapshot": "2026-11-24",
-  "batch_id": "batch_20261124_regions",
+  "batch_id": "batch_20261201_133434",
   "games": {
     "raw_game_rows": 86,
     "duplicate_games": 0,
@@ -20,11 +20,11 @@
     "clean_region_rows": 148
   },
   "reviews": {
-    "raw_review_rows": 200,
+    "raw_review_rows": 952042,
     "duplicate_reviews": 0,
-    "clean_review_rows": 200,
-    "review_date_min": "2026-10-25",
-    "review_date_max": "2026-11-24"
+    "clean_review_rows": 952042,
+    "review_date_min": "2025-11-29",
+    "review_date_max": "2026-12-01"
   },
   "bridge_genre_rows": 241,
   "bridge_tag_rows": 1420

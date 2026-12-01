@@ -12,7 +12,7 @@ public class ReadWriteInterceptor implements HandlerInterceptor {
     public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) {
         String path = request.getRequestURI();
         boolean forceMaster = path.startsWith("/api/auth") || path.startsWith("/api/system")
-                || path.startsWith("/api/admin");
+                || path.startsWith("/api/admin") || path.startsWith("/api/collection");
         boolean readOnly = "GET".equalsIgnoreCase(request.getMethod()) && !forceMaster;
         ReadWriteContext.setReadOnly(readOnly);
         return true;

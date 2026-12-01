@@ -97,7 +97,7 @@
             <span>+ 免费游戏 4</span>
             <span>截断 0–100</span>
         </div>
-        <p class="muted">说明：评论事实覆盖 86 款游戏，其中真实抓取 2 款；推荐分未直接使用评论情感，避免扩样数据带来偏差。</p>
+        <p class="muted">说明：评论事实 {{ "{:,}".format(review_total) }} 条、覆盖 {{ review_games }} 款游戏，全部为真实抓取；推荐分未直接使用评论情感，避免单品口碑影响排序。</p>
     </div>
 </section>
 {% endblock %}

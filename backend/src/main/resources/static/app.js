@@ -176,11 +176,21 @@ function closeModal() { $('modalBg').classList.remove('show'); }
 
 async function addCollection(gameId) {
     try {
-        await api('/api/collection', { method: 'POST', body: { gameId } });
-        toast('已加入收藏');
+        const res = await api('/api/collection', { method: 'POST', body: { gameId } });
+        toast(res && res.added === false ? '这款游戏已在收藏中' : '已加入收藏');
         closeModal();
         if (state.tab === 'collection') renderCollection();
     } catch (e) { toast(e.message); }
+}
+
+function rankHeat(r) {
+    const n = Number(r.heatValue || 0);
+    return n ? n.toLocaleString() : '—';
+}
+
+function rankRate(r) {
+    const n = Number(r.heatValue || 0);
+    return n ? Number(r.reviewScore).toFixed(1) + '%' : '—';
 }
 
 async function renderRankings() {
@@ -198,10 +208,10 @@ async function renderRankings() {
                 </select>
             </div>
             <div class="card"><table>
-                <thead><tr><th>#</th><th>游戏</th><th>价格</th><th>折扣</th><th>热度</th><th>好评率</th></tr></thead>
+                <thead><tr><th>#</th><th>游戏</th><th>价格</th><th>折扣</th><th>评论数</th><th>好评率</th></tr></thead>
                 <tbody>${data.map(r => `<tr>
                     <td>${r.rankNum}</td><td>${esc(r.title)}</td>
-                    <td>${r.price}</td><td>${r.discount}%</td><td>${r.heatValue ?? '-'}</td><td>${r.reviewScore ?? '-'}</td>
+                    <td>${r.price}</td><td>${r.discount}%</td><td>${rankHeat(r)}</td><td>${rankRate(r)}</td>
                 </tr>`).join('')}</tbody>
             </table></div>`;
     } catch (e) { $('content').innerHTML = `<div class="card">${esc(e.message)}</div>`; }
@@ -214,7 +224,7 @@ async function loadRegion() {
         const tbody = document.querySelector('tbody');
         tbody.innerHTML = data.map(r => `<tr>
             <td>${r.rankNum}</td><td>${esc(r.title)}</td>
-            <td>${r.price}</td><td>${r.discount}%</td><td>${r.heatValue ?? '-'}</td><td>${r.reviewScore ?? '-'}</td>
+            <td>${r.price}</td><td>${r.discount}%</td><td>${rankHeat(r)}</td><td>${rankRate(r)}</td>
         </tr>`).join('');
     } catch (e) { toast(e.message); }
 }
@@ -299,9 +309,9 @@ async function renderReviews() {
         const games = await api('/api/games?size=50');
         $('content').innerHTML = `
             <h2>评论明细</h2>
-            <div class="sub">分页查询 fact_review（百万行），命中索引 idx_fact_review_game_date</div>
+            <div class="sub">只查询真实抓取评论（data_origin='crawled'），命中索引 idx_fact_review_game_date</div>
             <div class="toolbar">
-                <select id="reviewGame">${games.items.map(g => `<option value="${g.gameId}">${esc(g.title)}（${g.reviewCount} 条）</option>`).join('')}</select>
+                <select id="reviewGame">${games.items.map(g => `<option value="${g.gameId}">${esc(g.title)}</option>`).join('')}</select>
                 <button class="btn" onclick="loadReviews(1)">查询</button>
             </div>
             <div id="reviewList"></div>`;
@@ -317,16 +327,16 @@ async function loadReviews(page) {
         const pages = Math.ceil(data.total / data.size);
         $('reviewList').innerHTML = `
             <div class="card">
-                <div class="muted" style="margin-bottom:10px">共 ${Number(data.total).toLocaleString()} 条，第 ${data.page}/${pages} 页</div>
+                <div class="muted" style="margin-bottom:10px">共 ${Number(data.total).toLocaleString()} 条${data.total ? `，第 ${data.page}/${pages} 页` : ''}</div>
                 ${data.items.map(r => `<div class="review">
                     <span class="${r.votedUp ? 'up' : 'down'}">${r.votedUp ? '推荐' : '不推荐'}</span>
-                    · ${esc(r.language)} · ${esc(r.dateId)} · ${r.dataOrigin === 'expanded' ? '扩样' : '抓取'}
+                    · ${esc(r.language)} · ${esc(r.dateId)}
                     <div>${esc(r.reviewText)}</div>
-                </div>`).join('')}
-                <div style="margin-top:12px;display:flex;gap:8px">
+                </div>`).join('') || '<div class="muted">该游戏暂无真实抓取评论</div>'}
+                ${data.total ? `<div style="margin-top:12px;display:flex;gap:8px">
                     <button class="btn small" ${data.page <= 1 ? 'disabled' : ''} onclick="loadReviews(${data.page - 1})">上一页</button>
                     <button class="btn small" ${data.page >= pages ? 'disabled' : ''} onclick="loadReviews(${data.page + 1})">下一页</button>
-                </div>
+                </div>` : ''}
             </div>`;
     } catch (e) { $('reviewList').innerHTML = `<div class="card">${esc(e.message)}</div>`; }
 }
@@ -337,7 +347,7 @@ async function renderCollection() {
         const data = await api('/api/collection');
         $('content').innerHTML = `
             <h2>我的收藏</h2>
-            <div class="sub">PLAYER / ADMIN 可用，写入主库 3307</div>
+            <div class="sub">PLAYER / ADMIN 可用，写入与读取都走主库 3306</div>
             <div class="toolbar">
                 <input id="colGameId" type="number" placeholder="输入 gameId，例如 4">
                 <button class="btn" onclick="addCollection(Number($('colGameId').value))">加入收藏</button>
@@ -369,7 +379,7 @@ async function renderAdmin() {
             <div class="grid kpi">
                 <div class="kpi-box"><div class="num">${Number(stats.factReview).toLocaleString()}</div><div class="label">fact_review 总行数</div></div>
                 <div class="kpi-box"><div class="num">${Number(stats.reviewCrawled).toLocaleString()}</div><div class="label">真实抓取行</div></div>
-                <div class="kpi-box"><div class="num">${Number(stats.reviewExpanded).toLocaleString()}</div><div class="label">扩样行</div></div>
+                <div class="kpi-box"><div class="num">${Number(stats.reviewGames || 0).toLocaleString()}</div><div class="label">有真实评论的游戏</div></div>
                 <div class="kpi-box"><div class="num">${stats.users}</div><div class="label">用户数</div></div>
                 <div class="kpi-box"><div class="num">${stats.collections}</div><div class="label">收藏数</div></div>
             </div>
@@ -384,8 +394,8 @@ async function renderAdmin() {
                 </tr>`).join('')}</tbody></table>
             </div>
             <div class="card"><h3>核心表规模</h3>
-                <table><thead><tr><th>表</th><th>引擎</th><th>行数（估算）</th><th>数据 MB</th><th>索引 MB</th></tr></thead>
-                <tbody>${tables.map(t => `<tr><td>${esc(t.tableName)}</td><td>${esc(t.engine)}</td><td>${Number(t.approxRows).toLocaleString()}</td><td>${t.dataMb}</td><td>${t.indexMb}</td></tr>`).join('')}</tbody></table>
+                <table><thead><tr><th>表</th><th>引擎</th><th>行数</th><th>数据 MB</th><th>索引 MB</th></tr></thead>
+                <tbody>${tables.map(t => `<tr><td>${esc(t.tableName)}</td><td>${esc(t.engine || '-')}</td><td>${Number(t.exactRows ?? t.approxRows ?? 0).toLocaleString()}</td><td>${t.dataMb ?? 0}</td><td>${t.indexMb ?? 0}</td></tr>`).join('')}</tbody></table>
             </div>`;
     } catch (e) { $('content').innerHTML = `<div class="card">${esc(e.message)}</div>`; }
 }
@@ -404,7 +414,7 @@ async function renderSystem() {
         const rep = db.replication || {};
         $('content').innerHTML = `
             <h2>主从与运行状态</h2>
-            <div class="sub">GET 查询路由到从库 3308，写操作路由到主库 3307</div>
+            <div class="sub">GET 查询路由到从库 3308，写操作路由到主库 3306</div>
             <div class="card"><h3>健康检查</h3>
                 <div class="kpi-box">状态 ${esc(health.status)} · 游戏 ${health.games} · 评论 ${Number(health.reviews).toLocaleString()}</div>
             </div>
@@ -418,8 +428,8 @@ async function renderSystem() {
             <div class="card"><h3>复制状态</h3>
                 <table><tbody>
                     <tr><th>已配置</th><td>${rep.configured}</td></tr>
-                    <tr><th>IO 线程</th><td>${esc(rep.ioRunning || '-')}</td></tr>
-                    <tr><th>SQL 线程</th><td>${esc(rep.sqlRunning || '-')}</td></tr>
+                    <tr><th>IO 线程</th><td style="font-weight:700;color:${String(rep.ioRunning) === 'Yes' ? '#2f9e44' : '#e03131'}">${esc(rep.ioRunning || '-')}</td></tr>
+                    <tr><th>SQL 线程</th><td style="font-weight:700;color:${String(rep.sqlRunning) === 'Yes' ? '#2f9e44' : '#e03131'}">${esc(rep.sqlRunning || '-')}</td></tr>
                     <tr><th>延迟（秒）</th><td>${rep.secondsBehind ?? '-'}</td></tr>
                     <tr><th>最后错误</th><td>${esc(rep.lastError || '无')}</td></tr>
                 </tbody></table>

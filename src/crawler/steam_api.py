@@ -16,7 +16,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime
 from decimal import Decimal
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 import requests
 from bs4 import BeautifulSoup
@@ -41,6 +41,8 @@ class SteamClient:
     timeout: int = 60
     sleep_seconds: float = 1.5
     max_retries: int = 3
+    review_timeout: int = 25
+    review_retries: int = 5
     session: requests.Session = field(init=False)
 
     def __post_init__(self) -> None:
@@ -189,18 +191,31 @@ class SteamClient:
                 tags.append(text)
         return tags
 
-    def fetch_reviews(self, app_id: int, num_per_page: int = 100) -> dict[str, Any]:
-        """获取一页评论。
+    def fetch_reviews_page(
+        self,
+        app_id: int,
+        cursor: str = "*",
+        num_per_page: int = 100,
+        language: str = "all",
+        day_range: int = 365,
+    ) -> dict[str, Any]:
+        """获取单页评论，cursor 传 "*" 表示第一页。
 
+        新接口默认只返回最近 30 天，必须显式传 day_range（上限 365）才能拿到一年。
         新接口对匿名请求限流很严，使用独立连接并在失败时退避重试。
         """
         params = {
             "appid": app_id,
             "num_per_page": min(max(num_per_page, 1), 100),
-            "languages[0]": "all",
+            "languages[0]": language,
+            "filter": "all",
+            "review_type": "all",
+            "purchase_type": "all",
+            "day_range": min(max(day_range, 1), 365),
+            "cursor": cursor or "*",
         }
         last_error: Exception | None = None
-        for attempt in range(1, self.max_retries + 1):
+        for attempt in range(1, self.review_retries + 1):
             session = requests.Session()
             session.headers.update(
                 {
@@ -210,7 +225,7 @@ class SteamClient:
                 }
             )
             try:
-                response = session.get(REVIEWS_API, params=params, timeout=self.timeout)
+                response = session.get(REVIEWS_API, params=params, timeout=self.review_timeout)
                 if response.status_code in (403, 429):
                     raise RuntimeError(f"HTTP {response.status_code}，评论接口限流")
                 response.raise_for_status()
@@ -220,12 +235,81 @@ class SteamClient:
                 return payload.get("response", payload)
             except Exception as exc:  # noqa: BLE001
                 last_error = exc
-                LOGGER.warning("评论请求失败（%s/%s）appid=%s: %s", attempt, self.max_retries, app_id, exc)
-                if attempt < self.max_retries:
-                    time.sleep(min(60, 15 * attempt) + random.uniform(0, 3))
+                LOGGER.warning("评论请求失败（%s/%s）appid=%s cursor=%s: %s", attempt, self.review_retries, app_id, str(cursor)[:24], exc)
+                if attempt < self.review_retries:
+                    time.sleep(min(45, 5 * attempt) + random.uniform(0, 2))
             finally:
                 session.close()
         raise RuntimeError(f"评论请求最终失败: {app_id}") from last_error
+
+    def fetch_reviews(
+        self,
+        app_id: int,
+        max_reviews: int = 100,
+        num_per_page: int = 100,
+        start_cursor: str = "*",
+        page_delay: float = 0.0,
+        on_page: Callable[[dict[str, Any]], None] | None = None,
+        language: str = "all",
+        day_range: int = 365,
+    ) -> dict[str, Any]:
+        """按 cursor 连续翻页抓取评论，直到达到上限或翻完。
+
+        on_page 每页回调一次，参数含 page_index / cursor / next_cursor / reviews / summary，
+        上层可用它把每页落盘，实现断点续抓。
+        """
+        reviews: list[dict[str, Any]] = []
+        seen: set[str] = set()
+        visited_cursors: set[str] = {start_cursor or "*"}
+        summary: dict[str, Any] = {}
+        cursor = start_cursor or "*"
+        pages = 0
+        truncated = False
+
+        while True:
+            page = self.fetch_reviews_page(
+                app_id, cursor=cursor, num_per_page=num_per_page, language=language, day_range=day_range
+            )
+            pages += 1
+            if not summary and isinstance(page.get("query_summary"), dict):
+                summary = page["query_summary"]
+            batch = page.get("reviews") or []
+            for review in batch:
+                review_id = str(review.get("recommendationid") or "")
+                if review_id and review_id not in seen:
+                    seen.add(review_id)
+                    reviews.append(review)
+            next_cursor = str(page.get("cursor") or "")
+            if on_page is not None:
+                on_page(
+                    {
+                        "page_index": pages,
+                        "cursor": cursor,
+                        "next_cursor": next_cursor,
+                        "reviews": batch,
+                        "summary": page.get("query_summary") or {},
+                    }
+                )
+            if len(reviews) >= max_reviews:
+                truncated = True
+                break
+            if not batch:
+                break
+            if not next_cursor or next_cursor == cursor or next_cursor in visited_cursors:
+                break
+            visited_cursors.add(next_cursor)
+            cursor = next_cursor
+            if page_delay > 0:
+                time.sleep(page_delay + random.uniform(0, 0.2))
+
+        return {
+            "query_summary": summary,
+            "reviews": reviews,
+            "pages": pages,
+            "fetched": len(reviews),
+            "cursor": cursor,
+            "truncated": truncated,
+        }
 
 
 def cents_to_float(value: Any) -> float:

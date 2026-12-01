@@ -2,7 +2,8 @@
 
 用法示例：
     python src/crawler/run_crawl.py --regions CN --limit 20 --reviews 0
-    python src/crawler/run_crawl.py --regions CN,HK,GLOBAL --limit 50 --reviews 10 --review-delay 30
+    python src/crawler/run_crawl.py --regions CN --limit 50 --reviews 50 --max-per-game 20000
+    python src/crawler/run_crawl.py --regions CN --reviews 1 --only-app-ids 1426210 --max-per-game 10000
 """
 
 from __future__ import annotations
@@ -10,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import shutil
 import sys
 import time
 from datetime import date, datetime
@@ -31,6 +33,37 @@ from src.crawler.steam_api import (
 )
 
 LOGGER = logging.getLogger("steam_crawl")
+_PROGRESS_STARTED: dict[int, float] = {}
+
+
+def render_progress(app_id: int, title: str, page: int, fetched: int, target: int) -> None:
+    """在命令行原地刷新抓取进度（不写日志），Windows 控制台同样可用。"""
+    started = _PROGRESS_STARTED.setdefault(app_id, time.time())
+    elapsed = max(time.time() - started, 0.001)
+    rate = fetched / elapsed
+    remain = max(target - fetched, 0)
+    eta = remain / rate if rate > 0 else 0
+    pct = min(fetched / target * 100, 100.0) if target else 0.0
+    width = 24
+    filled = int(width * pct / 100)
+    bar = "=" * filled + (">" if filled < width else "") + "." * max(width - filled - 1, 0)
+    name = (title or str(app_id))[:18]
+    line = (
+        f"\r  正在爬取 {name}  第 {page:>3} 页  [{bar}] {pct:5.1f}%  "
+        f"{fetched:,}/{target:,} 条  {rate:5.1f} 条/秒  剩余 {int(eta // 60)}分{int(eta % 60):02d}秒"
+    )
+    sys.stdout.write(line[:150].ljust(150))
+    sys.stdout.flush()
+
+
+def finish_progress(app_id: int, title: str, fetched: int, target: int) -> None:
+    elapsed = max(time.time() - _PROGRESS_STARTED.get(app_id, time.time()), 0.001)
+    sys.stdout.write(
+        f"\r  已完成 {(title or str(app_id))[:18]}：{fetched:,} 条，用时 {int(elapsed // 60)}分{int(elapsed % 60):02d}秒"
+        .ljust(150) + "\n"
+    )
+    sys.stdout.flush()
+    _PROGRESS_STARTED.pop(app_id, None)
 
 
 def parse_args() -> argparse.Namespace:
@@ -39,8 +72,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--source", choices=["search", "featured"], default="search", help="榜单来源：搜索页可抓 50 条，featured 只有 10 条")
     parser.add_argument("--limit", type=int, default=50, help="每个地区采集的热销榜数量")
     parser.add_argument("--reviews", type=int, default=0, help="每个地区采集评论的游戏数，0 表示不采集")
+    parser.add_argument("--max-per-game", type=int, default=2000, help="单款游戏最多抓多少条评论")
+    parser.add_argument("--only-app-ids", default="", help="只抓这些 app_id 的评论，逗号分隔，用于压测")
+    parser.add_argument("--no-resume", action="store_true", help="忽略已抓页面，从头抓评论")
     parser.add_argument("--sleep", type=float, default=2.0, help="普通请求间隔秒数")
-    parser.add_argument("--review-delay", type=float, default=30.0, help="评论请求间隔秒数")
+    parser.add_argument("--review-delay", type=float, default=0.5, help="评论每页之间的间隔秒数")
+    parser.add_argument("--cooldown", type=float, default=300.0, help="某款评论抓取失败后，整批暂停多少秒再继续")
     parser.add_argument("--snapshot-date", default=date.today().isoformat(), help="快照日期 YYYY-MM-DD")
     parser.add_argument("--batch-id", default=None, help="批次号，默认自动生成")
     parser.add_argument("--force", action="store_true", help="忽略缓存重新请求")
@@ -75,6 +112,155 @@ def read_jsonl(path: Path) -> list[dict[str, Any]]:
         return []
     with path.open("r", encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
+
+
+def dump_json(path: Path, payload: Any) -> None:
+    """紧凑写 JSON，评论页和最终结果用它，避免 indent 把文件放大一倍。"""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def collect_review_pages(pages_dir: Path) -> list[dict[str, Any]]:
+    pages: list[dict[str, Any]] = []
+    for page_file in sorted(pages_dir.glob("*.json")):
+        try:
+            pages.append(json.loads(page_file.read_text(encoding="utf-8")))
+        except Exception as exc:  # noqa: BLE001
+            LOGGER.warning("评论页损坏，已忽略 %s: %s", page_file, exc)
+    return pages
+
+
+def assemble_reviews(pages: list[dict[str, Any]], max_per_game: int) -> dict[str, Any]:
+    """把分页文件按 recommendationid 去重合并成一份结果。"""
+    unique: dict[str, dict[str, Any]] = {}
+    summary: dict[str, Any] = {}
+    cursor = "*"
+    for page in pages:
+        if not summary and page.get("summary"):
+            summary = page["summary"]
+        for review in page.get("reviews") or []:
+            review_id = str(review.get("recommendationid") or "")
+            if review_id and review_id not in unique:
+                unique[review_id] = review
+        cursor = page.get("next_cursor") or cursor
+    reviews = list(unique.values())[:max_per_game]
+    return {
+        "query_summary": summary,
+        "reviews": reviews,
+        "pages": len(pages),
+        "fetched": len(reviews),
+        "cursor": cursor,
+        "truncated": len(reviews) >= max_per_game,
+        "crawl_time": datetime.now().isoformat(timespec="seconds"),
+    }
+
+
+def crawl_reviews_for_app(
+    client: SteamClient,
+    region_dir: Path,
+    app_id: int,
+    max_per_game: int,
+    page_delay: float,
+    force: bool,
+    title: str = "",
+) -> dict[str, Any]:
+    """单款游戏翻页抓评论；每页落盘，进程中断后可续抓，完成后合并并清理分页。"""
+    reviews_dir = region_dir / "reviews"
+    pages_dir = reviews_dir / "_pages" / str(app_id)
+    final_path = reviews_dir / f"{app_id}.json"
+
+    if force and pages_dir.exists():
+        shutil.rmtree(pages_dir)
+
+    pages_dir.mkdir(parents=True, exist_ok=True)
+
+    # 旧版单页结果（无分页目录）迁移成第 0 页，续抓时只多抓一页做去重
+    if final_path.exists() and not any(pages_dir.glob("*.json")) and not force:
+        try:
+            old = read_json(final_path)
+        except Exception:  # noqa: BLE001
+            old = {}
+        if old.get("reviews"):
+            dump_json(
+                pages_dir / "00000.json",
+                {
+                    "seq": 0,
+                    "cursor": "*",
+                    "next_cursor": old.get("cursor") or "*",
+                    "reviews": old.get("reviews") or [],
+                    "summary": old.get("query_summary") or {},
+                },
+            )
+
+    pages = collect_review_pages(pages_dir)
+    seen: set[str] = set()
+    for page in pages:
+        for review in page.get("reviews") or []:
+            review_id = str(review.get("recommendationid") or "")
+            if review_id:
+                seen.add(review_id)
+    total = len(seen)
+
+    if total >= max_per_game and final_path.exists():
+        LOGGER.info("评论已达单款上限 %s，跳过 appid=%s", total, app_id)
+        return read_json(final_path)
+
+    last = pages[-1] if pages else None
+    start_cursor = str((last or {}).get("next_cursor") or "*")
+    seq_start = int((last or {}).get("seq") or 0) + 1
+    remaining = max_per_game - total
+
+    if remaining <= 0 or (last and not str(last.get("next_cursor") or "").strip()):
+        payload = assemble_reviews(pages, max_per_game)
+        dump_json(final_path, payload)
+        shutil.rmtree(pages_dir, ignore_errors=True)
+        return payload
+
+    def on_page(page: dict[str, Any]) -> None:
+        seq = seq_start + int(page["page_index"]) - 1
+        dump_json(
+            pages_dir / f"{seq:05d}.json",
+            {
+                "seq": seq,
+                "cursor": page["cursor"],
+                "next_cursor": page["next_cursor"],
+                "reviews": page["reviews"],
+                "summary": page["summary"],
+            },
+        )
+        for review in page["reviews"]:
+            review_id = str(review.get("recommendationid") or "")
+            if review_id:
+                seen.add(review_id)
+        LOGGER.info(
+            "appid=%s 第 %s 页，累计 %s 条",
+            app_id,
+            page["page_index"],
+            len(seen),
+        )
+        render_progress(app_id, title, int(page["page_index"]), len(seen), max_per_game)
+
+    sys.stdout.write(
+        f">>> 开始抓取 {(title or str(app_id))}（appid={app_id}）最近一年评论，目标 {max_per_game:,} 条\n"
+    )
+    sys.stdout.flush()
+    client.fetch_reviews(
+        app_id,
+        max_reviews=remaining,
+        start_cursor=start_cursor,
+        page_delay=page_delay,
+        on_page=on_page,
+    )
+    pages = collect_review_pages(pages_dir)
+    payload = assemble_reviews(pages, max_per_game)
+    dump_json(final_path, payload)
+    finish_progress(app_id, title, len(payload.get("reviews") or []), max_per_game)
+    shutil.rmtree(pages_dir, ignore_errors=True)
+    try:
+        pages_dir.parent.rmdir()
+    except OSError:
+        pass
+    return payload
 
 
 def load_or_fetch_json(path: Path, force: bool, fetcher) -> Any:
@@ -253,27 +439,34 @@ def main() -> int:
             "region_sales_rows": len(region_rows_for_region),
         }
 
-        if args.reviews > 0:
-            for item in items[: args.reviews]:
-                app_id = int(item.get("app_id") or item.get("id"))
-                review_path = region_dir / "reviews" / f"{app_id}.json"
-                if review_path.exists() and not args.force:
-                    LOGGER.info("使用缓存评论 %s", review_path)
-                    continue
+        if args.reviews > 0 or args.only_app_ids:
+            if args.only_app_ids:
+                review_app_ids = [int(value) for value in args.only_app_ids.split(",") if value.strip()]
+            else:
+                review_app_ids = [int(item.get("app_id") or item.get("id")) for item in items[: args.reviews]]
+            for app_id in review_app_ids:
                 try:
-                    payload = client.fetch_reviews(app_id, num_per_page=100)
-                    write_json(review_path, payload)
-                    review_count = len(payload.get("reviews", []))
+                    payload = crawl_reviews_for_app(
+                        client,
+                        region_dir,
+                        app_id,
+                        max_per_game=args.max_per_game,
+                        page_delay=args.review_delay,
+                        force=args.force or args.no_resume,
+                        title=str((game_rows.get(app_id) or {}).get("title") or ""),
+                    )
+                    review_count = int(payload.get("fetched") or 0)
                     summary["regions"][region_code].setdefault("review_games", 0)
                     summary["regions"][region_code]["review_games"] += 1
                     summary["regions"][region_code].setdefault("review_rows", 0)
                     summary["regions"][region_code]["review_rows"] += review_count
-                    LOGGER.info("评论 %s 写入 %s 条", app_id, review_count)
+                    LOGGER.info("评论 appid=%s 共 %s 条（%s 页）", app_id, review_count, payload.get("pages"))
                 except Exception as exc:  # noqa: BLE001
                     LOGGER.error("评论抓取失败 appid=%s: %s", app_id, exc)
                     summary["failed_reviews"].append({"app_id": app_id, "region": region_code, "error": str(exc)})
-                finally:
-                    time.sleep(args.review_delay)
+                    if args.cooldown > 0:
+                        LOGGER.info("冷却 %.0f 秒后继续下一款", args.cooldown)
+                        time.sleep(args.cooldown)
 
     deduped_region_rows: dict[tuple[str, int], dict[str, Any]] = {}
     for row in region_rows:

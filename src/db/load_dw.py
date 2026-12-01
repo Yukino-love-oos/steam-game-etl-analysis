@@ -52,6 +52,46 @@ def to_date(value: Any) -> date | None:
         return None
 
 
+def safe_int(value: Any, default: int | None = 0) -> int | None:
+    """把 NaN/空值/字符串安全转换为 int，避免 PyMySQL 拒收 nan。"""
+    if value is None or value == "":
+        return default
+    try:
+        if pd.isna(value):
+            return default
+    except (TypeError, ValueError):
+        pass
+    try:
+        return int(float(value))
+    except (TypeError, ValueError):
+        return default
+
+
+def safe_float(value: Any, default: float = 0.0) -> float:
+    if value is None or value == "":
+        return default
+    try:
+        if pd.isna(value):
+            return default
+    except (TypeError, ValueError):
+        pass
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return default
+
+
+def safe_str(value: Any) -> str:
+    if value is None:
+        return ""
+    try:
+        if pd.isna(value):
+            return ""
+    except (TypeError, ValueError):
+        pass
+    return str(value)
+
+
 def get_batch_id(explicit: str | None) -> str:
     if explicit:
         return explicit
@@ -97,7 +137,13 @@ def ensure_named_dimension(
     return int(row[id_column]) if row else None
 
 
+_REGION_CACHE: dict[str, int] = {}
+_DATE_CACHE: dict[int, int] = {}
+
+
 def ensure_region(cur, region_code: str) -> int:
+    if region_code in _REGION_CACHE:
+        return _REGION_CACHE[region_code]
     region_name, currency = REGION_MAP.get(region_code, (region_code, "USD"))
     cur.execute(
         """
@@ -108,13 +154,17 @@ def ensure_region(cur, region_code: str) -> int:
         (region_code, region_name, currency),
     )
     cur.execute("SELECT region_id FROM dim_region WHERE region_code = %s", (region_code,))
-    return int(cur.fetchone()["region_id"])
+    region_id = int(cur.fetchone()["region_id"])
+    _REGION_CACHE[region_code] = region_id
+    return region_id
 
 
 def ensure_date(cur, value: date | None) -> int | None:
     if value is None:
         return None
     date_id = int(value.strftime("%Y%m%d"))
+    if date_id in _DATE_CACHE:
+        return date_id
     iso = value.isocalendar()
     cur.execute(
         """
@@ -126,6 +176,7 @@ def ensure_date(cur, value: date | None) -> int | None:
         """,
         (date_id, value.isoformat(), value.year, value.month, value.day, iso.week, (value.month - 1) // 3 + 1),
     )
+    _DATE_CACHE[date_id] = date_id
     return date_id
 
 
@@ -197,20 +248,20 @@ def main() -> None:
                     """,
                     (
                         app_id,
-                        game.get("title"),
-                        game.get("type"),
+                        safe_str(game.get("title")),
+                        safe_str(game.get("type")),
                         to_date(game.get("release_date")),
-                        float(game.get("price") or 0),
+                        safe_float(game.get("price")),
                         currency,
-                        int(game.get("discount") or 0),
-                        float(game.get("review_score") or 0),
-                        int(game.get("review_count") or 0),
+                        safe_int(game.get("discount")),
+                        safe_float(game.get("review_score")),
+                        safe_int(game.get("review_count")),
                         int(game["metascore"]) if game.get("metascore") not in (None, "") and not pd.isna(game.get("metascore")) else None,
-                        game.get("platforms") or "",
-                        game.get("short_description") or "",
+                        safe_str(game.get("platforms")),
+                        safe_str(game.get("short_description")),
                         developer_id,
                         publisher_id,
-                        game.get("source_url") or "",
+                        safe_str(game.get("source_url")),
                         game.get("crawl_time"),
                         batch_id,
                     ),
@@ -253,7 +304,7 @@ def main() -> None:
                         VALUES (%s, %s, %s)
                         ON DUPLICATE KEY UPDATE weight = VALUES(weight)
                         """,
-                        (game_id, tag_id, float(row.get("weight") or 1)),
+                        (game_id, tag_id, safe_float(row.get("weight"), 1.0)),
                     )
                     counts["bridge_tag"] += 1
 
@@ -280,16 +331,41 @@ def main() -> None:
                         region_id,
                         date_id,
                         int(row["rank_num"]) if not pd.isna(row["rank_num"]) else None,
-                        float(row["price"] or 0),
-                        int(row["discount"] or 0),
-                        int(row["rank_change"] or 0),
-                        int(row["heat_value"] or 0),
+                        safe_float(row["price"]),
+                        safe_int(row["discount"]),
+                        safe_int(row["rank_change"]),
+                        safe_int(row["heat_value"]),
                         review_score_map.get(app_id, 0),
                         row.get("source_url") or "",
                         batch_id,
                     ),
                 )
                 counts["fact_region_sales"] += 1
+
+            review_batch: list[tuple[Any, ...]] = []
+            review_sql_prefix = """
+                INSERT INTO fact_review
+                    (review_id, game_id, region_id, date_id, voted_up, votes_up, playtime,
+                     language, review_length, review_text, source_url, batch_id)
+                VALUES """
+            review_sql_suffix = """
+                ON DUPLICATE KEY UPDATE
+                    voted_up = VALUES(voted_up), votes_up = VALUES(votes_up), playtime = VALUES(playtime),
+                    language = VALUES(language), review_length = VALUES(review_length),
+                    review_text = VALUES(review_text), region_id = VALUES(region_id), date_id = VALUES(date_id)
+                """
+
+            def flush_reviews() -> None:
+                if not review_batch:
+                    return
+                row_placeholder = "(" + ",".join(["%s"] * 12) + ")"
+                placeholders = ",".join([row_placeholder] * len(review_batch))
+                params = [value for item in review_batch for value in item]
+                cur.execute(review_sql_prefix + placeholders + review_sql_suffix, params)
+                counts["fact_review"] += len(review_batch)
+                review_batch.clear()
+                if counts["fact_review"] % 50000 < 1000:
+                    print(f"fact_review 已写入 {counts['fact_review']:,} 行", flush=True)
 
             for _, row in reviews.iterrows():
                 app_id = int(row["app_id"])
@@ -298,33 +374,25 @@ def main() -> None:
                     continue
                 region_id = ensure_region(cur, str(row["region_code"]))
                 date_id = ensure_date(cur, to_date(row["review_date"]))
-                cur.execute(
-                    """
-                    INSERT INTO fact_review
-                        (review_id, game_id, region_id, date_id, voted_up, votes_up, playtime,
-                         language, review_length, review_text, source_url, batch_id)
-                    VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
-                    ON DUPLICATE KEY UPDATE
-                        voted_up = VALUES(voted_up), votes_up = VALUES(votes_up), playtime = VALUES(playtime),
-                        language = VALUES(language), review_length = VALUES(review_length),
-                        review_text = VALUES(review_text), region_id = VALUES(region_id), date_id = VALUES(date_id)
-                    """,
+                review_batch.append(
                     (
                         str(row["review_id"]),
                         game_id,
                         region_id,
                         date_id,
-                        int(row["voted_up"]),
-                        int(row["votes_up"]),
-                        int(row["playtime"]),
-                        row.get("language") or "",
-                        int(row["review_length"]),
-                        row.get("review_text") or "",
-                        row.get("source_url") or "",
+                        safe_int(row["voted_up"]),
+                        safe_int(row["votes_up"]),
+                        safe_int(row["playtime"]),
+                        safe_str(row.get("language")),
+                        safe_int(row["review_length"]),
+                        safe_str(row.get("review_text")),
+                        safe_str(row.get("source_url")),
                         batch_id,
-                    ),
+                    )
                 )
-                counts["fact_review"] += 1
+                if len(review_batch) >= 1000:
+                    flush_reviews()
+            flush_reviews()
 
         conn.commit()
         message = json.dumps(counts, ensure_ascii=False)
