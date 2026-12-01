@@ -10,7 +10,7 @@
 |---|---|---|
 | 自选题目、业务闭环、≥3 类角色、≥5 个核心流程 | Steam 市场分析；ADMIN / ANALYST / PLAYER 三类角色；登录、游戏检索、区域榜单、市场分析、个性化推荐、收藏、用户角色管理 7 条流程 | `backend/`、`docs/评分标准对照.md` |
 | 索引设计与失效分析 | 主键/唯一键/普通索引/外键齐全；补充 `(game_id, voted_up)` 覆盖索引；给出 `YEAR()`、前置通配符、表达式计算导致失效的 EXPLAIN | `docs/数据库高级特性验证.md` |
-| SQL 优化与 EXPLAIN 验证 | 同一统计查询：优化前 1357 ms，补覆盖索引后 3.35 ms（`EXPLAIN ANALYZE` 实测） | 同上 |
+| SQL 优化与 EXPLAIN 验证 | 同一统计查询：优化前 3181 ms，补覆盖索引后 16.4 ms（首次；热缓存 4.64 ms，`EXPLAIN ANALYZE` 实测） | 同上 |
 | 事务与并发控制 | 事务提交/回滚、REPEATABLE READ / READ COMMITTED 对比、`SELECT ... FOR UPDATE` 行锁等待超时（错误码 1205） | `scripts/transaction_demo.py` |
 | 主键、外键与约束 | 7 维 + 2 桥 + 2 事实，全部主键/外键/唯一键；评论、榜单事实表外键关联维度 | `sql/03_create_dw.sql` |
 | binlog 恢复 | 全量备份 + `mysqlbinlog` 按位置回放：模拟误删后从 3 行恢复到 5 行 | `scripts/pitr_demo.ps1` |
