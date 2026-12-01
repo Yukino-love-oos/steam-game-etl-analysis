@@ -1,8 +1,8 @@
 # 基于 ETL 的 Steam 游戏市场数据分析与推荐系统
 
-一个可本地部署的课程综合项目：**Python 采集/清洗 → MySQL 星型数仓（百万级评论）→ Kettle 转换 → Spring Boot + Redis + 主从读写分离 → Flask / Spring Boot 双展示端**。
+一个可本地部署的课程综合项目：**Python 采集/清洗 → MySQL 8.0 星型数仓（95 万级真实评论）→ Kettle 转换 → Spring Boot + 主从读写分离 → Flask / Spring Boot 双展示端**。
 
-仓库自带 2026-11-24 的原始数据、清洗结果、Excel 与图表；克隆后按本文档初始化数据库即可运行，不需要重新爬取。
+> **当前数据口径**：`fact_review` 共 **952,042** 条，全部 `data_origin='crawled'`，不使用模板扩样。仓库只保留代码、文档、图表和小体量清洗结果，不含 418 MB 的 `reviews.csv` 和约 428 MB 的原始 JSON；完整数据通过整库包 `steam_dw_share.sql` 交付。
 
 ## 一、项目能力与评分标准对照
 
@@ -14,26 +14,27 @@
 | 事务与并发控制 | 事务提交/回滚、REPEATABLE READ / READ COMMITTED 对比、`SELECT ... FOR UPDATE` 行锁等待超时（错误码 1205） | `scripts/transaction_demo.py` |
 | 主键、外键与约束 | 7 维 + 2 桥 + 2 事实，全部主键/外键/唯一键；评论、榜单事实表外键关联维度 | `sql/03_create_dw.sql` |
 | binlog 恢复 | 全量备份 + `mysqlbinlog` 按位置回放：模拟误删后从 3 行恢复到 5 行 | `scripts/pitr_demo.ps1` |
-| 主从复制或读写分离 | MySQL 3307 主库 → 3308 从库，ROW 复制，Seconds_Behind_Source=0；Spring Boot 按 GET/写请求路由 | `scripts/setup_replica.ps1`、`backend/.../RoutingDataSource.java` |
+| 主从复制或读写分离 | MySQL **3306 主库 → 3308 从库**，ROW 复制，`Seconds_Behind_Source=0`；Spring Boot 按 GET/写请求路由 | `scripts/setup_replica.ps1`、`backend/.../RoutingDataSource.java` |
 | 核心业务表 ≥10 张 | 数据仓库 11 张（7 维 + 2 桥 + 2 事实），另有用户/角色/收藏 4 张 | `sql/` |
-| 核心数据 ≥100 万条 | `fact_review` 共 **1,000,200** 行（200 行真实抓取 + 1,000,000 行扩样），可现场 `COUNT`、分页、聚合 | `etl/expand_reviews.py` |
+| 核心数据规模 | `fact_review` **952,042 行**（约 95 万），全部真实抓取；可现场 `COUNT`、分页、聚合 | 本文“数据快照”、`/api/health` |
 | Spring Boot 及中间件 | Spring Boot 3.3.5 + JDBC + HikariCP + Redis 缓存 + MySQL 主从 | `backend/` |
-| 可本地部署运行 | `run/bootstrap.ps1` 一键建库入仓；`run/start_backend.ps1` 启动；从库未启动时自动退化为单库 | 本文“快速开始” |
+| 可本地部署运行 | 导入整库包即可运行；`run/start_backend.ps1`、`run/start_web.ps1` 分服务启动；从库未启动时自动退化为单库 | 本文“快速开始” |
 | AI / Agent 加分项 | 按课程要求不实现 | — |
 
 ## 二、数据快照
 
-- 去重游戏 **86** 款（CN 50 / HK 50 / GLOBAL 48）
-- 区域榜单 **148** 条；品类桥接 **241** 条；标签桥接 **1420** 条
-- 评论 **1,000,200** 条：其中 `data_origin='crawled'` 200 条为 Steam 页面真实抓取，`data_origin='expanded'` 1,000,000 条为基于种子评论的模板化扩样
-- 维度：`dim_game=86`、`dim_genre=36`、`dim_tag=275`、`dim_developer=70`、`dim_publisher=53`、`dim_region=3`、`dim_date=365`
-- 原始文件 **269** 个；`etl_log` 批次含 `batch_20261124_094107`、`batch_20261124_regions`、`batch_20261129_expand`
+- 去重游戏 **86** 款；区域榜单覆盖 CN 50 条、HK 50 条、GLOBAL 48 条，共 **148** 条
+- 品类桥接 **241** 条；标签桥接 **1420** 条
+- 评论 **952,042** 条：`data_origin='crawled'` 952,042 条，`expanded` 0 条；整体好评率 **78.8%**；评论日期范围 2025-11-29 至 2026-12-01
+- 有评论的游戏 **68** 款（其余 18 款为榜单/目录游戏，暂无评论样本）
+- 维度：`dim_game=86`、`dim_genre=36`、`dim_tag=275`、`dim_developer=70`、`dim_publisher=53`、`dim_region=3`、`dim_date=398`
+- 抓取快照：`data/raw/json/2026-11-24/`；仓库只保留少量原始样本，全量原始 JSON 不随仓库分发
 
-> **数据真实性说明**：仓库不把扩样数据伪装成原始抓取。`fact_review.data_origin` 明确区分 `crawled` / `expanded`，管理端“用户与角色”页可直接看到两类行数。扩样只用于满足“百万级数据、可现场查询/聚合”的课程硬指标；真实抓取的 200 条评论、86 款游戏、148 条榜单均为原始数据。
+> **数据真实性说明**：`fact_review` 全部为 `crawled`，没有 `expanded` 行。项目在约 95 万条真实评论处停止补抓，未用模板扩样凑 100 万；页面与图表按 **952,042** 口径，报告/PPT 需同步更新，避免再出现 `1,000,200` 或“扩样”旧口径。
 
 ## 三、技术栈
 
-- **数据层**：MySQL 8.0（主库 3306/3307、从库 3308）、InnoDB、binlog、主从复制
+- **数据层**：MySQL 8.0（主库 **3306**、从库 **3308**）、InnoDB、binlog、主从复制
 - **ETL**：Python 3.10+、pandas、numpy、PyMySQL、openpyxl；Kettle 9（可选）
 - **后端**：Java 17、Spring Boot 3.3.5、Spring JDBC、HikariCP、Redis（可选缓存）、PBKDF2 口令散列
 - **前端**：Flask + Jinja2（展示端，5000）、Spring Boot 内置静态控制台（8080）
@@ -44,9 +45,9 @@
 ### 1. 前置
 
 - Python 3.10+（推荐 3.13）
-- MySQL 8.0（默认 `127.0.0.1:3306`，root 密码按本机设置）
+- MySQL 8.0（默认 `127.0.0.1:3306`；排序规则使用 `utf8mb4_0900_ai_ci`，MySQL 5.7 不支持）
 - JDK 17（Spring Boot 需要）
-- Maven 3.9+（仅首次构建 jar 时需要）
+- Maven 3.9+（仅首次从源码构建 jar 时需要；直接使用已构建 jar 可不装）
 - 可选：Redis（分析接口缓存）、Kettle 9（转换作业）
 
 ### 2. 克隆与 Python 依赖
@@ -60,49 +61,64 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### 3. 配置数据库
-
-任选一种，**不要把真实密码提交到仓库**。
-
-方式 A：环境变量（推荐）
-
-```powershell
-$env:STEAM_DB_HOST = "127.0.0.1"
-$env:STEAM_DB_PORT = "3306"
-$env:STEAM_DB_USER = "root"
-$env:STEAM_DB_PASSWORD = "你的MySQL密码"
-```
-
-方式 B：配置文件
+### 3. 配置数据库连接
 
 ```powershell
 Copy-Item config\db.example.json config\db.json
-# 编辑 config\db.json；该文件已被 .gitignore 排除
+# 编辑 config\db.json，填入本机 MySQL 的 host / port / user / password
 ```
 
-优先级：环境变量 > `config/db.json` > 默认 `127.0.0.1:3306`。
+`config/db.json` 已被 `.gitignore` 排除，不要把真实密码提交到仓库。后端、Flask、Python 脚本都优先读取该文件；也可以用环境变量覆盖。
 
-### 4. 一键初始化（建库、入仓、扩样到 100 万、图表）
+### 4. 准备数据库（二选一）
+
+#### 方式 A（推荐）：导入整库包
+
+仓库不包含 418 MB 的 `reviews.csv` 和约 428 MB 的原始 JSON。向项目负责人获取整库包：
+
+- `steam_dw_share.zip`（约 173 MB，解压得到 `steam_dw_share.sql`，约 452 MB）
+- 或直接获取 `steam_dw_share.sql`
+
+整库包已包含 `steam_dw` 的表结构、952,042 条评论、维表/桥表、应用账号，导入后即可运行：
 
 ```powershell
-.\run\bootstrap.ps1
+& "C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" -uroot -p --default-character-set=utf8mb4 -e "source C:/path/to/steam_dw_share.sql"
 ```
 
-只建基础数据、不扩样（快速体验）：
+> 注意：dump 内含 `DROP TABLE` / `CREATE TABLE`，会重建 `steam_dw` 中的同名表。不要导入到已有重要数据的库。
+
+#### 方式 B：从全量清洗 CSV 重建
+
+如果拿到的是全量清洗文件，而不是整库包，将以下文件放入 `data/clean/`：
+
+- `reviews.csv`（约 418 MB，952,042 行）
+- `games.csv`、`region_sales.csv`
+- `bridge_game_genre.csv`、`bridge_game_tag.csv`
+
+然后按顺序执行：
 
 ```powershell
-$env:REVIEW_EXPAND = "0"
-.\run\bootstrap.ps1 -SkipInstall
+python src\db\init_db.py
+python src\db\load_dw.py
+python src\db\ensure_indexes.py
 ```
+
+> **不要运行 `run\bootstrap.ps1`**。它是旧版“扩样到 100 万”的一键脚本，会追加 100 万条 `expanded` 数据；当前项目不使用扩样，运行后会把库变成约 195 万条，与页面、图表、报告口径不一致。
 
 ### 5. 启动 Spring Boot 控制台（8080）
 
-![Spring Boot 控制台](docs/screenshots/spring_login.png)
+从源码构建：
 
 ```powershell
 $env:JAVA_HOME = "C:\path\to\jdk-17"
 $env:MAVEN_HOME = "C:\path\to\apache-maven-3.9.9"
 .\run\start_backend.ps1 -Build
+```
+
+如果已拿到构建好的 `steam-dw-backend.jar`，放到 `backend\target\` 后直接启动，不需要 Maven：
+
+```powershell
+.\run\start_backend.ps1
 ```
 
 访问 <http://127.0.0.1:8080>，内置演示账号：
@@ -130,6 +146,7 @@ $env:MYSQL_PASSWORD = "你的MySQL密码"
 ```
 
 脚本会：初始化 3308 数据目录 → 启动从库 → 建复制账号 → 全量备份 → 导入 → `CHANGE REPLICATION SOURCE` → `START REPLICA`。
+
 Spring Boot 启动时探测 3308：可用则 GET 查询走从库，不可用则自动退化为单库，不会启动失败。
 
 ### 8. 启动 Redis（可选）
@@ -170,7 +187,7 @@ python -m pytest tests -q          # 预期 23 passed
 - 评论事实：`review_id` 主键，`game_id/date_id` 复合索引，`language`、`date_id`、`data_origin` 辅助索引；新增 `(game_id, voted_up)` 覆盖索引
 - 事务：入仓脚本单事务提交/回滚；`transaction_demo.py` 演示回滚、RR/RC 隔离、行锁超时
 - binlog：MySQL 8 默认开启；`pitr_demo.ps1` 完整演示“备份 → 误删 → 还原 → 回放 → 校验”
-- 主从：3307 → 3308，`server-id=1/2`，ROW 格式；`/api/system/db` 返回 IO/SQL 线程与延迟
+- 主从：**3306 → 3308**，`server-id=1/2`，ROW 格式；`/api/system/db` 返回 IO/SQL 线程与延迟
 - 读写分离：GET 查询走从库，POST/PUT/DELETE 与登录/管理走主库；`RoutingDataSource` + ThreadLocal 实现
 
 详细实测输出见 [`docs/数据库高级特性验证.md`](docs/数据库高级特性验证.md)，逐条评分对照见 [`docs/评分标准对照.md`](docs/评分标准对照.md)。
@@ -186,9 +203,9 @@ python -m pytest tests -q          # 预期 23 passed
 | GET | `/api/games?keyword=&genreId=&page=&size=` | 游戏分页检索 |
 | GET | `/api/games/{id}` | 详情 + 品类/标签/评论汇总 |
 | GET | `/api/rankings?region=` | 区域榜单 |
-| GET | `/api/reviews?gameId=&page=&size=` | 百万评论分页 |
+| GET | `/api/reviews?gameId=&page=&size=` | 评论分页 |
 | GET | `/api/recommend?gameId=&size=` | 同品类/标签加权推荐 |
-| GET | `/api/analysis/overview|genres|tags|price-bands|review-trend|languages` | 市场分析（ANALYST/ADMIN） |
+| GET | `/api/analysis/{overview,genres,tags,price-bands,review-trend,languages}` | 市场分析（ANALYST/ADMIN） |
 | GET/POST/DELETE | `/api/collection` | 玩家收藏（PLAYER/ADMIN） |
 | GET/PUT | `/api/admin/users`、`/api/admin/users/{id}/role` | 用户与角色（ADMIN） |
 | DELETE | `/api/admin/cache` | 清理分析缓存（ADMIN） |
@@ -201,10 +218,12 @@ steam_game_analysis/
 │  └─ src/main/java/com/steamdw/{auth,game,analysis,admin,player,config}
 ├─ config/                  db.example.json
 ├─ data/                    raw / clean / charts / exports
+│  ├─ clean/                小体量清洗结果；全量 reviews.csv 单独交付
+│  └─ charts/               按当前库重新生成的图表
 ├─ docs/                    环境说明、评分对照、数据库特性验证、截图
 ├─ etl/
-│  ├─ expand_reviews.py     百万评论扩样（幂等、可续跑）
-│  └─ kettle/               3 ktr + 1 kjb
+│  ├─ kettle/               3 ktr + 1 kjb
+│  └─ expand_reviews.py     历史扩样脚本（已停用，不参与当前数据链路）
 ├─ scripts/
 │  ├─ setup_replica.ps1     主从复制搭建
 │  ├─ transaction_demo.py   事务/隔离/行锁
@@ -212,18 +231,20 @@ steam_game_analysis/
 ├─ sql/                     01–06 建库建表；07 应用账号表（启动自动建）
 ├─ src/                     crawler / clean / charts / db / web
 ├─ tests/                   23 个 pytest 用例
-└─ run/                     bootstrap、start_web、start_backend、start_redis、Kettle
+└─ run/                     start_web、start_backend、start_redis、Kettle
 ```
 
 ## 九、常见问题
 
-**连不上 MySQL**：确认实例启动、端口与账号正确；本项目本机演示用 3307 主库 / 3308 从库，新机器默认 3306。
+**连不上 MySQL**：确认实例启动、端口与账号正确；当前主库为 **3306**，从库为 **3308**。新机器只跑单库时，把 `config/db.json` 的端口改成自己的主库端口即可。
 
 **从库未启动，后端会崩吗**：不会。启动时探测 3308，不可用则读写都走主库，日志提示“读写分离退化为单库模式”。
 
 **初始化报 `Unknown database`**：先执行 `python src\db\init_db.py`。
 
-**扩样太慢/不想跑**：`$env:REVIEW_EXPAND="0"` 跳过；已有数据时可重复执行 `python etl\expand_reviews.py --rows 1000000`，脚本按 `batch_id` 续跑。
+**仓库为什么没有 `reviews.csv`**：全量文件约 418 MB，超过 GitHub 单文件 100 MB 限制；请使用 `steam_dw_share.sql` 整库包，或单独获取全量 CSV 后按“方式 B”重建。
+
+**能不能扩样到 100 万**：当前项目不使用扩样。`etl\expand_reviews.py` 和 `run\bootstrap.ps1` 是旧版流程，已停用；运行会把 `fact_review` 变成约 195 万条，且 `data_origin='expanded'`，与当前页面、图表、报告不一致。
 
 **图表中文变方框**：安装中文字体（Windows 自带 SimHei；Linux 装 Noto Sans CJK）。
 
@@ -232,5 +253,5 @@ steam_game_analysis/
 ## 十、说明
 
 - `config/db.json`、日志、Maven `target/` 已被 `.gitignore` 排除。
-- 原始数据仅用于课程作业演示，采集时间为 2026-11-24；扩样数据已在字段与文档中标注。
-- 报告的 DOCX/PDF 不随仓库分发，仓库只保留可运行代码与数据。
+- 原始数据采集时间为 2026-11-24；`fact_review` 全部为真实抓取评论，无扩样数据。
+- 报告的 DOCX/PDF 不随仓库分发，仓库只保留可运行代码、文档、图表和小体量数据。
