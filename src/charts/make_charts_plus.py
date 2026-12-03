@@ -1,4 +1,4 @@
-"""补充图表：Pandas 内置绘图 + Seaborn 统计可视化（对应 Java Web 实验 7 / 8）。
+"""补充图表：Pandas 内置绘图 + Seaborn 统计可视化（对应课程实验 7 / 8）。
 
 运行：python src/charts/make_charts_plus.py
 输出：data/charts/10~14*.png，并合并进 chart_index.json

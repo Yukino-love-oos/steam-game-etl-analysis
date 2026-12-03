@@ -1,8 +1,8 @@
 """把清洗后的数据通过 PyMySQL 写入 steam_dw 星型模型。
 
-这是可独立运行的入仓脚本，后续 Kettle 转换与它形成互补：
-- Kettle 负责 Excel→MySQL、MySQL→MySQL、Switch/Case 的实验展示；
-- PyMySQL 负责 JSON 增量、维度映射、事务写入和 etl_log 记录。
+这是项目的主入仓脚本：
+- 读取 data/clean 下的清洗结果；
+- 按维度、桥接、事实顺序写入，并记录 etl_log。
 """
 
 from __future__ import annotations

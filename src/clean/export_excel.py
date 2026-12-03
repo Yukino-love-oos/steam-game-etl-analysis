@@ -1,4 +1,4 @@
-"""把清洗结果导出为 Kettle 可读取的 Excel。"""
+"""把清洗结果导出为 Excel。"""
 
 from __future__ import annotations
 

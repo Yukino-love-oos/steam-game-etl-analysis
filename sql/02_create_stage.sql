@@ -1,5 +1,5 @@
 -- 02_create_stage.sql
--- Kettle 与 PyMySQL 使用的暂存层，保留原始文本字段，便于展示类型转换过程
+-- PyMySQL 使用的暂存层，保留原始文本字段，便于展示类型转换过程
 
 USE steam_stage;
 
@@ -116,7 +116,7 @@ CREATE TABLE IF NOT EXISTS clean_review (
     KEY idx_clean_review_app (app_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
--- Kettle MySQL→MySQL 实验的目标表：带价格带/折扣带的清洗副本
+-- 清洗层目标表：带价格带/折扣带的游戏副本
 CREATE TABLE IF NOT EXISTS clean_game_master (
     app_id INT UNSIGNED NOT NULL,
     title VARCHAR(255) NULL,
